@@ -1,0 +1,254 @@
+// Coming of the Storm (COT) digitized sounds extracted from VSWAP.COT.
+// Semantic aliases matched by PCM hash against Coming Of The Storm v2.pk3.
+
+cot/digi00  "Sounds/COT/digi00.wav"
+cot/digi01  "Sounds/COT/digi01.wav"
+cot/digi02  "Sounds/COT/digi02.wav"
+cot/digi03  "Sounds/COT/digi03.wav"
+cot/digi04  "Sounds/COT/digi04.wav"
+cot/digi05  "Sounds/COT/digi05.wav"
+cot/digi06  "Sounds/COT/digi06.wav"
+cot/digi07  "Sounds/COT/digi07.wav"
+cot/digi08  "Sounds/COT/digi08.wav"
+cot/digi09  "Sounds/COT/digi09.wav"
+cot/digi10  "Sounds/COT/digi10.wav"
+cot/digi11  "Sounds/COT/digi11.wav"
+cot/digi12  "Sounds/COT/digi12.wav"
+cot/digi13  "Sounds/COT/digi13.wav"
+cot/digi14  "Sounds/COT/digi14.wav"
+cot/digi15  "Sounds/COT/digi15.wav"
+cot/digi16  "Sounds/COT/digi16.wav"
+cot/digi17  "Sounds/COT/digi17.wav"
+cot/digi18  "Sounds/COT/digi18.wav"
+cot/digi19  "Sounds/COT/digi19.wav"
+cot/digi20  "Sounds/COT/digi20.wav"
+cot/digi21  "Sounds/COT/digi21.wav"
+cot/digi22  "Sounds/COT/digi22.wav"
+cot/digi23  "Sounds/COT/digi23.wav"
+cot/digi24  "Sounds/COT/digi24.wav"
+cot/digi25  "Sounds/COT/digi25.wav"
+cot/digi26  "Sounds/COT/digi26.wav"
+cot/digi27  "Sounds/COT/digi27.wav"
+cot/digi28  "Sounds/COT/digi28.wav"
+cot/digi29  "Sounds/COT/digi29.wav"
+cot/digi30  "Sounds/COT/digi30.wav"
+cot/digi31  "Sounds/COT/digi31.wav"
+cot/digi32  "Sounds/COT/digi32.wav"
+cot/digi33  "Sounds/COT/digi33.wav"
+cot/digi34  "Sounds/COT/digi34.wav"
+cot/digi35  "Sounds/COT/digi35.wav"
+cot/digi36  "Sounds/COT/digi36.wav"
+cot/digi37  "Sounds/COT/digi37.wav"
+cot/digi38  "Sounds/COT/digi38.wav"
+cot/digi39  "Sounds/COT/digi39.wav"
+cot/digi40  "Sounds/COT/digi40.wav"
+cot/digi41  "Sounds/COT/digi41.wav"
+cot/digi42  "Sounds/COT/digi42.wav"
+cot/digi43  "Sounds/COT/digi43.wav"
+cot/digi44  "Sounds/COT/digi44.wav"
+cot/digi45  "Sounds/COT/digi45.wav"
+cot/digi46  "Sounds/COT/digi46.wav"
+cot/digi47  "Sounds/COT/digi47.wav"
+cot/digi48  "Sounds/COT/digi48.wav"
+cot/digi49  "Sounds/COT/digi49.wav"
+cot/digi50  "Sounds/COT/digi50.wav"
+cot/digi51  "Sounds/COT/digi51.wav"
+cot/digi52  "Sounds/COT/digi52.wav"
+cot/digi53  "Sounds/COT/digi53.wav"
+cot/digi54  "Sounds/COT/digi54.wav"
+cot/digi55  "Sounds/COT/digi55.wav"
+cot/digi56  "Sounds/COT/digi56.wav"
+cot/digi57  "Sounds/COT/digi57.wav"
+cot/digi58  "Sounds/COT/digi58.wav"
+cot/digi59  "Sounds/COT/digi59.wav"
+cot/digi60  "Sounds/COT/digi60.wav"
+cot/digi61  "Sounds/COT/digi61.wav"
+cot/digi62  "Sounds/COT/digi62.wav"
+cot/digi63  "Sounds/COT/digi63.wav"
+cot/digi64  "Sounds/COT/digi64.wav"
+cot/digi65  "Sounds/COT/digi65.wav"
+cot/digi66  "Sounds/COT/digi66.wav"
+cot/digi67  "Sounds/COT/digi67.wav"
+cot/digi68  "Sounds/COT/digi68.wav"
+cot/digi69  "Sounds/COT/digi69.wav"
+cot/digi70  "Sounds/COT/digi70.wav"
+cot/digi71  "Sounds/COT/digi71.wav"
+cot/digi72  "Sounds/COT/digi72.wav"
+cot/digi73  "Sounds/COT/digi73.wav"
+cot/digi74  "Sounds/COT/digi74.wav"
+cot/digi75  "Sounds/COT/digi75.wav"
+cot/digi76  "Sounds/COT/digi76.wav"
+cot/digi77  "Sounds/COT/digi77.wav"
+
+// Semantic aliases
+$alias cot/guardsight       cot/digi00
+$alias cot/dogsight         cot/digi01
+$alias cot/machinegun       cot/digi04
+$alias cot/pistol           cot/digi05
+$alias cot/bossfire         cot/digi06
+$alias cot/sssight          cot/digi07
+$alias cot/hanssight        cot/digi08
+$alias cot/hansdeath        cot/digi09
+$alias cot/stg              cot/digi11
+$alias cot/guarddeath1      cot/digi12
+$alias cot/guarddeath2      cot/digi13
+$alias cot/thunder          cot/digi14
+$alias cot/dogdeath         cot/digi16
+$alias cot/mutantdeath      cot/digi17
+$alias cot/devilsight       cot/digi18
+$alias cot/devildeath       cot/digi19
+$alias cot/ssdeath          cot/digi20
+$alias cot/rifle            cot/digi21
+$alias cot/totenmutantdeath cot/digi23
+$alias cot/monk2death       cot/digi23
+$alias cot/oneeyeddeath     cot/digi24
+$alias cot/oneeyedsight     cot/digi25
+$alias cot/monk1death       cot/digi26
+$alias cot/officersight     cot/digi27
+$alias cot/officerdeath     cot/digi28
+$alias cot/coloneldeath     cot/digi36
+$alias cot/colonelsight     cot/digi37
+$alias cot/ubermutantdeath  cot/digi38
+$alias cot/meleemutantdeath cot/digi39
+$alias cot/scisight         cot/digi43
+$alias cot/scideath         cot/digi44
+$alias cot/totenfire        cot/digi45
+$alias cot/ssosight         cot/digi46
+$alias cot/ssodeath         cot/digi47
+$alias cot/elsssight        cot/digi48
+$alias cot/elssdeath        cot/digi49
+$alias cot/wrmsight         cot/digi50
+$alias cot/wrmdeath         cot/digi51
+$alias cot/elwrsight        cot/digi52
+$alias cot/elwrdeath        cot/digi53
+$alias cot/doctsight        cot/digi54
+$alias cot/doctdeath        cot/digi55
+$alias cot/supermutantdeath cot/digi56
+$alias cot/monk2active      cot/digi57
+$alias cot/monk2sight       cot/digi58
+$alias cot/monk1sight       cot/digi59
+$alias cot/monk1active      cot/digi60
+$alias cot/ambprison1       cot/digi61
+$alias cot/ambprison2       cot/digi62
+$alias cot/ambprison3       cot/digi63
+$alias cot/ambprison4       cot/digi64
+$alias cot/ambprison5       cot/digi65
+$alias cot/ambspooky        cot/digi66
+$alias cot/devillaugh       cot/digi67
+$alias cot/ghostsight       cot/digi68
+$alias cot/ambhowl1         cot/digi69
+$alias cot/ambhowl2         cot/digi70
+$alias cot/ambheart         cot/digi71
+$alias cot/ambdrips         cot/digi72
+$alias cot/ambquake         cot/digi73
+$alias cot/ambzap           cot/digi74
+$alias cot/ambbuzzer        cot/digi75
+$alias cot/ambgong          cot/digi76
+$alias cot/ambmonk          cot/digi77
+
+// Door/pushwall aliases from VSWAP.COT
+$alias cot/closedoor        cot/digi02
+$alias cot/opendoor         cot/digi03
+$alias cot/pushwall         cot/digi15
+
+// Rendered OPL2 AdLib sound effects from AUDIOT.COT (bank 1, 87 chunks)
+cot/adlib000  "Sounds/COT/adlib000.wav"
+cot/adlib001  "Sounds/COT/adlib001.wav"
+cot/adlib002  "Sounds/COT/adlib002.wav"
+cot/adlib003  "Sounds/COT/adlib003.wav"
+cot/adlib004  "Sounds/COT/adlib004.wav"
+cot/adlib005  "Sounds/COT/adlib005.wav"
+cot/adlib006  "Sounds/COT/adlib006.wav"
+cot/adlib007  "Sounds/COT/adlib007.wav"
+cot/adlib008  "Sounds/COT/adlib008.wav"
+cot/adlib009  "Sounds/COT/adlib009.wav"
+cot/adlib010  "Sounds/COT/adlib010.wav"
+cot/adlib011  "Sounds/COT/adlib011.wav"
+cot/adlib012  "Sounds/COT/adlib012.wav"
+cot/adlib013  "Sounds/COT/adlib013.wav"
+cot/adlib014  "Sounds/COT/adlib014.wav"
+cot/adlib015  "Sounds/COT/adlib015.wav"
+cot/adlib016  "Sounds/COT/adlib016.wav"
+cot/adlib017  "Sounds/COT/adlib017.wav"
+cot/adlib018  "Sounds/COT/adlib018.wav"
+cot/adlib019  "Sounds/COT/adlib019.wav"
+cot/adlib020  "Sounds/COT/adlib020.wav"
+cot/adlib021  "Sounds/COT/adlib021.wav"
+cot/adlib022  "Sounds/COT/adlib022.wav"
+cot/adlib023  "Sounds/COT/adlib023.wav"
+cot/adlib024  "Sounds/COT/adlib024.wav"
+cot/adlib025  "Sounds/COT/adlib025.wav"
+cot/adlib026  "Sounds/COT/adlib026.wav"
+cot/adlib027  "Sounds/COT/adlib027.wav"
+cot/adlib028  "Sounds/COT/adlib028.wav"
+cot/adlib029  "Sounds/COT/adlib029.wav"
+cot/adlib030  "Sounds/COT/adlib030.wav"
+cot/adlib031  "Sounds/COT/adlib031.wav"
+cot/adlib032  "Sounds/COT/adlib032.wav"
+cot/adlib033  "Sounds/COT/adlib033.wav"
+cot/adlib034  "Sounds/COT/adlib034.wav"
+cot/adlib035  "Sounds/COT/adlib035.wav"
+cot/adlib036  "Sounds/COT/adlib036.wav"
+cot/adlib037  "Sounds/COT/adlib037.wav"
+cot/adlib038  "Sounds/COT/adlib038.wav"
+cot/adlib039  "Sounds/COT/adlib039.wav"
+cot/adlib040  "Sounds/COT/adlib040.wav"
+cot/adlib041  "Sounds/COT/adlib041.wav"
+cot/adlib042  "Sounds/COT/adlib042.wav"
+cot/adlib043  "Sounds/COT/adlib043.wav"
+cot/adlib044  "Sounds/COT/adlib044.wav"
+cot/adlib045  "Sounds/COT/adlib045.wav"
+cot/adlib046  "Sounds/COT/adlib046.wav"
+cot/adlib047  "Sounds/COT/adlib047.wav"
+cot/adlib048  "Sounds/COT/adlib048.wav"
+cot/adlib049  "Sounds/COT/adlib049.wav"
+cot/adlib050  "Sounds/COT/adlib050.wav"
+cot/adlib051  "Sounds/COT/adlib051.wav"
+cot/adlib052  "Sounds/COT/adlib052.wav"
+cot/adlib053  "Sounds/COT/adlib053.wav"
+cot/adlib054  "Sounds/COT/adlib054.wav"
+cot/adlib055  "Sounds/COT/adlib055.wav"
+cot/adlib056  "Sounds/COT/adlib056.wav"
+cot/adlib057  "Sounds/COT/adlib057.wav"
+cot/adlib058  "Sounds/COT/adlib058.wav"
+cot/adlib059  "Sounds/COT/adlib059.wav"
+cot/adlib060  "Sounds/COT/adlib060.wav"
+cot/adlib061  "Sounds/COT/adlib061.wav"
+cot/adlib062  "Sounds/COT/adlib062.wav"
+cot/adlib063  "Sounds/COT/adlib063.wav"
+cot/adlib064  "Sounds/COT/adlib064.wav"
+cot/adlib065  "Sounds/COT/adlib065.wav"
+cot/adlib066  "Sounds/COT/adlib066.wav"
+cot/adlib067  "Sounds/COT/adlib067.wav"
+cot/adlib068  "Sounds/COT/adlib068.wav"
+cot/adlib069  "Sounds/COT/adlib069.wav"
+cot/adlib070  "Sounds/COT/adlib070.wav"
+cot/adlib071  "Sounds/COT/adlib071.wav"
+cot/adlib072  "Sounds/COT/adlib072.wav"
+cot/adlib073  "Sounds/COT/adlib073.wav"
+cot/adlib074  "Sounds/COT/adlib074.wav"
+cot/adlib075  "Sounds/COT/adlib075.wav"
+cot/adlib076  "Sounds/COT/adlib076.wav"
+cot/adlib077  "Sounds/COT/adlib077.wav"
+cot/adlib078  "Sounds/COT/adlib078.wav"
+cot/adlib079  "Sounds/COT/adlib079.wav"
+cot/adlib080  "Sounds/COT/adlib080.wav"
+cot/adlib081  "Sounds/COT/adlib081.wav"
+cot/adlib082  "Sounds/COT/adlib082.wav"
+cot/adlib083  "Sounds/COT/adlib083.wav"
+cot/adlib084  "Sounds/COT/adlib084.wav"
+cot/adlib085  "Sounds/COT/adlib085.wav"
+cot/adlib086  "Sounds/COT/adlib086.wav"
+
+$alias cot/getkey           cot/adlib012
+$alias cot/knife            cot/adlib023
+$alias cot/getmachine       cot/adlib030
+$alias cot/getammo          cot/adlib031
+$alias cot/health1          cot/adlib033
+$alias cot/health2          cot/adlib034
+$alias cot/bonus1           cot/adlib035
+$alias cot/bonus2           cot/adlib036
+$alias cot/bonus3           cot/adlib037
+$alias cot/getgatling       cot/adlib038
+$alias cot/bonus1up         cot/adlib044
+$alias cot/bonus4           cot/adlib045

@@ -1,0 +1,5 @@
+server noarchive string wsj_tc_startmap = "";
+server noarchive nosave string wolfmod_test = "";
+user float wsj_tc_shadestrength = 1.0;
+
+user int wolfmod_defaults = 0; // which set of the mod's option defaults has been applied

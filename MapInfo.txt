@@ -1,0 +1,138 @@
+gameinfo
+{
+	AddEventHandlers = "WolfModDefaults", "WolfModProjectiles", "WolfModBlockMarkers", "CampaignSavePolicy", "WsjFlats", "WsjTcLights", "WsjCustomRules", "HzlAmmoLimit", "CtkAmbience", "CotSky", "WolfModSmokeTest"
+	StatScreen_Single = "WolfModStats"
+	StatScreen_Coop = "WolfModStats"
+	StatScreen_DM = "WolfModStats"
+}
+
+defaultmap
+{
+	NoCrouch
+	NoJump
+	No_Grinding_Polyobj
+	Cluster = -1
+	sky1 = "CEILING"
+}
+
+// --- Coming of the Storm (COT, 19 levels, map_base = 9000) ------------------
+map COTL01 "Approaching the Castle: Floor 1" { levelnum = 9001 next = COTL02 par = 90 music = GETTHEM }
+map COTL02 "Infiltration: Floor 2" { levelnum = 9002 next = COTL03 par = 210 music = SEARCHN }
+map COTL03 "The SS Offices: Floor 3" { levelnum = 9003 next = COTL04 par = 165 music = POW }
+map COTL04 "Administration Center: Floor 4" { levelnum = 9004 next = COTL05 par = 210 music = SUSPENSE }
+map COTL05 "The Colonel Is Waiting: Floor 5" { levelnum = 9005 next = COTL06 par = 0 music = WARMARCH }
+map COTL06 "Underground Cells: Floor 6" { levelnum = 9006 next = COTL07 par = 270 music = CORNER }
+map COTL07 "Interrogation: Floor 7" { levelnum = 9007 next = COTL08 par = 195 music = DUNGEON }
+map COTL08 "Entering the Tunnels: Floor 8" { levelnum = 9008 next = COTL09 par = 165 music = HEADACHE }
+map COTL09 "Cursed Caves: Floor 9" { levelnum = 9009 next = COTL10 par = 285 music = HITLWLTZ }
+map COTL10 "That One-Eyed Bastard: Floor 10" { levelnum = 9010 next = COTL11 par = 0 music = WARMARCH }
+map COTL11 "Limbo: Floor 1" { levelnum = 9011 next = COTL12 par = 120 music = INTROCW3 }
+map COTL12 "Warehouse: Floor 2" { levelnum = 9012 next = COTL13 par = 270 music = NAZI_OMI }
+map COTL13 "Dangerous Experiments: Floor 3" { levelnum = 9013 next = COTL14 par = 165 music = SALUTE }
+map COTL14 "Hideous Mutations: Floor 4" { levelnum = 9014 next = COTL15 par = 330 music = VICTORS }
+map COTL15 "The Faceless Brotherhood: Floor 5" { levelnum = 9015 next = COTL16 par = 270 music = FUNKYOU }
+map COTL16 "Revenge of the Archpriest: Floor 6" { levelnum = 9016 next = COTL17 par = 0 music = WARMARCH }
+map COTL17 "Haunted Halls: Floor 7" { levelnum = 9017 next = COTL18 par = 120 music = GOINGAFT }
+map COTL18 "The TotenMutant: Floor 8" { levelnum = 9018 next = COTL19 par = 0 music = WARMARCH }
+map COTL19 "Final Confrontation: Floor 9" { levelnum = 9019 next = EndGame1 par = 0 music = ULTIMATE }
+
+// --- Project: Eisenritter (EIS, 20 levels, map_base = 2000) -----------------
+// Music: WOLF3D.EXE _songs[] (Borland TD symbols), level N plays songs[N-1]
+map EISL01 "Eisenritter: Floor 1" { levelnum = 2001 next = EISL02 secretnext = EISL10 par = 120 music = POW }
+map EISL02 "Eisenritter: Floor 2" { levelnum = 2002 next = EISL03 secretnext = EISL10 par = 150 music = PREGNANT }
+map EISL03 "Eisenritter: Floor 3" { levelnum = 2003 next = EISL04 secretnext = EISL10 par = 150 music = GETTHEM }
+map EISL04 "Eisenritter: Floor 4" { levelnum = 2004 next = EISL05 secretnext = EISL10 par = 180 music = GOINGAFT }
+map EISL05 "Eisenritter: Floor 5" { levelnum = 2005 next = EISL06 secretnext = EISL10 par = 180 music = WARMARCH }
+map EISL06 "Eisenritter: Floor 6" { levelnum = 2006 next = EISL07 secretnext = EISL10 par = 180 music = SEARCHN }
+map EISL07 "Eisenritter: Floor 7" { levelnum = 2007 next = EISL08 secretnext = EISL10 par = 210 music = FUNKYOU }
+map EISL08 "Eisenritter: Floor 8" { levelnum = 2008 next = EISL09 secretnext = EISL10 par = 210 music = NAZI_NOR }
+map EISL09 "Eisenritter: Floor 9" { levelnum = 2009 next = EISL11 secretnext = EISL10 par = 180 music = NAZI_OMI }
+map EISL10 "Eisenritter: Secret 1" { levelnum = 2010 next = EISL05 secretnext = EISL05 par = 0 music = INTROCW3 }
+map EISL11 "Eisenritter: Floor 1" { levelnum = 2011 next = EISL12 secretnext = EISL20 par = 180 music = PACMAN }
+map EISL12 "Eisenritter: Floor 2" { levelnum = 2012 next = EISL13 secretnext = EISL20 par = 210 music = ZEROHOUR }
+map EISL13 "Eisenritter: Floor 3" { levelnum = 2013 next = EISL14 secretnext = EISL20 par = 210 music = SUSPENSE }
+map EISL14 "Eisenritter: Floor 4" { levelnum = 2014 next = EISL15 secretnext = EISL20 par = 240 music = VICMARCH }
+map EISL15 "Eisenritter: Floor 5" { levelnum = 2015 next = EISL16 secretnext = EISL20 par = 240 music = VICTORS }
+map EISL16 "Eisenritter: Floor 6" { levelnum = 2016 next = EISL17 secretnext = EISL20 par = 240 music = ULTIMATE }
+map EISL17 "Eisenritter: Floor 7" { levelnum = 2017 next = EISL18 secretnext = EISL20 par = 240 music = TWELFTH }
+map EISL18 "Eisenritter: Floor 8" { levelnum = 2018 next = EISL19 secretnext = EISL20 par = 240 music = HITLWLTZ }
+map EISL19 "Eisenritter: Final Boss" { levelnum = 2019 next = EndGame1 secretnext = EISL20 par = 0 music = NAZI_RAP }
+map EISL20 "Eisenritter: Secret 2" { levelnum = 2020 next = EISL15 secretnext = EISL15 par = 0 music = CORNER }
+
+// --- Castle Totenkopf SDL (CTK, 21 levels, map_base = 3000) -----------------
+// CTK music: each map's own track from its bottom-right corner tile (StartMusic,
+// BLANK_MUS + ffDataBottomRight; track N is TRACK<N>.ogg)
+map CTKL01 "Breakout: Level 1" { levelnum = 3001 next = CTKL02 secretnext = CTKL19 par = 120 music = "Music/CTK/TRACK07.ogg" }
+map CTKL02 "Dungeon: Level 2" { levelnum = 3002 next = CTKL03 secretnext = CTKL19 par = 150 music = "Music/CTK/TRACK08.ogg" }
+map CTKL03 "Torture Chambers: Level 3" { levelnum = 3003 next = CTKL04 secretnext = CTKL19 par = 180 music = "Music/CTK/TRACK15.ogg" }
+map CTKL04 "Snipers: Level 4" { levelnum = 3004 next = CTKL05 secretnext = CTKL19 par = 180 music = "Music/CTK/TRACK13.ogg" }
+map CTKL05 "Execution: Level 5" { levelnum = 3005 next = CTKL06 secretnext = CTKL19 par = 180 music = "Music/CTK/TRACK12.ogg" }
+map CTKL06 "Research Admin: Level 6" { levelnum = 3006 next = CTKL07 secretnext = CTKL20 par = 210 music = "Music/CTK/TRACK09.ogg" }
+map CTKL07 "Lab Sector A: Level 7" { levelnum = 3007 next = CTKL08 secretnext = CTKL20 par = 210 music = "Music/CTK/TRACK10.ogg" }
+map CTKL08 "Lab Sector B: Level 8" { levelnum = 3008 next = CTKL09 secretnext = CTKL20 par = 210 music = "Music/CTK/TRACK05.ogg" }
+map CTKL09 "Tunnels: Level 9" { levelnum = 3009 next = CTKL10 secretnext = CTKL20 par = 210 music = "Music/CTK/TRACK11.ogg" fade = "20 20 20" fogdensity = 80 outsidefogdensity = 80 }
+map CTKL10 "Gas Chamber: Level 10" { levelnum = 3010 next = CTKL11 secretnext = CTKL20 par = 210 music = "Music/CTK/TRACK12.ogg" fade = "04 BC 00" fogdensity = 240 outsidefogdensity = 240 }
+map CTKL11 "Storerooms: Level 11" { levelnum = 3011 next = CTKL12 secretnext = CTKL20 par = 210 music = "Music/CTK/TRACK03.ogg" }
+map CTKL12 "Security HQ: Level 12" { levelnum = 3012 next = CTKL13 secretnext = CTKL21 par = 240 music = "Music/CTK/TRACK08.ogg" }
+map CTKL13 "Barracks: Level 13" { levelnum = 3013 next = CTKL14 secretnext = CTKL21 par = 240 music = "Music/CTK/TRACK07.ogg" }
+map CTKL14 "Renovation: Level 14" { levelnum = 3014 next = CTKL15 secretnext = CTKL21 par = 240 music = "Music/CTK/TRACK09.ogg" }
+map CTKL15 "Reich Hall: Level 15" { levelnum = 3015 next = CTKL16 secretnext = CTKL21 par = 240 music = "Music/CTK/TRACK11.ogg" }
+map CTKL16 "Interrogation: Level 16" { levelnum = 3016 next = CTKL17 secretnext = CTKL21 par = 240 music = "Music/CTK/TRACK12.ogg" }
+map CTKL17 "Uprising: Level 17" { levelnum = 3017 next = CTKL18 secretnext = CTKL21 par = 240 music = "Music/CTK/TRACK10.ogg" }
+map CTKL18 "Escape: Level 18" { levelnum = 3018 next = EndGame1 secretnext = CTKL21 par = 0 music = "Music/CTK/TRACK12.ogg" }
+map CTKL19 "Splintered Cells: Level 19" { levelnum = 3019 next = CTKL06 secretnext = CTKL06 par = 0 music = "Music/CTK/TRACK03.ogg" }
+map CTKL20 "Stasis: Level 20" { levelnum = 3020 next = CTKL12 secretnext = CTKL12 par = 0 music = "Music/CTK/TRACK13.ogg" }
+map CTKL21 "Death's Head: Level 21" { levelnum = 3021 next = EndGame1 secretnext = EndGame1 par = 0 music = "Music/CTK/TRACK14.ogg" }
+
+// --- Castle Totenkopf v1.2 (CTO, 21 levels, map_base = 4000) ---------------
+// Exact per-level music from WOLF3D.EXE _songs[] @ 0x3c00a and parTimes @ 0x3b738.
+// GameLoop: levels run 0-17 in order; secret elevators on maps 0, 8 and 16 lead to maps 18,
+// 19 and 20, which return to maps 1, 9 and 17.
+map CTOL01 "Castle Totenkopf: Floor 1" { levelnum = 4001 next = CTOL02 secretnext = CTOL19 par = 90 music = "Music/CTOMUS09.wlf" }
+map CTOL02 "Castle Totenkopf: Floor 2" { levelnum = 4002 next = CTOL03 par = 210 music = "Music/CTOMUS31.wlf" }
+map CTOL03 "Castle Totenkopf: Floor 3" { levelnum = 4003 next = CTOL04 par = 165 music = "Music/CTOMUS01.wlf" }
+map CTOL04 "Castle Totenkopf: Floor 4" { levelnum = 4004 next = CTOL05 par = 210 music = "Music/CTOMUS17.wlf" }
+map CTOL05 "Castle Totenkopf: Floor 5" { levelnum = 4005 next = CTOL06 par = 0 music = "Music/CTOMUS02.wlf" }
+map CTOL06 "Castle Totenkopf: Floor 6" { levelnum = 4006 next = CTOL07 par = 270 music = "Music/CTOMUS08.wlf" }
+map CTOL07 "Castle Totenkopf: Floor 7" { levelnum = 4007 next = CTOL08 par = 195 music = "Music/CTOMUS12.wlf" }
+map CTOL08 "Castle Totenkopf: Floor 8" { levelnum = 4008 next = CTOL09 par = 165 music = "Music/CTOMUS04.wlf" }
+map CTOL09 "Castle Totenkopf: Floor 9" { levelnum = 4009 next = CTOL10 secretnext = CTOL20 par = 285 music = "Music/CTOMUS33.wlf" }
+map CTOL10 "Castle Totenkopf: Floor 10" { levelnum = 4010 next = CTOL11 par = 0 music = "Music/CTOMUS02.wlf" }
+map CTOL11 "Castle Totenkopf: Floor 11" { levelnum = 4011 next = CTOL12 par = 390 music = "Music/CTOMUS35.wlf" }
+map CTOL12 "Castle Totenkopf: Floor 12" { levelnum = 4012 next = CTOL13 par = 270 music = "Music/CTOMUS11.wlf" }
+map CTOL13 "Castle Totenkopf: Floor 13" { levelnum = 4013 next = CTOL14 par = 165 music = "Music/CTOMUS03.wlf" }
+map CTOL14 "Castle Totenkopf: Floor 14" { levelnum = 4014 next = CTOL15 par = 270 music = "Music/CTOMUS22.wlf" }
+map CTOL15 "Castle Totenkopf: Floor 15" { levelnum = 4015 next = CTOL16 par = 360 music = "Music/CTOMUS21.wlf" }
+map CTOL16 "Castle Totenkopf: Floor 16" { levelnum = 4016 next = CTOL17 par = 0 music = "Music/CTOMUS02.wlf" }
+map CTOL17 "Castle Totenkopf: Floor 17" { levelnum = 4017 next = CTOL18 secretnext = CTOL21 par = 360 music = "Music/CTOMUS33.wlf" }
+map CTOL18 "Castle Totenkopf: Floor 18" { levelnum = 4018 next = EndGame1 par = 0 music = "Music/CTOMUS19.wlf" }
+map CTOL19 "Castle Totenkopf: Secret 1" { levelnum = 4019 next = CTOL02 par = 0 music = "Music/CTOMUS00.wlf" }
+map CTOL20 "Castle Totenkopf: Secret 2" { levelnum = 4020 next = CTOL10 par = 0 music = "Music/CTOMUS05.wlf" }
+map CTOL21 "Castle Totenkopf: Secret 3" { levelnum = 4021 next = CTOL18 par = 0 music = "Music/CTOMUS29.wlf" }
+
+// --- Operation: Heimzahlung (HZL, 22 levels, map_base = 5000) --------------
+// Per-level music from HZAHLUNG.EXE _songs[] (TD symbol, 0x3b6e8: indexed by the absolute map).
+// GameLoop: levels run 0-19 in order; the secret elevator on map 9 leads to map 20, the one
+// on map 20 to map 21, and both return to map 10.
+map HZLL01 "Heimzahlung: Floor 1" { levelnum = 5001 next = HZLL02 par = 90 music = "Music/HZLMUS03.wlf" }
+map HZLL02 "Heimzahlung: Floor 2" { levelnum = 5002 next = HZLL03 par = 210 music = "Music/HZLMUS04.wlf" }
+map HZLL03 "Heimzahlung: Floor 3" { levelnum = 5003 next = HZLL04 par = 165 music = "Music/HZLMUS05.wlf" }
+map HZLL04 "Heimzahlung: Floor 4" { levelnum = 5004 next = HZLL05 par = 0 music = "Music/HZLMUS02.wlf" }
+map HZLL05 "Heimzahlung: Floor 5" { levelnum = 5005 next = HZLL06 par = 210 music = "Music/HZLMUS06.wlf" }
+map HZLL06 "Heimzahlung: Floor 6" { levelnum = 5006 next = HZLL07 par = 270 music = "Music/HZLMUS08.wlf" }
+map HZLL07 "Heimzahlung: Floor 7" { levelnum = 5007 next = HZLL08 par = 195 music = "Music/HZLMUS09.wlf" }
+map HZLL08 "Heimzahlung: Floor 8" { levelnum = 5008 next = HZLL09 par = 0 music = "Music/HZLMUS02.wlf" }
+map HZLL09 "Heimzahlung: Floor 9" { levelnum = 5009 next = HZLL10 par = 285 music = "Music/HZLMUS11.wlf" }
+map HZLL10 "Heimzahlung: Floor 10" { levelnum = 5010 next = HZLL11 secretnext = HZLL21 par = 165 music = "Music/HZLMUS14.wlf" }
+map HZLL11 "Heimzahlung: Floor 11" { levelnum = 5011 next = HZLL12 par = 390 music = "Music/HZLMUS12.wlf" }
+map HZLL12 "Heimzahlung: Floor 12" { levelnum = 5012 next = HZLL13 par = 0 music = "Music/HZLMUS02.wlf" }
+map HZLL13 "Heimzahlung: Floor 13" { levelnum = 5013 next = HZLL14 par = 165 music = "Music/HZLMUS15.wlf" }
+map HZLL14 "Heimzahlung: Floor 14" { levelnum = 5014 next = HZLL15 par = 270 music = "Music/HZLMUS17.wlf" }
+map HZLL15 "Heimzahlung: Floor 15" { levelnum = 5015 next = HZLL16 par = 360 music = "Music/HZLMUS23.wlf" }
+map HZLL16 "Heimzahlung: Floor 16" { levelnum = 5016 next = HZLL17 par = 0 music = "Music/HZLMUS02.wlf" }
+map HZLL17 "Heimzahlung: Floor 17" { levelnum = 5017 next = HZLL18 par = 360 music = "Music/HZLMUS00.wlf" }
+map HZLL18 "Heimzahlung: Floor 18" { levelnum = 5018 next = HZLL19 par = 240 music = "Music/HZLMUS18.wlf" }
+map HZLL19 "Heimzahlung: Floor 19" { levelnum = 5019 next = HZLL20 par = 270 music = "Music/HZLMUS11.wlf" }
+map HZLL20 "Heimzahlung: Floor 20" { levelnum = 5020 next = EndGame1 par = 0 music = "Music/HZLMUS19.wlf" }
+map HZLL21 "Heimzahlung: Secret 1" { levelnum = 5021 next = HZLL11 secretnext = HZLL22 par = 0 music = "Music/HZLMUS00.wlf" }
+map HZLL22 "Heimzahlung: Secret 2" { levelnum = 5022 next = HZLL11 par = 0 music = "Music/HZLMUS01.wlf" }

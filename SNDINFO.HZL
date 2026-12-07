@@ -1,0 +1,202 @@
+// Operation: Heimzahlung (HZL) digitized sounds extracted from VSWAP.HZL.
+// Mapping verified from hzahlung.zip HZAHLUNG.EXE wolfdigimap @ 0x3a6b4.
+
+hzl/digi00  "Sounds/HZL/digi00.wav"
+hzl/digi01  "Sounds/HZL/digi01.wav"
+hzl/digi02  "Sounds/HZL/digi02.wav"
+hzl/digi03  "Sounds/HZL/digi03.wav"
+hzl/digi04  "Sounds/HZL/digi04.wav"
+hzl/digi05  "Sounds/HZL/digi05.wav"
+hzl/digi06  "Sounds/HZL/digi06.wav"
+hzl/digi07  "Sounds/HZL/digi07.wav"
+hzl/digi08  "Sounds/HZL/digi08.wav"
+hzl/digi09  "Sounds/HZL/digi09.wav"
+hzl/digi10  "Sounds/HZL/digi10.wav"
+hzl/digi11  "Sounds/HZL/digi11.wav"
+hzl/digi12  "Sounds/HZL/digi12.wav"
+hzl/digi13  "Sounds/HZL/digi13.wav"
+hzl/digi14  "Sounds/HZL/digi14.wav"
+hzl/digi15  "Sounds/HZL/digi15.wav"
+hzl/digi16  "Sounds/HZL/digi16.wav"
+hzl/digi17  "Sounds/HZL/digi17.wav"
+hzl/digi18  "Sounds/HZL/digi18.wav"
+hzl/digi19  "Sounds/HZL/digi19.wav"
+hzl/digi20  "Sounds/HZL/digi20.wav"
+hzl/digi21  "Sounds/HZL/digi21.wav"
+hzl/digi22  "Sounds/HZL/digi22.wav"
+hzl/digi23  "Sounds/HZL/digi23.wav"
+hzl/digi24  "Sounds/HZL/digi24.wav"
+hzl/digi25  "Sounds/HZL/digi25.wav"
+hzl/digi26  "Sounds/HZL/digi26.wav"
+hzl/digi27  "Sounds/HZL/digi27.wav"
+hzl/digi28  "Sounds/HZL/digi28.wav"
+hzl/digi29  "Sounds/HZL/digi29.wav"
+hzl/digi30  "Sounds/HZL/digi30.wav"
+hzl/digi31  "Sounds/HZL/digi31.wav"
+hzl/digi32  "Sounds/HZL/digi32.wav"
+hzl/digi33  "Sounds/HZL/digi33.wav"
+hzl/digi34  "Sounds/HZL/digi34.wav"
+hzl/digi35  "Sounds/HZL/digi35.wav"
+hzl/digi36  "Sounds/HZL/digi36.wav"
+hzl/digi37  "Sounds/HZL/digi37.wav"
+hzl/digi38  "Sounds/HZL/digi38.wav"
+hzl/digi39  "Sounds/HZL/digi39.wav"
+hzl/digi40  "Sounds/HZL/digi40.wav"
+hzl/digi41  "Sounds/HZL/digi41.wav"
+hzl/digi42  "Sounds/HZL/digi42.wav"
+hzl/digi43  "Sounds/HZL/digi43.wav"
+hzl/digi44  "Sounds/HZL/digi44.wav"
+hzl/digi45  "Sounds/HZL/digi45.wav"
+hzl/digi46  "Sounds/HZL/digi46.wav"
+hzl/digi47  "Sounds/HZL/digi47.wav"
+hzl/digi48  "Sounds/HZL/digi48.wav"
+
+// Semantic aliases from HZL wolfdigimap
+$alias hzl/halt         hzl/digi00
+$alias hzl/schwein      hzl/digi01
+$alias hzl/closedoor    hzl/digi02
+$alias hzl/opendoor     hzl/digi03
+$alias hzl/machinegun   hzl/digi04
+$alias hzl/pistol       hzl/digi05
+$alias hzl/gatling      hzl/digi06
+$alias hzl/stophim      hzl/digi07
+$alias hzl/gutentag     hzl/digi08
+$alias hzl/mutti        hzl/digi09
+$alias hzl/bossfire     hzl/digi10
+$alias hzl/ssfire       hzl/digi11
+$alias hzl/death1       hzl/digi12
+$alias hzl/death2       hzl/digi13
+$alias hzl/alarm        hzl/digi14
+$alias hzl/pushwall     hzl/digi15
+$alias hzl/kook         hzl/digi16
+$alias hzl/schnell      hzl/digi17
+$alias hzl/missilefire  hzl/digi18
+$alias hzl/killhim      hzl/digi20
+$alias hzl/nazifire     hzl/digi21
+$alias hzl/intruder     hzl/digi23
+$alias hzl/american     hzl/digi26
+$alias hzl/spy          hzl/digi27
+$alias hzl/halt2        hzl/digi28
+$alias hzl/angreif      hzl/digi29
+$alias hzl/missilehit   hzl/digi33
+$alias hzl/death4       hzl/digi34
+$alias hzl/death5       hzl/digi35
+$alias hzl/intruder2    hzl/digi43
+$alias hzl/american2    hzl/digi44
+$alias hzl/explode      hzl/digi46
+$alias hzl/sten         hzl/digi47
+$alias hzl/portal       hzl/digi48
+
+// Rendered OPL2 AdLib sound effects from AUDIOT.HZL (bank 1, 87 chunks)
+hzl/adlib000  "Sounds/HZL/adlib000.wav"
+hzl/adlib001  "Sounds/HZL/adlib001.wav"
+hzl/adlib002  "Sounds/HZL/adlib002.wav"
+hzl/adlib003  "Sounds/HZL/adlib003.wav"
+hzl/adlib004  "Sounds/HZL/adlib004.wav"
+hzl/adlib005  "Sounds/HZL/adlib005.wav"
+hzl/adlib006  "Sounds/HZL/adlib006.wav"
+hzl/adlib007  "Sounds/HZL/adlib007.wav"
+hzl/adlib008  "Sounds/HZL/adlib008.wav"
+hzl/adlib009  "Sounds/HZL/adlib009.wav"
+hzl/adlib010  "Sounds/HZL/adlib010.wav"
+hzl/adlib011  "Sounds/HZL/adlib011.wav"
+hzl/adlib012  "Sounds/HZL/adlib012.wav"
+hzl/adlib013  "Sounds/HZL/adlib013.wav"
+hzl/adlib014  "Sounds/HZL/adlib014.wav"
+hzl/adlib015  "Sounds/HZL/adlib015.wav"
+hzl/adlib016  "Sounds/HZL/adlib016.wav"
+hzl/adlib017  "Sounds/HZL/adlib017.wav"
+hzl/adlib018  "Sounds/HZL/adlib018.wav"
+hzl/adlib019  "Sounds/HZL/adlib019.wav"
+hzl/adlib020  "Sounds/HZL/adlib020.wav"
+hzl/adlib021  "Sounds/HZL/adlib021.wav"
+hzl/adlib022  "Sounds/HZL/adlib022.wav"
+hzl/adlib023  "Sounds/HZL/adlib023.wav"
+hzl/adlib024  "Sounds/HZL/adlib024.wav"
+hzl/adlib025  "Sounds/HZL/adlib025.wav"
+hzl/adlib026  "Sounds/HZL/adlib026.wav"
+hzl/adlib027  "Sounds/HZL/adlib027.wav"
+hzl/adlib028  "Sounds/HZL/adlib028.wav"
+hzl/adlib029  "Sounds/HZL/adlib029.wav"
+hzl/adlib030  "Sounds/HZL/adlib030.wav"
+hzl/adlib031  "Sounds/HZL/adlib031.wav"
+hzl/adlib032  "Sounds/HZL/adlib032.wav"
+hzl/adlib033  "Sounds/HZL/adlib033.wav"
+hzl/adlib034  "Sounds/HZL/adlib034.wav"
+hzl/adlib035  "Sounds/HZL/adlib035.wav"
+hzl/adlib036  "Sounds/HZL/adlib036.wav"
+hzl/adlib037  "Sounds/HZL/adlib037.wav"
+hzl/adlib038  "Sounds/HZL/adlib038.wav"
+hzl/adlib039  "Sounds/HZL/adlib039.wav"
+hzl/adlib040  "Sounds/HZL/adlib040.wav"
+hzl/adlib041  "Sounds/HZL/adlib041.wav"
+hzl/adlib042  "Sounds/HZL/adlib042.wav"
+hzl/adlib043  "Sounds/HZL/adlib043.wav"
+hzl/adlib044  "Sounds/HZL/adlib044.wav"
+hzl/adlib045  "Sounds/HZL/adlib045.wav"
+hzl/adlib046  "Sounds/HZL/adlib046.wav"
+hzl/adlib047  "Sounds/HZL/adlib047.wav"
+hzl/adlib048  "Sounds/HZL/adlib048.wav"
+hzl/adlib049  "Sounds/HZL/adlib049.wav"
+hzl/adlib050  "Sounds/HZL/adlib050.wav"
+hzl/adlib051  "Sounds/HZL/adlib051.wav"
+hzl/adlib052  "Sounds/HZL/adlib052.wav"
+hzl/adlib053  "Sounds/HZL/adlib053.wav"
+hzl/adlib054  "Sounds/HZL/adlib054.wav"
+hzl/adlib055  "Sounds/HZL/adlib055.wav"
+hzl/adlib056  "Sounds/HZL/adlib056.wav"
+hzl/adlib057  "Sounds/HZL/adlib057.wav"
+hzl/adlib058  "Sounds/HZL/adlib058.wav"
+hzl/adlib059  "Sounds/HZL/adlib059.wav"
+hzl/adlib060  "Sounds/HZL/adlib060.wav"
+hzl/adlib061  "Sounds/HZL/adlib061.wav"
+hzl/adlib062  "Sounds/HZL/adlib062.wav"
+hzl/adlib063  "Sounds/HZL/adlib063.wav"
+hzl/adlib064  "Sounds/HZL/adlib064.wav"
+hzl/adlib065  "Sounds/HZL/adlib065.wav"
+hzl/adlib066  "Sounds/HZL/adlib066.wav"
+hzl/adlib067  "Sounds/HZL/adlib067.wav"
+hzl/adlib068  "Sounds/HZL/adlib068.wav"
+hzl/adlib069  "Sounds/HZL/adlib069.wav"
+hzl/adlib070  "Sounds/HZL/adlib070.wav"
+hzl/adlib071  "Sounds/HZL/adlib071.wav"
+hzl/adlib072  "Sounds/HZL/adlib072.wav"
+hzl/adlib073  "Sounds/HZL/adlib073.wav"
+hzl/adlib074  "Sounds/HZL/adlib074.wav"
+hzl/adlib075  "Sounds/HZL/adlib075.wav"
+hzl/adlib076  "Sounds/HZL/adlib076.wav"
+hzl/adlib077  "Sounds/HZL/adlib077.wav"
+hzl/adlib078  "Sounds/HZL/adlib078.wav"
+hzl/adlib079  "Sounds/HZL/adlib079.wav"
+hzl/adlib080  "Sounds/HZL/adlib080.wav"
+hzl/adlib081  "Sounds/HZL/adlib081.wav"
+hzl/adlib082  "Sounds/HZL/adlib082.wav"
+hzl/adlib083  "Sounds/HZL/adlib083.wav"
+hzl/adlib084  "Sounds/HZL/adlib084.wav"
+hzl/adlib085  "Sounds/HZL/adlib085.wav"
+hzl/adlib086  "Sounds/HZL/adlib086.wav"
+
+// Semantic aliases for AdLib SFX & boss sight sounds
+$alias hzl/hitwall          hzl/adlib000
+$alias hzl/schabbsthrow     hzl/adlib008
+$alias hzl/getkey           hzl/adlib012
+$alias hzl/knife            hzl/adlib023
+$alias hzl/getmachine       hzl/adlib030
+$alias hzl/getammo          hzl/adlib031
+$alias hzl/shoot            hzl/adlib032
+$alias hzl/health1          hzl/adlib033
+$alias hzl/health2          hzl/adlib034
+$alias hzl/bonus1           hzl/adlib035
+$alias hzl/bonus2           hzl/adlib036
+$alias hzl/bonus3           hzl/adlib037
+$alias hzl/getgatling       hzl/adlib038
+$alias hzl/bonus1up         hzl/adlib044
+$alias hzl/bonus4           hzl/adlib045
+$alias hzl/bossactive       hzl/adlib049
+$alias hzl/flamethrower     hzl/adlib069
+$alias hzl/gretelsight      hzl/digi09
+$alias hzl/giftsight        hzl/digi19
+$alias hzl/fatsight         hzl/digi17
+$alias hzl/schabbssight     hzl/digi25
+$alias hzl/hitlersight      hzl/digi26
+$alias hzl/fakesight        hzl/digi24

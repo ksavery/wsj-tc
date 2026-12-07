@@ -1,0 +1,776 @@
+// COT: map tile and object codes -> walls, doors and actors
+
+COT
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x3F;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "COT/Wall0000", "COT/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "COT/Wall0002", "COT/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "COT/Wall0004", "COT/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "COT/Wall0006", "COT/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "COT/Wall0008", "COT/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "COT/Wall0010", "COT/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "COT/Wall0012", "COT/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "COT/Wall0014", "COT/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "COT/Wall0016", "COT/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "COT/Wall0018", "COT/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "COT/Wall0020", "COT/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "COT/Wall0022", "COT/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "COT/Wall0024", "COT/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "COT/Wall0026", "COT/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "COT/Wall0028", "COT/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "COT/Wall0030", "COT/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "COT/Wall0032", "COT/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "COT/Wall0034", "COT/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "COT/Wall0036", "COT/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "COT/Wall0038", "COT/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "COT/Wall0040", "COT/Wall0041";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "COT/Wall0042", "COT/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "COT/Wall0044", "COT/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "COT/Wall0046", "COT/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "COT/Wall0048", "COT/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "COT/Wall0050", "COT/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "COT/Wall0052", "COT/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "COT/Wall0054", "COT/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "COT/Wall0056", "COT/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "COT/Wall0058", "COT/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "COT/Wall0060", "COT/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "COT/Wall0062", "COT/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "COT/Wall0064", "COT/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "COT/Wall0066", "COT/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "COT/Wall0068", "COT/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "COT/Wall0070", "COT/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "COT/Wall0072", "COT/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "COT/Wall0074", "COT/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "COT/Wall0076", "COT/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "COT/Wall0078", "COT/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "COT/Wall0080", "COT/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "COT/Wall0082", "COT/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "COT/Wall0084", "COT/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "COT/Wall0086", "COT/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "COT/Wall0088", "COT/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "COT/Wall0090", "COT/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "COT/Wall0092", "COT/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "COT/Wall0094", "COT/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "COT/Wall0096", "COT/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "COT/Wall0098", "COT/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "COT/Wall0100", "COT/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "COT/Wall0102", "COT/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "COT/Wall0104", "COT/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "COT/Wall0106", "COT/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "COT/Wall0108", "COT/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "COT/Wall0110", "COT/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "COT/Wall0112", "COT/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "COT/Wall0114", "COT/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "COT/Wall0116", "COT/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "COT/Wall0118", "COT/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "COT/Wall0120", "COT/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "COT/Wall0122", "COT/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "COT/Wall0124", "COT/Wall0125";
+			}
+		}
+
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "COT/Wall0134", "COT/Wall0135";
+				Frame = "COT/Wall0136", "COT/Wall0137";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "COT/Wall0140", "COT/Wall0141";
+					Frame = "COT/Wall0136", "COT/Wall0137";
+					Flags = Door;
+				}
+
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; }
+				0x63 { Key = 4; }
+			}
+
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "COT/Wall0138", "COT/Wall0139";
+					Frame = "COT/Wall0136", "COT/Wall0137";
+					Flags = Door;
+				}
+			}
+
+			Wood
+			{
+				Default
+				{
+					Tiles = 0x54-0x59;
+					Pattern = "COT/Wall0134", "COT/Wall0135";
+					Frame = "COT/Wall0136", "COT/Wall0137";
+					Flags = Door;
+				}
+
+				0x56 { Key = 1; }
+				0x57 { Key = 1; }
+				0x58 { Key = 2; }
+				0x59 { Key = 2; }
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66-0x69;
+					Pattern = "COT/Wall0134", "COT/Wall0135";
+					Frame = "COT/Wall0136", "COT/Wall0137";
+					Flags = Door;
+				}
+
+				0x66 { Key = 1; }
+				0x67 { Key = 1; }
+			}
+		}
+	}
+
+	1
+	{
+		99 = "CtkExitTile"; // EXITTILE: Thrust calls VictoryTile (the last level's way out)
+		100 = "CtkExitTile"; // Exit_Normal when crossed (xlat/COTS.txt things trigger 100): levels 1, 11 and 18 end only here
+		23 = "CotWater"; // GetBonus type 3: heals 2 at 20 health or less
+		24 = "CotGreenBarrelX";
+		25 = "CotTableWithChairsX";
+		26 = "CotFloorLampX";
+		28 = "CotHangedManX";
+		30 = "CotWhitePillarX";
+		31 = "CotGreenPlantX";
+		33 = "CotSinkX";
+		34 = "CotBrownPlantX";
+		35 = "CotVaseX";
+		36 = "CotBareTableX";
+		38 = "CotUtils1";
+		39 = "CotSuitOfArmorX";
+		40 = "CotHangingCageX";
+		41 = "CotSkeletonCageX";
+		45 = "CotBunkBedX";
+		50 = "CotMachineGun";
+		51 = "CotGatlingGun";
+		56 = "CotOneUp";
+		58 = "CotBarrelX";
+		59 = "CotWellX";
+		60 = "CotEmptyWellX";
+		62 = "CotFlagX";
+		63 = "CotYellowBarrel";
+		67 = "CotUtils2";
+		68 = "CotStoveX";
+		69 = "CotRack";
+		70 = "CotVine";
+		72 = "CotClipBox";
+		73 = "CotRifleAmmo";
+		74 = "CotRifleBox";
+		75 = "CotRocketAmmo";
+		76 = "CotRocketBox";
+		77 = "CotGasAmmo";
+		78 = "CotRifle";
+		79 = "CotSTG";
+		80 = "CotRocketLauncher";
+		81 = "CotFlameThrower";
+		82 = "CotBackpack";
+		83 = "CotRackHoriz";
+		84 = "CotVineHoriz";
+		85 = "CotWeb";
+		86 = "CotWebHoriz";
+		87 = "CotGateLockLeft";
+		88 = "CotGateLockLeftHoriz";
+		89 = "CotHorsemanStatue";
+		101 = "WolfModBlocker";
+		102 = "CotEnemyAlerter";
+		106 = "CotSpectre";
+		107 = "CotPriest";
+		108 = "CotGuard", 1, 0, 0;
+		109 = "CotGuard", 1, 90, 0;
+		110 = "CotGuard", 1, 180, 0;
+		111 = "CotGuard", 1, 270, 0;
+		112 = "CotGuard", 1, 0, 1;
+		113 = "CotGuard", 1, 90, 1;
+		114 = "CotGuard", 1, 180, 1;
+		115 = "CotGuard", 1, 270, 1;
+		116 = "CotOfficer", 1, 0, 0;
+		117 = "CotOfficer", 1, 90, 0;
+		118 = "CotOfficer", 1, 180, 0;
+		119 = "CotOfficer", 1, 270, 0;
+		120 = "CotOfficer", 1, 0, 1;
+		121 = "CotOfficer", 1, 90, 1;
+		122 = "CotOfficer", 1, 180, 1;
+		123 = "CotOfficer", 1, 270, 1;
+		124 = "CotSniper";
+		125 = "CotHitscanPriest";
+		126 = "CotSS", 1, 0, 0;
+		127 = "CotSS", 1, 90, 0;
+		128 = "CotSS", 1, 180, 0;
+		129 = "CotSS", 1, 270, 0;
+		130 = "CotSS", 1, 0, 1;
+		131 = "CotSS", 1, 90, 1;
+		132 = "CotSS", 1, 180, 1;
+		133 = "CotSS", 1, 270, 1;
+		134 = "CotDog", 1, 0, 0;
+		135 = "CotDog", 1, 90, 0;
+		136 = "CotDog", 1, 180, 0;
+		137 = "CotDog", 1, 270, 0;
+		138 = "CotDog", 1, 0, 1;
+		139 = "CotDog", 1, 90, 1;
+		140 = "CotDog", 1, 180, 1;
+		141 = "CotDog", 1, 270, 1;
+		144 = "CotGuard", 3, 0, 0;
+		145 = "CotGuard", 3, 90, 0;
+		146 = "CotGuard", 3, 180, 0;
+		147 = "CotGuard", 3, 270, 0;
+		148 = "CotGuard", 3, 0, 1;
+		149 = "CotGuard", 3, 90, 1;
+		150 = "CotGuard", 3, 180, 1;
+		151 = "CotGuard", 3, 270, 1;
+		152 = "CotOfficer", 3, 0, 0;
+		153 = "CotOfficer", 3, 90, 0;
+		154 = "CotOfficer", 3, 180, 0;
+		155 = "CotOfficer", 3, 270, 0;
+		156 = "CotOfficer", 3, 0, 1;
+		157 = "CotOfficer", 3, 90, 1;
+		158 = "CotOfficer", 3, 180, 1;
+		159 = "CotOfficer", 3, 270, 1;
+		160 = "CotArchpriest";
+		162 = "CotSS", 3, 0, 0;
+		163 = "CotSS", 3, 90, 0;
+		164 = "CotSS", 3, 180, 0;
+		165 = "CotSS", 3, 270, 0;
+		166 = "CotSS", 3, 0, 1;
+		167 = "CotSS", 3, 90, 1;
+		168 = "CotSS", 3, 180, 1;
+		169 = "CotSS", 3, 270, 1;
+		170 = "CotDog", 1, 0, 0;
+		171 = "CotDog", 1, 90, 0;
+		172 = "CotDog", 1, 180, 0;
+		173 = "CotDog", 1, 270, 0;
+		174 = "CotDog", 3, 0, 1;
+		175 = "CotDog", 3, 90, 1;
+		176 = "CotDog", 3, 180, 1;
+		177 = "CotDog", 3, 270, 1;
+		178 = "CotDevil";
+		179 = "CotTotMutArmd";
+		180 = "CotGuard", 4, 0, 0;
+		181 = "CotGuard", 4, 90, 0;
+		182 = "CotGuard", 4, 180, 0;
+		183 = "CotGuard", 4, 270, 0;
+		184 = "CotGuard", 4, 0, 1;
+		185 = "CotGuard", 4, 90, 1;
+		186 = "CotGuard", 4, 180, 1;
+		187 = "CotGuard", 4, 270, 1;
+		188 = "CotOfficer", 4, 0, 0;
+		189 = "CotOfficer", 4, 90, 0;
+		190 = "CotOfficer", 4, 180, 0;
+		191 = "CotOfficer", 4, 270, 0;
+		192 = "CotOfficer", 4, 0, 1;
+		193 = "CotOfficer", 4, 90, 1;
+		194 = "CotOfficer", 4, 180, 1;
+		195 = "CotOfficer", 4, 270, 1;
+		196 = "CotOneEyed";
+		197 = "CotUbermutant";
+		198 = "CotSS", 4, 0, 0;
+		199 = "CotSS", 4, 90, 0;
+		200 = "CotSS", 4, 180, 0;
+		201 = "CotSS", 4, 270, 0;
+		202 = "CotSS", 4, 0, 1;
+		203 = "CotSS", 4, 90, 1;
+		204 = "CotSS", 4, 180, 1;
+		205 = "CotSS", 4, 270, 1;
+		206 = "CotDog", 1, 0, 0;
+		207 = "CotDog", 1, 90, 0;
+		208 = "CotDog", 1, 180, 0;
+		209 = "CotDog", 1, 270, 0;
+		210 = "CotDog", 4, 0, 1;
+		211 = "CotDog", 4, 90, 1;
+		212 = "CotDog", 4, 180, 1;
+		213 = "CotDog", 4, 270, 1;
+		214 = "CotEnforcer";
+		215 = "CotColonel";
+		216 = "CotMutant", 1, 0, 0;
+		217 = "CotMutant", 1, 90, 0;
+		218 = "CotMutant", 1, 180, 0;
+		219 = "CotMutant", 1, 270, 0;
+		220 = "CotMutant", 1, 0, 1;
+		221 = "CotMutant", 1, 90, 1;
+		222 = "CotMutant", 1, 180, 1;
+		223 = "CotMutant", 1, 270, 1;
+		224 = "Blinky"; // CSTORM.EXE keeps Wolf3D's SpawnGhosts and T_Ghosts
+		225 = "Inky"; // CSTORM.EXE keeps Wolf3D's SpawnGhosts and T_Ghosts
+		226 = "Pinky"; // CSTORM.EXE keeps Wolf3D's SpawnGhosts and T_Ghosts
+		227 = "Clyde"; // CSTORM.EXE keeps Wolf3D's SpawnGhosts and T_Ghosts
+		234 = "CotMutant", 3, 0, 0;
+		235 = "CotMutant", 3, 90, 0;
+		236 = "CotMutant", 3, 180, 0;
+		237 = "CotMutant", 3, 270, 0;
+		238 = "CotMutant", 3, 0, 1;
+		239 = "CotMutant", 3, 90, 1;
+		240 = "CotMutant", 3, 180, 1;
+		241 = "CotMutant", 3, 270, 1;
+		252 = "CotMutant", 4, 0, 0;
+		253 = "CotMutant", 4, 90, 0;
+		254 = "CotMutant", 4, 180, 0;
+		255 = "CotMutant", 4, 270, 0;
+		256 = "CotMutant", 4, 0, 1;
+		257 = "CotMutant", 4, 90, 1;
+		258 = "CotMutant", 4, 180, 1;
+		259 = "CotMutant", 4, 270, 1;
+		260 = "CotSSOfficer", 1, 0, 0;
+		261 = "CotSSOfficer", 1, 90, 0;
+		262 = "CotSSOfficer", 1, 180, 0;
+		263 = "CotSSOfficer", 1, 270, 0;
+		264 = "CotSSOfficer", 1, 0, 1;
+		265 = "CotSSOfficer", 1, 90, 1;
+		266 = "CotSSOfficer", 1, 180, 1;
+		267 = "CotSSOfficer", 1, 270, 1;
+		268 = "CotSSOfficer", 3, 0, 0;
+		269 = "CotSSOfficer", 3, 90, 0;
+		270 = "CotSSOfficer", 3, 180, 0;
+		271 = "CotSSOfficer", 3, 270, 0;
+		272 = "CotSSOfficer", 3, 0, 1;
+		273 = "CotSSOfficer", 3, 90, 1;
+		274 = "CotSSOfficer", 3, 180, 1;
+		275 = "CotSSOfficer", 3, 270, 1;
+		276 = "CotSSOfficer", 4, 0, 0;
+		277 = "CotSSOfficer", 4, 90, 0;
+		278 = "CotSSOfficer", 4, 180, 0;
+		279 = "CotSSOfficer", 4, 270, 0;
+		280 = "CotSSOfficer", 4, 0, 1;
+		281 = "CotSSOfficer", 4, 90, 1;
+		282 = "CotSSOfficer", 4, 180, 1;
+		283 = "CotSSOfficer", 4, 270, 1;
+		284 = "CotEliteSS", 1, 0, 0;
+		285 = "CotEliteSS", 1, 90, 0;
+		286 = "CotEliteSS", 1, 180, 0;
+		287 = "CotEliteSS", 1, 270, 0;
+		288 = "CotEliteSS", 1, 0, 1;
+		289 = "CotEliteSS", 1, 90, 1;
+		290 = "CotEliteSS", 1, 180, 1;
+		291 = "CotEliteSS", 1, 270, 1;
+		292 = "CotEliteSS", 3, 0, 0;
+		293 = "CotEliteSS", 3, 90, 0;
+		294 = "CotEliteSS", 3, 180, 0;
+		295 = "CotEliteSS", 3, 270, 0;
+		296 = "CotEliteSS", 3, 0, 1;
+		297 = "CotEliteSS", 3, 90, 1;
+		298 = "CotEliteSS", 3, 180, 1;
+		299 = "CotEliteSS", 3, 270, 1;
+		300 = "CotEliteSS", 4, 0, 0;
+		301 = "CotEliteSS", 4, 90, 0;
+		302 = "CotEliteSS", 4, 180, 0;
+		303 = "CotEliteSS", 4, 270, 0;
+		304 = "CotEliteSS", 4, 0, 1;
+		305 = "CotEliteSS", 4, 90, 1;
+		306 = "CotEliteSS", 4, 180, 1;
+		307 = "CotEliteSS", 4, 270, 1;
+		308 = "CotWehrmacht", 1, 0, 0;
+		309 = "CotWehrmacht", 1, 90, 0;
+		310 = "CotWehrmacht", 1, 180, 0;
+		311 = "CotWehrmacht", 1, 270, 0;
+		312 = "CotWehrmacht", 1, 0, 1;
+		313 = "CotWehrmacht", 1, 90, 1;
+		314 = "CotWehrmacht", 1, 180, 1;
+		315 = "CotWehrmacht", 1, 270, 1;
+		316 = "CotWehrmacht", 3, 0, 0;
+		317 = "CotWehrmacht", 3, 90, 0;
+		318 = "CotWehrmacht", 3, 180, 0;
+		319 = "CotWehrmacht", 3, 270, 0;
+		320 = "CotWehrmacht", 3, 0, 1;
+		321 = "CotWehrmacht", 3, 90, 1;
+		322 = "CotWehrmacht", 3, 180, 1;
+		323 = "CotWehrmacht", 3, 270, 1;
+		324 = "CotWehrmacht", 4, 0, 0;
+		325 = "CotWehrmacht", 4, 90, 0;
+		326 = "CotWehrmacht", 4, 180, 0;
+		327 = "CotWehrmacht", 4, 270, 0;
+		328 = "CotWehrmacht", 4, 0, 1;
+		329 = "CotWehrmacht", 4, 90, 1;
+		330 = "CotWehrmacht", 4, 180, 1;
+		331 = "CotWehrmacht", 4, 270, 1;
+		332 = "CotEliteWehrmacht", 1, 0, 0;
+		333 = "CotEliteWehrmacht", 1, 90, 0;
+		334 = "CotEliteWehrmacht", 1, 180, 0;
+		335 = "CotEliteWehrmacht", 1, 270, 0;
+		336 = "CotEliteWehrmacht", 1, 0, 1;
+		337 = "CotEliteWehrmacht", 1, 90, 1;
+		338 = "CotEliteWehrmacht", 1, 180, 1;
+		339 = "CotEliteWehrmacht", 1, 270, 1;
+		340 = "CotEliteWehrmacht", 3, 0, 0;
+		341 = "CotEliteWehrmacht", 3, 90, 0;
+		342 = "CotEliteWehrmacht", 3, 180, 0;
+		343 = "CotEliteWehrmacht", 3, 270, 0;
+		344 = "CotEliteWehrmacht", 3, 0, 1;
+		345 = "CotEliteWehrmacht", 3, 90, 1;
+		346 = "CotEliteWehrmacht", 3, 180, 1;
+		347 = "CotEliteWehrmacht", 3, 270, 1;
+		348 = "CotEliteWehrmacht", 4, 0, 0;
+		349 = "CotEliteWehrmacht", 4, 90, 0;
+		350 = "CotEliteWehrmacht", 4, 180, 0;
+		351 = "CotEliteWehrmacht", 4, 270, 0;
+		352 = "CotEliteWehrmacht", 4, 0, 1;
+		353 = "CotEliteWehrmacht", 4, 90, 1;
+		354 = "CotEliteWehrmacht", 4, 180, 1;
+		355 = "CotEliteWehrmacht", 4, 270, 1;
+		356 = "CotScientist", 1, 0, 0;
+		357 = "CotScientist", 1, 90, 0;
+		358 = "CotScientist", 1, 180, 0;
+		359 = "CotScientist", 1, 270, 0;
+		360 = "CotScientist", 1, 0, 1;
+		361 = "CotScientist", 1, 90, 1;
+		362 = "CotScientist", 1, 180, 1;
+		363 = "CotScientist", 1, 270, 1;
+		364 = "CotScientist", 3, 0, 0;
+		365 = "CotScientist", 3, 90, 0;
+		366 = "CotScientist", 3, 180, 0;
+		367 = "CotScientist", 3, 270, 0;
+		368 = "CotScientist", 3, 0, 1;
+		369 = "CotScientist", 3, 90, 1;
+		370 = "CotScientist", 3, 180, 1;
+		371 = "CotScientist", 3, 270, 1;
+		372 = "CotScientist", 4, 0, 0;
+		373 = "CotScientist", 4, 90, 0;
+		374 = "CotScientist", 4, 180, 0;
+		375 = "CotScientist", 4, 270, 0;
+		376 = "CotScientist", 4, 0, 1;
+		377 = "CotScientist", 4, 90, 1;
+		378 = "CotScientist", 4, 180, 1;
+		379 = "CotScientist", 4, 270, 1;
+		380 = "CotDoctor", 1, 0, 0;
+		381 = "CotDoctor", 1, 90, 0;
+		382 = "CotDoctor", 1, 180, 0;
+		383 = "CotDoctor", 1, 270, 0;
+		384 = "CotDoctor", 1, 0, 1;
+		385 = "CotDoctor", 1, 90, 1;
+		386 = "CotDoctor", 1, 180, 1;
+		387 = "CotDoctor", 1, 270, 1;
+		388 = "CotDoctor", 3, 0, 0;
+		389 = "CotDoctor", 3, 90, 0;
+		390 = "CotDoctor", 3, 180, 0;
+		391 = "CotDoctor", 3, 270, 0;
+		392 = "CotDoctor", 3, 0, 1;
+		393 = "CotDoctor", 3, 90, 1;
+		394 = "CotDoctor", 3, 180, 1;
+		395 = "CotDoctor", 3, 270, 1;
+		396 = "CotDoctor", 4, 0, 0;
+		397 = "CotDoctor", 4, 90, 0;
+		398 = "CotDoctor", 4, 180, 0;
+		399 = "CotDoctor", 4, 270, 0;
+		400 = "CotDoctor", 4, 0, 1;
+		401 = "CotDoctor", 4, 90, 1;
+		402 = "CotDoctor", 4, 180, 1;
+		403 = "CotDoctor", 4, 270, 1;
+		404 = "CotMeleeMutant", 1, 0, 0;
+		405 = "CotMeleeMutant", 1, 90, 0;
+		406 = "CotMeleeMutant", 1, 180, 0;
+		407 = "CotMeleeMutant", 1, 270, 0;
+		408 = "CotMeleeMutant", 1, 0, 1;
+		409 = "CotMeleeMutant", 1, 90, 1;
+		410 = "CotMeleeMutant", 1, 180, 1;
+		411 = "CotMeleeMutant", 1, 270, 1;
+		412 = "CotMeleeMutant", 3, 0, 0;
+		413 = "CotMeleeMutant", 3, 90, 0;
+		414 = "CotMeleeMutant", 3, 180, 0;
+		415 = "CotMeleeMutant", 3, 270, 0;
+		416 = "CotMeleeMutant", 3, 0, 1;
+		417 = "CotMeleeMutant", 3, 90, 1;
+		418 = "CotMeleeMutant", 3, 180, 1;
+		419 = "CotMeleeMutant", 3, 270, 1;
+		420 = "CotMeleeMutant", 4, 0, 0;
+		421 = "CotMeleeMutant", 4, 90, 0;
+		422 = "CotMeleeMutant", 4, 180, 0;
+		423 = "CotMeleeMutant", 4, 270, 0;
+		424 = "CotMeleeMutant", 4, 0, 1;
+		425 = "CotMeleeMutant", 4, 90, 1;
+		426 = "CotMeleeMutant", 4, 180, 1;
+		427 = "CotMeleeMutant", 4, 270, 1;
+		428 = "CotSuperMutant", 1, 0, 0;
+		429 = "CotSuperMutant", 1, 90, 0;
+		430 = "CotSuperMutant", 1, 180, 0;
+		431 = "CotSuperMutant", 1, 270, 0;
+		432 = "CotSuperMutant", 1, 0, 1;
+		433 = "CotSuperMutant", 1, 90, 1;
+		434 = "CotSuperMutant", 1, 180, 1;
+		435 = "CotSuperMutant", 1, 270, 1;
+		436 = "CotSuperMutant", 3, 0, 0;
+		437 = "CotSuperMutant", 3, 90, 0;
+		438 = "CotSuperMutant", 3, 180, 0;
+		439 = "CotSuperMutant", 3, 270, 0;
+		440 = "CotSuperMutant", 3, 0, 1;
+		441 = "CotSuperMutant", 3, 90, 1;
+		442 = "CotSuperMutant", 3, 180, 1;
+		443 = "CotSuperMutant", 3, 270, 1;
+		444 = "CotSuperMutant", 4, 0, 0;
+		445 = "CotSuperMutant", 4, 90, 0;
+		446 = "CotSuperMutant", 4, 180, 0;
+		447 = "CotSuperMutant", 4, 270, 0;
+		448 = "CotSuperMutant", 4, 0, 1;
+		449 = "CotSuperMutant", 4, 90, 1;
+		450 = "CotSuperMutant", 4, 180, 1;
+		451 = "CotSuperMutant", 4, 270, 1;
+		452 = "CotSpectre";
+		456 = "CotSkullPole";
+		457 = "CotCowSkullPole";
+		458 = "CotHangedVictim";
+		459 = "CotCandelabra";
+		460 = "CotGateLockRight";
+		461 = "CotGateLockRightHoriz";
+		462 = "CotGate";
+		463 = "CotGateHoriz";
+		464 = "CotUtils1Horiz";
+		465 = "CotUtils2Horiz";
+		466 = "CotToilet";
+		467 = "CotOfficeDesk";
+		468 = "CotLightBulb";
+		469 = "CotRedLamp";
+		470 = "CotTorch1";
+		471 = "CotTorch2";
+		472 = "CotDeadGuard";
+		473 = "CotDeadDog";
+		474 = "CotDeadSS";
+		475 = "CotDeadMutant";
+		476 = "CotDeadOfficer";
+		479 = "CotDeadWaffenSS";
+		480 = "CotDeadScientist";
+		481 = "CotDeadMeleeMutant";
+		482 = "CotHospBed";
+		483 = "CotHospBedCorps";
+		484 = "CotHospBedBlud";
+		485 = "CotHospBedMut";
+		486 = "CotAcidPool";
+		487 = "CotTestTube";
+		488 = "CotTeslaCoil";
+		489 = "CotMutSleep";
+		490 = "CotMutFree";
+		491 = "CotMut2Sleep";
+		492 = "CotPortalBall";
+		493 = "CotCandles";
+		494 = "CotCandlesOff";
+		495 = "CotSwastImpStt";
+		496 = "CotPillar1";
+		497 = "CotPillar2";
+		498 = "CotBloodyCage3";
+		499 = "CotBonesCage4";
+		666 = "CotAmbientMarker";
+		667 = "CotAmbientMarker";
+		668 = "CotAmbientMarker";
+		669 = "CotAmbientMarker";
+		670 = "CotAmbientMarker";
+		671 = "CotAmbientMarker";
+		672 = "CotAmbientMarker";
+		673 = "CotAmbientMarker";
+		674 = "CotAmbientMarker";
+	}
+}

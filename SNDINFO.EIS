@@ -1,0 +1,218 @@
+// Project: Eisenritter (EIS) digitized & AdLib sounds extracted from VSWAP.EIS and AUDIOT.EIS.
+// Mapping verified from prjeisen.zip WOLF3D.EXE _InitDigiMap (dseg:0x00d4), _FirstSighting,
+// _A_DeathScream, and _T_Shoot.
+
+eis/digi00  "Sounds/EIS/digi00.wav"
+eis/digi01  "Sounds/EIS/digi01.wav"
+eis/digi02  "Sounds/EIS/digi02.wav"
+eis/digi03  "Sounds/EIS/digi03.wav"
+eis/digi04  "Sounds/EIS/digi04.wav"
+eis/digi05  "Sounds/EIS/digi05.wav"
+eis/digi06  "Sounds/EIS/digi06.wav"
+eis/digi07  "Sounds/EIS/digi07.wav"
+eis/digi08  "Sounds/EIS/digi08.wav"
+eis/digi09  "Sounds/EIS/digi09.wav"
+eis/digi10  "Sounds/EIS/digi10.wav"
+eis/digi11  "Sounds/EIS/digi11.wav"
+eis/digi12  "Sounds/EIS/digi12.wav"
+eis/digi13  "Sounds/EIS/digi13.wav"
+eis/digi14  "Sounds/EIS/digi14.wav"
+eis/digi15  "Sounds/EIS/digi15.wav"
+eis/digi16  "Sounds/EIS/digi16.wav"
+eis/digi17  "Sounds/EIS/digi17.wav"
+eis/digi18  "Sounds/EIS/digi18.wav"
+eis/digi19  "Sounds/EIS/digi19.wav"
+eis/digi20  "Sounds/EIS/digi20.wav"
+eis/digi21  "Sounds/EIS/digi21.wav"
+eis/digi22  "Sounds/EIS/digi22.wav"
+eis/digi23  "Sounds/EIS/digi23.wav"
+eis/digi24  "Sounds/EIS/digi24.wav"
+eis/digi25  "Sounds/EIS/digi25.wav"
+eis/digi26  "Sounds/EIS/digi26.wav"
+eis/digi27  "Sounds/EIS/digi27.wav"
+eis/digi28  "Sounds/EIS/digi28.wav"
+eis/digi29  "Sounds/EIS/digi29.wav"
+eis/digi30  "Sounds/EIS/digi30.wav"
+eis/digi31  "Sounds/EIS/digi31.wav"
+eis/digi32  "Sounds/EIS/digi32.wav"
+eis/digi33  "Sounds/EIS/digi33.wav"
+eis/digi34  "Sounds/EIS/digi34.wav"
+eis/digi35  "Sounds/EIS/digi35.wav"
+eis/digi36  "Sounds/EIS/digi36.wav"
+eis/digi37  "Sounds/EIS/digi37.wav"
+eis/digi38  "Sounds/EIS/digi38.wav"
+eis/digi39  "Sounds/EIS/digi39.wav"
+eis/digi40  "Sounds/EIS/digi40.wav"
+eis/digi41  "Sounds/EIS/digi41.wav"
+eis/digi42  "Sounds/EIS/digi42.wav"
+eis/digi43  "Sounds/EIS/digi43.wav"
+eis/digi44  "Sounds/EIS/digi44.wav"
+eis/digi45  "Sounds/EIS/digi45.wav"
+eis/digi46  "Sounds/EIS/digi46.wav"
+eis/digi47  "Sounds/EIS/digi47.wav"
+eis/digi48  "Sounds/EIS/digi48.wav"
+eis/digi49  "Sounds/EIS/digi49.wav"
+eis/digi50  "Sounds/EIS/digi50.wav"
+eis/digi51  "Sounds/EIS/digi51.wav"
+eis/digi52  "Sounds/EIS/digi52.wav"
+eis/digi53  "Sounds/EIS/digi53.wav"
+eis/digi54  "Sounds/EIS/digi54.wav"
+eis/digi55  "Sounds/EIS/digi55.wav"
+eis/digi56  "Sounds/EIS/digi56.wav"
+eis/digi57  "Sounds/EIS/digi57.wav"
+eis/digi58  "Sounds/EIS/digi58.wav"
+eis/digi59  "Sounds/EIS/digi59.wav"
+eis/digi60  "Sounds/EIS/digi60.wav"
+eis/digi61  "Sounds/EIS/digi61.wav"
+eis/digi62  "Sounds/EIS/digi62.wav"
+
+// Semantic aliases from WOLF3D.EXE _InitDigiMap (dseg:0x00d4)
+$alias eis/halt          eis/digi00
+$alias eis/dogbark       eis/digi01
+$alias eis/closedoor     eis/digi02
+$alias eis/opendoor      eis/digi03
+$alias eis/ssfire        eis/digi04
+$alias eis/pistol        eis/digi05
+$alias eis/gatling       eis/digi06
+$alias eis/schutzad      eis/digi07
+$alias eis/gutentag      eis/digi08
+$alias eis/mutti         eis/digi09
+$alias eis/bossfire      eis/digi10
+$alias eis/flamethrower  eis/digi11
+$alias eis/death1        eis/digi12
+$alias eis/death2        eis/digi13
+$alias eis/takedamage    eis/digi14
+$alias eis/pushwall      eis/digi15
+$alias eis/dogdeath      eis/digi16
+$alias eis/mutantdeath   eis/digi17
+$alias eis/mechasight    eis/digi18
+$alias eis/hitlerdeath   eis/digi19
+$alias eis/leben         eis/digi20
+$alias eis/nazifire      eis/digi21
+$alias eis/slurpie       eis/digi22
+$alias eis/fakesight     eis/digi23
+$alias eis/schabbsdeath  eis/digi24
+$alias eis/schabbssight  eis/digi25
+$alias eis/fakedeath     eis/digi26
+$alias eis/spion         eis/digi27
+$alias eis/neinsovas     eis/digi28
+$alias eis/dogattack     eis/digi29
+$alias eis/leveldone     eis/digi30
+$alias eis/mechstep      eis/digi31
+$alias eis/yeah          eis/digi32
+$alias eis/mechadeath    eis/digi33
+$alias eis/death4        eis/digi34
+$alias eis/death5        eis/digi35
+$alias eis/irondeath     eis/digi36
+$alias eis/ironsight     eis/digi37
+$alias eis/cybdeath      eis/digi38
+$alias eis/gretelsight   eis/digi43
+$alias eis/greteldeath   eis/digi44
+$alias eis/fatdeath      eis/digi45
+$alias eis/scisight      eis/digi47
+$alias eis/scideath      eis/digi48
+$alias eis/uberdeath     eis/digi49
+$alias eis/turrdeath     eis/digi50
+
+$random eis/guarddeath { eis/digi12 eis/digi13 eis/digi34 eis/digi35 eis/digi39 eis/digi40 eis/digi41 eis/digi42 }
+
+// AdLib OPL2 SFX extracted from AUDIOT.EIS (bank 1, 0..86)
+eis/adlib000  "Sounds/EIS/adlib000.wav"
+eis/adlib001  "Sounds/EIS/adlib001.wav"
+eis/adlib002  "Sounds/EIS/adlib002.wav"
+eis/adlib003  "Sounds/EIS/adlib003.wav"
+eis/adlib004  "Sounds/EIS/adlib004.wav"
+eis/adlib005  "Sounds/EIS/adlib005.wav"
+eis/adlib006  "Sounds/EIS/adlib006.wav"
+eis/adlib007  "Sounds/EIS/adlib007.wav"
+eis/adlib008  "Sounds/EIS/adlib008.wav"
+eis/adlib009  "Sounds/EIS/adlib009.wav"
+eis/adlib010  "Sounds/EIS/adlib010.wav"
+eis/adlib011  "Sounds/EIS/adlib011.wav"
+eis/adlib012  "Sounds/EIS/adlib012.wav"
+eis/adlib013  "Sounds/EIS/adlib013.wav"
+eis/adlib014  "Sounds/EIS/adlib014.wav"
+eis/adlib015  "Sounds/EIS/adlib015.wav"
+eis/adlib016  "Sounds/EIS/adlib016.wav"
+eis/adlib017  "Sounds/EIS/adlib017.wav"
+eis/adlib018  "Sounds/EIS/adlib018.wav"
+eis/adlib019  "Sounds/EIS/adlib019.wav"
+eis/adlib020  "Sounds/EIS/adlib020.wav"
+eis/adlib021  "Sounds/EIS/adlib021.wav"
+eis/adlib022  "Sounds/EIS/adlib022.wav"
+eis/adlib023  "Sounds/EIS/adlib023.wav"
+eis/adlib024  "Sounds/EIS/adlib024.wav"
+eis/adlib025  "Sounds/EIS/adlib025.wav"
+eis/adlib026  "Sounds/EIS/adlib026.wav"
+eis/adlib027  "Sounds/EIS/adlib027.wav"
+eis/adlib028  "Sounds/EIS/adlib028.wav"
+eis/adlib029  "Sounds/EIS/adlib029.wav"
+eis/adlib030  "Sounds/EIS/adlib030.wav"
+eis/adlib031  "Sounds/EIS/adlib031.wav"
+eis/adlib032  "Sounds/EIS/adlib032.wav"
+eis/adlib033  "Sounds/EIS/adlib033.wav"
+eis/adlib034  "Sounds/EIS/adlib034.wav"
+eis/adlib035  "Sounds/EIS/adlib035.wav"
+eis/adlib036  "Sounds/EIS/adlib036.wav"
+eis/adlib037  "Sounds/EIS/adlib037.wav"
+eis/adlib038  "Sounds/EIS/adlib038.wav"
+eis/adlib039  "Sounds/EIS/adlib039.wav"
+eis/adlib040  "Sounds/EIS/adlib040.wav"
+eis/adlib041  "Sounds/EIS/adlib041.wav"
+eis/adlib042  "Sounds/EIS/adlib042.wav"
+eis/adlib043  "Sounds/EIS/adlib043.wav"
+eis/adlib044  "Sounds/EIS/adlib044.wav"
+eis/adlib045  "Sounds/EIS/adlib045.wav"
+eis/adlib046  "Sounds/EIS/adlib046.wav"
+eis/adlib047  "Sounds/EIS/adlib047.wav"
+eis/adlib048  "Sounds/EIS/adlib048.wav"
+eis/adlib049  "Sounds/EIS/adlib049.wav"
+eis/adlib050  "Sounds/EIS/adlib050.wav"
+eis/adlib051  "Sounds/EIS/adlib051.wav"
+eis/adlib052  "Sounds/EIS/adlib052.wav"
+eis/adlib053  "Sounds/EIS/adlib053.wav"
+eis/adlib054  "Sounds/EIS/adlib054.wav"
+eis/adlib055  "Sounds/EIS/adlib055.wav"
+eis/adlib056  "Sounds/EIS/adlib056.wav"
+eis/adlib057  "Sounds/EIS/adlib057.wav"
+eis/adlib058  "Sounds/EIS/adlib058.wav"
+eis/adlib059  "Sounds/EIS/adlib059.wav"
+eis/adlib060  "Sounds/EIS/adlib060.wav"
+eis/adlib061  "Sounds/EIS/adlib061.wav"
+eis/adlib062  "Sounds/EIS/adlib062.wav"
+eis/adlib063  "Sounds/EIS/adlib063.wav"
+eis/adlib064  "Sounds/EIS/adlib064.wav"
+eis/adlib065  "Sounds/EIS/adlib065.wav"
+eis/adlib066  "Sounds/EIS/adlib066.wav"
+eis/adlib067  "Sounds/EIS/adlib067.wav"
+eis/adlib068  "Sounds/EIS/adlib068.wav"
+eis/adlib069  "Sounds/EIS/adlib069.wav"
+eis/adlib070  "Sounds/EIS/adlib070.wav"
+eis/adlib071  "Sounds/EIS/adlib071.wav"
+eis/adlib072  "Sounds/EIS/adlib072.wav"
+eis/adlib073  "Sounds/EIS/adlib073.wav"
+eis/adlib074  "Sounds/EIS/adlib074.wav"
+eis/adlib075  "Sounds/EIS/adlib075.wav"
+eis/adlib076  "Sounds/EIS/adlib076.wav"
+eis/adlib077  "Sounds/EIS/adlib077.wav"
+eis/adlib078  "Sounds/EIS/adlib078.wav"
+eis/adlib079  "Sounds/EIS/adlib079.wav"
+eis/adlib080  "Sounds/EIS/adlib080.wav"
+eis/adlib081  "Sounds/EIS/adlib081.wav"
+eis/adlib082  "Sounds/EIS/adlib082.wav"
+eis/adlib083  "Sounds/EIS/adlib083.wav"
+eis/adlib084  "Sounds/EIS/adlib084.wav"
+eis/adlib085  "Sounds/EIS/adlib085.wav"
+eis/adlib086  "Sounds/EIS/adlib086.wav"
+
+$alias eis/getkey        eis/adlib012
+$alias eis/getammo       eis/adlib031
+$alias eis/getweapon     eis/adlib038
+$alias eis/health1       eis/adlib033
+$alias eis/health2       eis/adlib034
+$alias eis/bonus1        eis/adlib035
+$alias eis/bonus2        eis/adlib036
+$alias eis/bonus3        eis/adlib037
+$alias eis/bonus1up      eis/adlib044
+$alias eis/missilefire   eis/adlib085
+$alias eis/missilehit    eis/adlib086

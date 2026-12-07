@@ -1,0 +1,480 @@
+// Castle Totenkopf v1.2 (CTO) tile codes (verified from WOLF3D.EXE ScanInfoPlane & _statinfo).
+
+CTO
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x37;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "CTO/Wall0000", "CTO/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "CTO/Wall0002", "CTO/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "CTO/Wall0004", "CTO/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "CTO/Wall0006", "CTO/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "CTO/Wall0008", "CTO/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "CTO/Wall0010", "CTO/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "CTO/Wall0012", "CTO/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "CTO/Wall0014", "CTO/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "CTO/Wall0016", "CTO/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "CTO/Wall0018", "CTO/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "CTO/Wall0020", "CTO/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "CTO/Wall0022", "CTO/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "CTO/Wall0024", "CTO/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "CTO/Wall0026", "CTO/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "CTO/Wall0028", "CTO/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "CTO/Wall0030", "CTO/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "CTO/Wall0032", "CTO/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "CTO/Wall0034", "CTO/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "CTO/Wall0036", "CTO/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "CTO/Wall0038", "CTO/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "CTO/Wall0040", "CTO/Wall0041";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "CTO/Wall0042", "CTO/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "CTO/Wall0044", "CTO/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "CTO/Wall0046", "CTO/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "CTO/Wall0048", "CTO/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "CTO/Wall0050", "CTO/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "CTO/Wall0052", "CTO/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "CTO/Wall0054", "CTO/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "CTO/Wall0056", "CTO/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "CTO/Wall0058", "CTO/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "CTO/Wall0060", "CTO/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "CTO/Wall0062", "CTO/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "CTO/Wall0064", "CTO/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "CTO/Wall0066", "CTO/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "CTO/Wall0068", "CTO/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "CTO/Wall0070", "CTO/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "CTO/Wall0072", "CTO/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "CTO/Wall0074", "CTO/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "CTO/Wall0076", "CTO/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "CTO/Wall0078", "CTO/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "CTO/Wall0080", "CTO/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "CTO/Wall0082", "CTO/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "CTO/Wall0084", "CTO/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "CTO/Wall0086", "CTO/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "CTO/Wall0088", "CTO/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "CTO/Wall0090", "CTO/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "CTO/Wall0092", "CTO/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "CTO/Wall0094", "CTO/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "CTO/Wall0096", "CTO/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "CTO/Wall0098", "CTO/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "CTO/Wall0100", "CTO/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "CTO/Wall0102", "CTO/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "CTO/Wall0104", "CTO/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "CTO/Wall0106", "CTO/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "CTO/Wall0108", "CTO/Wall0109";
+			}
+		}
+
+		Doors
+		{
+			// DOS WOLF3D.EXE: the stock door set moved down to the last 12 pages (98): normal +0, frame +2,
+			// elevator +4, locks +6, then door types 6/7 (tiles 102-105) +8/+10 - read from the page
+			// layout (radiation, swastika doors), not from code.
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "CTO/Wall0098", "CTO/Wall0099";
+				Frame = "CTO/Wall0100", "CTO/Wall0101";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "CTO/Wall0104", "CTO/Wall0105";
+					Frame = "CTO/Wall0100", "CTO/Wall0101";
+					Flags = Door;
+				}
+
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; }
+				0x63 { Key = 4; }
+			}
+
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "CTO/Wall0102", "CTO/Wall0103";
+					Frame = "CTO/Wall0100", "CTO/Wall0101";
+					Flags = Door;
+				}
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66-0x69;
+					Pattern = "CTO/Wall0106", "CTO/Wall0107";
+					Frame = "CTO/Wall0100", "CTO/Wall0101";
+					Flags = Door;
+				}
+				0x68 { Pattern = "CTO/Wall0108", "CTO/Wall0109"; }
+				0x69 { Pattern = "CTO/Wall0108", "CTO/Wall0109"; }
+			}
+		}
+	}
+
+	1
+	{
+		99 = "CtkExitTile"; // EXITTILE: Thrust calls VictoryTile (the last level's way out)
+		224 = "CtoSniper"; // SpawnGhosts en_blinky: the exe's stationary sniper (CtoActors.zs)
+		23 = "CtoWater";
+		50 = "CtoMachineGun";
+		51 = "CtoChaingun";
+		71 = "CtoClip2";
+		72 = "CtoRifle";
+		73 = "CtoAssaultRifle";
+		74 = "CtoRifleAmmo";
+		75 = "CtoRifleBox";
+		76 = "Cto25ClipBox";
+		77 = "CtoOpTable1";
+		78 = "CtoOpTable2";
+		79 = "CtoOpTable3";
+		80 = "CtoBronzeKey";
+		81 = "CtoSpecialKey";
+		82 = "CtoBioBarrel";
+		83 = "CtoCorpse1";
+		84 = "CtoGibs";
+		85 = "CtoCorpse2";
+		86 = "CtoCorpse3";
+		87 = "CtoCorpse4";
+		108 = "CtoGuard", 1, 0, 0;
+		109 = "CtoGuard", 1, 90, 0;
+		110 = "CtoGuard", 1, 180, 0;
+		111 = "CtoGuard", 1, 270, 0;
+		112 = "CtoGuard", 1, 0, 1;
+		113 = "CtoGuard", 1, 90, 1;
+		114 = "CtoGuard", 1, 180, 1;
+		115 = "CtoGuard", 1, 270, 1;
+		116 = "CtoOfficer", 1, 0, 0;
+		117 = "CtoOfficer", 1, 90, 0;
+		118 = "CtoOfficer", 1, 180, 0;
+		119 = "CtoOfficer", 1, 270, 0;
+		120 = "CtoOfficer", 1, 0, 1;
+		121 = "CtoOfficer", 1, 90, 1;
+		122 = "CtoOfficer", 1, 180, 1;
+		123 = "CtoOfficer", 1, 270, 1;
+		126 = "CtoSS", 1, 0, 0;
+		127 = "CtoSS", 1, 90, 0;
+		128 = "CtoSS", 1, 180, 0;
+		129 = "CtoSS", 1, 270, 0;
+		130 = "CtoSS", 1, 0, 1;
+		131 = "CtoSS", 1, 90, 1;
+		132 = "CtoSS", 1, 180, 1;
+		133 = "CtoSS", 1, 270, 1;
+		134 = "CtoDog", 1, 0, 0;
+		135 = "CtoDog", 1, 90, 0;
+		136 = "CtoDog", 1, 180, 0;
+		137 = "CtoDog", 1, 270, 0;
+		138 = "CtoDog", 1, 0, 1;
+		139 = "CtoDog", 1, 90, 1;
+		140 = "CtoDog", 1, 180, 1;
+		141 = "CtoDog", 1, 270, 1;
+		144 = "CtoGuard", 3, 0, 0;
+		145 = "CtoGuard", 3, 90, 0;
+		146 = "CtoGuard", 3, 180, 0;
+		147 = "CtoGuard", 3, 270, 0;
+		148 = "CtoGuard", 3, 0, 1;
+		149 = "CtoGuard", 3, 90, 1;
+		150 = "CtoGuard", 3, 180, 1;
+		151 = "CtoGuard", 3, 270, 1;
+		152 = "CtoOfficer", 3, 0, 0;
+		153 = "CtoOfficer", 3, 90, 0;
+		154 = "CtoOfficer", 3, 180, 0;
+		155 = "CtoOfficer", 3, 270, 0;
+		156 = "CtoOfficer", 3, 0, 1;
+		157 = "CtoOfficer", 3, 90, 1;
+		158 = "CtoOfficer", 3, 180, 1;
+		159 = "CtoOfficer", 3, 270, 1;
+		160 = "CtoFakeHitler";
+		162 = "CtoSS", 3, 0, 0;
+		163 = "CtoSS", 3, 90, 0;
+		164 = "CtoSS", 3, 180, 0;
+		165 = "CtoSS", 3, 270, 0;
+		166 = "CtoSS", 3, 0, 1;
+		167 = "CtoSS", 3, 90, 1;
+		168 = "CtoSS", 3, 180, 1;
+		169 = "CtoSS", 3, 270, 1;
+		170 = "CtoDog", 1, 0, 0;
+		171 = "CtoDog", 1, 90, 0;
+		172 = "CtoDog", 1, 180, 0;
+		173 = "CtoDog", 1, 270, 0;
+		174 = "CtoDog", 3, 0, 1;
+		175 = "CtoDog", 3, 90, 1;
+		176 = "CtoDog", 3, 180, 1;
+		177 = "CtoDog", 3, 270, 1;
+		178 = "CtoHitler";
+		179 = "CtoFatFace";
+		180 = "CtoGuard", 4, 0, 0;
+		181 = "CtoGuard", 4, 90, 0;
+		182 = "CtoGuard", 4, 180, 0;
+		183 = "CtoGuard", 4, 270, 0;
+		184 = "CtoGuard", 4, 0, 1;
+		185 = "CtoGuard", 4, 90, 1;
+		186 = "CtoGuard", 4, 180, 1;
+		187 = "CtoGuard", 4, 270, 1;
+		188 = "CtoOfficer", 4, 0, 0;
+		189 = "CtoOfficer", 4, 90, 0;
+		190 = "CtoOfficer", 4, 180, 0;
+		191 = "CtoOfficer", 4, 270, 0;
+		192 = "CtoOfficer", 4, 0, 1;
+		193 = "CtoOfficer", 4, 90, 1;
+		194 = "CtoOfficer", 4, 180, 1;
+		195 = "CtoOfficer", 4, 270, 1;
+		196 = "CtoSchabbs";
+		197 = "CtoGretel";
+		198 = "CtoSS", 4, 0, 0;
+		199 = "CtoSS", 4, 90, 0;
+		200 = "CtoSS", 4, 180, 0;
+		201 = "CtoSS", 4, 270, 0;
+		202 = "CtoSS", 4, 0, 1;
+		203 = "CtoSS", 4, 90, 1;
+		204 = "CtoSS", 4, 180, 1;
+		205 = "CtoSS", 4, 270, 1;
+		206 = "CtoDog", 1, 0, 0;
+		207 = "CtoDog", 1, 90, 0;
+		208 = "CtoDog", 1, 180, 0;
+		209 = "CtoDog", 1, 270, 0;
+		210 = "CtoDog", 4, 0, 1;
+		211 = "CtoDog", 4, 90, 1;
+		212 = "CtoDog", 4, 180, 1;
+		213 = "CtoDog", 4, 270, 1;
+		214 = "CtoHans";
+		215 = "CtoGift";
+		216 = "CtoMutant", 1, 0, 0;
+		217 = "CtoMutant", 1, 90, 0;
+		218 = "CtoMutant", 1, 180, 0;
+		219 = "CtoMutant", 1, 270, 0;
+		220 = "CtoMutant", 1, 0, 1;
+		221 = "CtoMutant", 1, 90, 1;
+		222 = "CtoMutant", 1, 180, 1;
+		223 = "CtoMutant", 1, 270, 1;
+		234 = "CtoMutant", 3, 0, 0;
+		235 = "CtoMutant", 3, 90, 0;
+		236 = "CtoMutant", 3, 180, 0;
+		237 = "CtoMutant", 3, 270, 0;
+		238 = "CtoMutant", 3, 0, 1;
+		239 = "CtoMutant", 3, 90, 1;
+		240 = "CtoMutant", 3, 180, 1;
+		241 = "CtoMutant", 3, 270, 1;
+		252 = "CtoMutant", 4, 0, 0;
+		253 = "CtoMutant", 4, 90, 0;
+		254 = "CtoMutant", 4, 180, 0;
+		255 = "CtoMutant", 4, 270, 0;
+		256 = "CtoMutant", 4, 0, 1;
+		257 = "CtoMutant", 4, 90, 1;
+		258 = "CtoMutant", 4, 180, 1;
+		259 = "CtoMutant", 4, 270, 1;
+		324 = "CtoSSOfficer", 1, 90, 0;
+		325 = "CtoSSOfficer", 1, 0, 0;
+		326 = "CtoSSOfficer", 1, 270, 0;
+		327 = "CtoSSOfficer", 1, 180, 0;
+		328 = "CtoSSOfficer", 1, 0, 1;
+		329 = "CtoWaffenSS", 1, 90, 0;
+		330 = "CtoWaffenSS", 1, 0, 0;
+		331 = "CtoWaffenSS", 1, 270, 0;
+		332 = "CtoWaffenSS", 1, 180, 0;
+		333 = "CtoWaffenSS", 1, 0, 1;
+		334 = "CtoWaffenSSOfficer", 1, 90, 0;
+		335 = "CtoWaffenSSOfficer", 1, 0, 0;
+		336 = "CtoWaffenSSOfficer", 1, 270, 0;
+		337 = "CtoWaffenSSOfficer", 1, 180, 0;
+		338 = "CtoWaffenSSOfficer", 1, 0, 1;
+		339 = "CtoScientist", 1, 90, 0;
+		340 = "CtoScientist", 1, 0, 0;
+		341 = "CtoScientist", 1, 270, 0;
+		342 = "CtoScientist", 1, 180, 0;
+		343 = "CtoScientist", 1, 0, 1;
+		344 = "CtoDeadDog";
+		345 = "CtoDeadSS";
+		346 = "CtoDeadOfficer";
+		347 = "CtoDeadMutant";
+		348 = "CtoDeadScientist";
+		349 = "CtoDeadSSOfficer";
+		350 = "CtoDeadWaffenSS";
+		351 = "CtoDeadWaffenSSOfficer";
+		352 = "CtoHeadless";
+		353 = "CtoGuardHead";
+	}
+}

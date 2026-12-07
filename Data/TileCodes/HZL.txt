@@ -1,0 +1,612 @@
+// Operation: Heimzahlung (HZL) tile codes (verified from HZAHLUNG.EXE ScanInfoPlane & statinfo).
+
+HZL
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x44;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "HZL/Wall0000", "HZL/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "HZL/Wall0002", "HZL/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "HZL/Wall0004", "HZL/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "HZL/Wall0006", "HZL/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "HZL/Wall0008", "HZL/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "HZL/Wall0010", "HZL/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "HZL/Wall0012", "HZL/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "HZL/Wall0014", "HZL/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "HZL/Wall0016", "HZL/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "HZL/Wall0018", "HZL/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "HZL/Wall0020", "HZL/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "HZL/Wall0022", "HZL/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "HZL/Wall0024", "HZL/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "HZL/Wall0026", "HZL/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "HZL/Wall0028", "HZL/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "HZL/Wall0030", "HZL/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "HZL/Wall0032", "HZL/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "HZL/Wall0034", "HZL/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "HZL/Wall0036", "HZL/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "HZL/Wall0038", "HZL/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "HZL/Wall0040", "HZL/Wall0041";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "HZL/Wall0042", "HZL/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "HZL/Wall0044", "HZL/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "HZL/Wall0046", "HZL/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "HZL/Wall0048", "HZL/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "HZL/Wall0050", "HZL/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "HZL/Wall0052", "HZL/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "HZL/Wall0054", "HZL/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "HZL/Wall0056", "HZL/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "HZL/Wall0058", "HZL/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "HZL/Wall0060", "HZL/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "HZL/Wall0062", "HZL/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "HZL/Wall0064", "HZL/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "HZL/Wall0066", "HZL/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "HZL/Wall0068", "HZL/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "HZL/Wall0070", "HZL/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "HZL/Wall0072", "HZL/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "HZL/Wall0074", "HZL/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "HZL/Wall0076", "HZL/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "HZL/Wall0078", "HZL/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "HZL/Wall0080", "HZL/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "HZL/Wall0082", "HZL/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "HZL/Wall0084", "HZL/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "HZL/Wall0086", "HZL/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "HZL/Wall0088", "HZL/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "HZL/Wall0090", "HZL/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "HZL/Wall0092", "HZL/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "HZL/Wall0094", "HZL/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "HZL/Wall0096", "HZL/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "HZL/Wall0098", "HZL/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "HZL/Wall0100", "HZL/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "HZL/Wall0102", "HZL/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "HZL/Wall0104", "HZL/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "HZL/Wall0106", "HZL/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "HZL/Wall0108", "HZL/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "HZL/Wall0110", "HZL/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "HZL/Wall0112", "HZL/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "HZL/Wall0114", "HZL/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "HZL/Wall0116", "HZL/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "HZL/Wall0118", "HZL/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "HZL/Wall0120", "HZL/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "HZL/Wall0122", "HZL/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "HZL/Wall0124", "HZL/Wall0125";
+			}
+			0x40
+			{
+				Pattern = "HZL/Wall0126", "HZL/Wall0127";
+			}
+			0x41
+			{
+				Pattern = "HZL/Wall0128", "HZL/Wall0129";
+			}
+			0x42
+			{
+				Pattern = "HZL/Wall0130", "HZL/Wall0131";
+			}
+			0x43
+			{
+				Pattern = "HZL/Wall0132", "HZL/Wall0133";
+			}
+			0x44
+			{
+				Pattern = "HZL/Wall0134", "HZL/Wall0135";
+			}
+		}
+
+		Doors
+		{
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "HZL/Wall0128", "HZL/Wall0129";
+				Frame = "HZL/Wall0130", "HZL/Wall0131";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "HZL/Wall0134", "HZL/Wall0135";
+					Frame = "HZL/Wall0130", "HZL/Wall0131";
+					Flags = Door;
+				}
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; }
+				0x63 { Key = 4; }
+			}
+
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "HZL/Wall0132", "HZL/Wall0133";
+					Frame = "HZL/Wall0130", "HZL/Wall0131";
+					Flags = Door;
+				}
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66-0x69;
+					Pattern = "HZL/Wall0128", "HZL/Wall0129";
+					Frame = "HZL/Wall0130", "HZL/Wall0131";
+					Flags = Door;
+				}
+			}
+		}
+	}
+
+	1
+	{
+		48 = "HzlFirstAid";
+		49 = "HzlClip";
+		71 = "HzlClip2";
+		99 = "CtkExitTile"; // EXITTILE: Thrust calls VictoryTile (the last level's way out)
+		23 = "HzlWater";
+		50 = "HzlMachineGun";
+		51 = "HzlChaingun";
+		72 = "HzlMG42Static";
+		73 = "HzlPistolPickup";
+		74 = "Hzl64ClipBox";
+		75 = "HzlFood2";
+		76 = "HzlFirstAid2";
+		77 = "HzlBronzeKey";
+		78 = "HzlSpecialKey";
+		79 = "HzlLandmine";
+		80 = "HzlHelmetArmor";
+		81 = "HzlJacketArmor";
+		82 = "HzlVestArmor";
+		83 = "HzlBookDesk";
+		84 = "HzlTypewriterDesk";
+		85 = "HzlToilet";
+		86 = "HzlBlackFlag";
+		87 = "HzlLightBulb";
+		88 = "HzlStenGun";
+		89 = "HzlPanzerTank";
+		100 = "HzlStat100";
+		101 = "HzlStat101";
+		102 = "HzlStat102";
+		103 = "HzlStat103";
+		104 = "HzlStat104";
+		105 = "HzlStat105";
+		108 = "HzlGuard", 1, 0, 0;
+		109 = "HzlGuard", 1, 90, 0;
+		110 = "HzlGuard", 1, 180, 0;
+		111 = "HzlGuard", 1, 270, 0;
+		112 = "HzlGuard", 1, 0, 1;
+		113 = "HzlGuard", 1, 90, 1;
+		114 = "HzlGuard", 1, 180, 1;
+		115 = "HzlGuard", 1, 270, 1;
+		116 = "HzlOfficer", 1, 0, 0;
+		117 = "HzlOfficer", 1, 90, 0;
+		118 = "HzlOfficer", 1, 180, 0;
+		119 = "HzlOfficer", 1, 270, 0;
+		120 = "HzlOfficer", 1, 0, 1;
+		121 = "HzlOfficer", 1, 90, 1;
+		122 = "HzlOfficer", 1, 180, 1;
+		123 = "HzlOfficer", 1, 270, 1;
+		126 = "HzlSS", 1, 0, 0;
+		127 = "HzlSS", 1, 90, 0;
+		128 = "HzlSS", 1, 180, 0;
+		129 = "HzlSS", 1, 270, 0;
+		130 = "HzlSS", 1, 0, 1;
+		131 = "HzlSS", 1, 90, 1;
+		132 = "HzlSS", 1, 180, 1;
+		133 = "HzlSS", 1, 270, 1;
+		134 = "HzlDog", 1, 0, 0;
+		135 = "HzlDog", 1, 90, 0;
+		136 = "HzlDog", 1, 180, 0;
+		137 = "HzlDog", 1, 270, 0;
+		138 = "HzlDog", 1, 0, 1;
+		139 = "HzlDog", 1, 90, 1;
+		140 = "HzlDog", 1, 180, 1;
+		141 = "HzlDog", 1, 270, 1;
+		144 = "HzlGuard", 3, 0, 0;
+		145 = "HzlGuard", 3, 90, 0;
+		146 = "HzlGuard", 3, 180, 0;
+		147 = "HzlGuard", 3, 270, 0;
+		148 = "HzlGuard", 3, 0, 1;
+		149 = "HzlGuard", 3, 90, 1;
+		150 = "HzlGuard", 3, 180, 1;
+		151 = "HzlGuard", 3, 270, 1;
+		152 = "HzlOfficer", 3, 0, 0;
+		153 = "HzlOfficer", 3, 90, 0;
+		154 = "HzlOfficer", 3, 180, 0;
+		155 = "HzlOfficer", 3, 270, 0;
+		156 = "HzlOfficer", 3, 0, 1;
+		157 = "HzlOfficer", 3, 90, 1;
+		158 = "HzlOfficer", 3, 180, 1;
+		159 = "HzlOfficer", 3, 270, 1;
+		160 = "HzlFakeHitler";
+		162 = "HzlSS", 3, 0, 0;
+		163 = "HzlSS", 3, 90, 0;
+		164 = "HzlSS", 3, 180, 0;
+		165 = "HzlSS", 3, 270, 0;
+		166 = "HzlSS", 3, 0, 1;
+		167 = "HzlSS", 3, 90, 1;
+		168 = "HzlSS", 3, 180, 1;
+		169 = "HzlSS", 3, 270, 1;
+		170 = "HzlDog", 1, 0, 0;
+		171 = "HzlDog", 1, 90, 0;
+		172 = "HzlDog", 1, 180, 0;
+		173 = "HzlDog", 1, 270, 0;
+		174 = "HzlDog", 3, 0, 1;
+		175 = "HzlDog", 3, 90, 1;
+		176 = "HzlDog", 3, 180, 1;
+		177 = "HzlDog", 3, 270, 1;
+		178 = "HzlHitler";
+		179 = "HzlFatFace";
+		180 = "HzlGuard", 4, 0, 0;
+		181 = "HzlGuard", 4, 90, 0;
+		182 = "HzlGuard", 4, 180, 0;
+		183 = "HzlGuard", 4, 270, 0;
+		184 = "HzlGuard", 4, 0, 1;
+		185 = "HzlGuard", 4, 90, 1;
+		186 = "HzlGuard", 4, 180, 1;
+		187 = "HzlGuard", 4, 270, 1;
+		188 = "HzlOfficer", 4, 0, 0;
+		189 = "HzlOfficer", 4, 90, 0;
+		190 = "HzlOfficer", 4, 180, 0;
+		191 = "HzlOfficer", 4, 270, 0;
+		192 = "HzlOfficer", 4, 0, 1;
+		193 = "HzlOfficer", 4, 90, 1;
+		194 = "HzlOfficer", 4, 180, 1;
+		195 = "HzlOfficer", 4, 270, 1;
+		196 = "HzlSchabbs";
+		197 = "HzlGretel";
+		198 = "HzlSS", 4, 0, 0;
+		199 = "HzlSS", 4, 90, 0;
+		200 = "HzlSS", 4, 180, 0;
+		201 = "HzlSS", 4, 270, 0;
+		202 = "HzlSS", 4, 0, 1;
+		203 = "HzlSS", 4, 90, 1;
+		204 = "HzlSS", 4, 180, 1;
+		205 = "HzlSS", 4, 270, 1;
+		206 = "HzlDog", 1, 0, 0;
+		207 = "HzlDog", 1, 90, 0;
+		208 = "HzlDog", 1, 180, 0;
+		209 = "HzlDog", 1, 270, 0;
+		210 = "HzlDog", 4, 0, 1;
+		211 = "HzlDog", 4, 90, 1;
+		212 = "HzlDog", 4, 180, 1;
+		213 = "HzlDog", 4, 270, 1;
+		214 = "HzlHans";
+		215 = "HzlGift";
+		216 = "HzlMutant", 1, 0, 0;
+		217 = "HzlMutant", 1, 90, 0;
+		218 = "HzlMutant", 1, 180, 0;
+		219 = "HzlMutant", 1, 270, 0;
+		220 = "HzlMutant", 1, 0, 1;
+		221 = "HzlMutant", 1, 90, 1;
+		222 = "HzlMutant", 1, 180, 1;
+		223 = "HzlMutant", 1, 270, 1;
+		224 = "HzlSpectre";
+		225 = "HzlMG42Guard";
+		226 = "HzlAlarmGuard";
+		227 = "HzlAlarmGuard";
+		234 = "HzlMutant", 3, 0, 0;
+		235 = "HzlMutant", 3, 90, 0;
+		236 = "HzlMutant", 3, 180, 0;
+		237 = "HzlMutant", 3, 270, 0;
+		238 = "HzlMutant", 3, 0, 1;
+		239 = "HzlMutant", 3, 90, 1;
+		240 = "HzlMutant", 3, 180, 1;
+		241 = "HzlMutant", 3, 270, 1;
+		252 = "HzlMutant", 4, 0, 0;
+		253 = "HzlMutant", 4, 90, 0;
+		254 = "HzlMutant", 4, 180, 0;
+		255 = "HzlMutant", 4, 270, 0;
+		256 = "HzlMutant", 4, 0, 1;
+		257 = "HzlMutant", 4, 90, 1;
+		258 = "HzlMutant", 4, 180, 1;
+		259 = "HzlMutant", 4, 270, 1;
+		260 = "HzlInfantry1", 1, 0, 0;
+		261 = "HzlInfantry1", 1, 90, 0;
+		262 = "HzlInfantry1", 1, 180, 0;
+		263 = "HzlInfantry1", 1, 270, 0;
+		264 = "HzlInfantry1", 1, 0, 1;
+		265 = "HzlInfantry1", 1, 90, 1;
+		266 = "HzlInfantry1", 1, 180, 1;
+		267 = "HzlInfantry1", 1, 270, 1;
+		268 = "HzlInfantry1", 3, 0, 0;
+		269 = "HzlInfantry1", 3, 90, 0;
+		270 = "HzlInfantry1", 3, 180, 0;
+		271 = "HzlInfantry1", 3, 270, 0;
+		272 = "HzlInfantry1", 3, 0, 1;
+		273 = "HzlInfantry1", 3, 90, 1;
+		274 = "HzlInfantry1", 3, 180, 1;
+		275 = "HzlInfantry1", 3, 270, 1;
+		276 = "HzlInfantry1", 4, 0, 0;
+		277 = "HzlInfantry1", 4, 90, 0;
+		278 = "HzlInfantry1", 4, 180, 0;
+		279 = "HzlInfantry1", 4, 270, 0;
+		280 = "HzlInfantry1", 4, 0, 1;
+		281 = "HzlInfantry1", 4, 90, 1;
+		282 = "HzlInfantry1", 4, 180, 1;
+		283 = "HzlInfantry1", 4, 270, 1;
+		284 = "HzlInfantry2", 1, 0, 0;
+		285 = "HzlInfantry2", 1, 90, 0;
+		286 = "HzlInfantry2", 1, 180, 0;
+		287 = "HzlInfantry2", 1, 270, 0;
+		288 = "HzlInfantry2", 1, 0, 1;
+		289 = "HzlInfantry2", 1, 90, 1;
+		290 = "HzlInfantry2", 1, 180, 1;
+		291 = "HzlInfantry2", 1, 270, 1;
+		292 = "HzlInfantry2", 3, 0, 0;
+		293 = "HzlInfantry2", 3, 90, 0;
+		294 = "HzlInfantry2", 3, 180, 0;
+		295 = "HzlInfantry2", 3, 270, 0;
+		296 = "HzlInfantry2", 3, 0, 1;
+		297 = "HzlInfantry2", 3, 90, 1;
+		298 = "HzlInfantry2", 3, 180, 1;
+		299 = "HzlInfantry2", 3, 270, 1;
+		300 = "HzlInfantry2", 4, 0, 0;
+		301 = "HzlInfantry2", 4, 90, 0;
+		302 = "HzlInfantry2", 4, 180, 0;
+		303 = "HzlInfantry2", 4, 270, 0;
+		304 = "HzlInfantry2", 4, 0, 1;
+		305 = "HzlInfantry2", 4, 90, 1;
+		306 = "HzlInfantry2", 4, 180, 1;
+		307 = "HzlInfantry2", 4, 270, 1;
+		308 = "HzlOfficer2", 1, 0, 0;
+		309 = "HzlOfficer2", 1, 90, 0;
+		310 = "HzlOfficer2", 1, 180, 0;
+		311 = "HzlOfficer2", 1, 270, 0;
+		312 = "HzlOfficer2", 1, 0, 1;
+		313 = "HzlOfficer2", 1, 90, 1;
+		314 = "HzlOfficer2", 1, 180, 1;
+		315 = "HzlOfficer2", 1, 270, 1;
+		316 = "HzlOfficer2", 3, 0, 0;
+		317 = "HzlOfficer2", 3, 90, 0;
+		318 = "HzlOfficer2", 3, 180, 0;
+		319 = "HzlOfficer2", 3, 270, 0;
+		320 = "HzlOfficer2", 3, 0, 1;
+		321 = "HzlOfficer2", 3, 90, 1;
+		322 = "HzlOfficer2", 3, 180, 1;
+		323 = "HzlOfficer2", 3, 270, 1;
+		324 = "HzlOfficer2", 4, 0, 0;
+		325 = "HzlOfficer2", 4, 90, 0;
+		326 = "HzlOfficer2", 4, 180, 0;
+		327 = "HzlOfficer2", 4, 270, 0;
+		328 = "HzlOfficer2", 4, 0, 1;
+		329 = "HzlOfficer2", 4, 90, 1;
+		330 = "HzlOfficer2", 4, 180, 1;
+		331 = "HzlOfficer2", 4, 270, 1;
+		332 = "HzlSS2", 1, 0, 0;
+		333 = "HzlSS2", 1, 90, 0;
+		334 = "HzlSS2", 1, 180, 0;
+		335 = "HzlSS2", 1, 270, 0;
+		336 = "HzlSS2", 1, 0, 1;
+		337 = "HzlSS2", 1, 90, 1;
+		338 = "HzlSS2", 1, 180, 1;
+		339 = "HzlSS2", 1, 270, 1;
+		340 = "HzlSS2", 3, 0, 0;
+		341 = "HzlSS2", 3, 90, 0;
+		342 = "HzlSS2", 3, 180, 0;
+		343 = "HzlSS2", 3, 270, 0;
+		344 = "HzlSS2", 3, 0, 1;
+		345 = "HzlSS2", 3, 90, 1;
+		346 = "HzlSS2", 3, 180, 1;
+		347 = "HzlSS2", 3, 270, 1;
+		348 = "HzlSS2", 4, 0, 0;
+		349 = "HzlSS2", 4, 90, 0;
+		350 = "HzlSS2", 4, 180, 0;
+		351 = "HzlSS2", 4, 270, 0;
+		352 = "HzlSS2", 4, 0, 1;
+		353 = "HzlSS2", 4, 90, 1;
+		354 = "HzlSS2", 4, 180, 1;
+		355 = "HzlSS2", 4, 270, 1;
+		356 = "HzlOfficer3";
+		357 = "HzlOfficer3";
+		358 = "HzlOfficer4";
+		359 = "HzlOfficer4";
+		360 = "HzlPGuard";
+		361 = "HzlInfantry1";
+		362 = "HzlInfantry2";
+	}
+}

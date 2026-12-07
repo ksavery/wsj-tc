@@ -1,0 +1,340 @@
+// AnimDefs.EIS: VSWAP textures and sprite offsets
+// 138 walls, 628 sprites
+canvastexture "EIS/Wall0000" 64 64
+canvastexture "EIS/Wall0001" 64 64
+canvastexture "EIS/Wall0002" 64 64
+canvastexture "EIS/Wall0003" 64 64
+canvastexture "EIS/Wall0004" 64 64
+canvastexture "EIS/Wall0005" 64 64
+canvastexture "EIS/Wall0006" 64 64
+canvastexture "EIS/Wall0007" 64 64
+canvastexture "EIS/Wall0008" 64 64
+canvastexture "EIS/Wall0009" 64 64
+canvastexture "EIS/Wall0010" 64 64
+canvastexture "EIS/Wall0011" 64 64
+canvastexture "EIS/Wall0012" 64 64
+canvastexture "EIS/Wall0013" 64 64
+canvastexture "EIS/Wall0014" 64 64
+canvastexture "EIS/Wall0015" 64 64
+canvastexture "EIS/Wall0016" 64 64
+canvastexture "EIS/Wall0017" 64 64
+canvastexture "EIS/Wall0018" 64 64
+canvastexture "EIS/Wall0019" 64 64
+canvastexture "EIS/Wall0020" 64 64
+canvastexture "EIS/Wall0021" 64 64
+canvastexture "EIS/Wall0022" 64 64
+canvastexture "EIS/Wall0023" 64 64
+canvastexture "EIS/Wall0024" 64 64
+canvastexture "EIS/Wall0025" 64 64
+canvastexture "EIS/Wall0026" 64 64
+canvastexture "EIS/Wall0027" 64 64
+canvastexture "EIS/Wall0028" 64 64
+canvastexture "EIS/Wall0029" 64 64
+canvastexture "EIS/Wall0030" 64 64
+canvastexture "EIS/Wall0031" 64 64
+canvastexture "EIS/Wall0032" 64 64
+canvastexture "EIS/Wall0033" 64 64
+canvastexture "EIS/Wall0034" 64 64
+canvastexture "EIS/Wall0035" 64 64
+canvastexture "EIS/Wall0036" 64 64
+canvastexture "EIS/Wall0037" 64 64
+canvastexture "EIS/Wall0038" 64 64
+canvastexture "EIS/Wall0039" 64 64
+canvastexture "EIS/Wall0040" 64 64
+canvastexture "EIS/Wall0041" 64 64
+canvastexture "EIS/Wall0042" 64 64
+canvastexture "EIS/Wall0043" 64 64
+canvastexture "EIS/Wall0044" 64 64
+canvastexture "EIS/Wall0045" 64 64
+canvastexture "EIS/Wall0046" 64 64
+canvastexture "EIS/Wall0047" 64 64
+canvastexture "EIS/Wall0048" 64 64
+canvastexture "EIS/Wall0049" 64 64
+canvastexture "EIS/Wall0050" 64 64
+canvastexture "EIS/Wall0051" 64 64
+canvastexture "EIS/Wall0052" 64 64
+canvastexture "EIS/Wall0053" 64 64
+canvastexture "EIS/Wall0054" 64 64
+canvastexture "EIS/Wall0055" 64 64
+canvastexture "EIS/Wall0056" 64 64
+canvastexture "EIS/Wall0057" 64 64
+canvastexture "EIS/Wall0058" 64 64
+canvastexture "EIS/Wall0059" 64 64
+canvastexture "EIS/Wall0060" 64 64
+canvastexture "EIS/Wall0061" 64 64
+canvastexture "EIS/Wall0062" 64 64
+canvastexture "EIS/Wall0063" 64 64
+canvastexture "EIS/Wall0064" 64 64
+canvastexture "EIS/Wall0065" 64 64
+canvastexture "EIS/Wall0066" 64 64
+canvastexture "EIS/Wall0067" 64 64
+canvastexture "EIS/Wall0068" 64 64
+canvastexture "EIS/Wall0069" 64 64
+canvastexture "EIS/Wall0070" 64 64
+canvastexture "EIS/Wall0071" 64 64
+canvastexture "EIS/Wall0072" 64 64
+canvastexture "EIS/Wall0073" 64 64
+canvastexture "EIS/Wall0074" 64 64
+canvastexture "EIS/Wall0075" 64 64
+canvastexture "EIS/Wall0076" 64 64
+canvastexture "EIS/Wall0077" 64 64
+canvastexture "EIS/Wall0078" 64 64
+canvastexture "EIS/Wall0079" 64 64
+canvastexture "EIS/Wall0080" 64 64
+canvastexture "EIS/Wall0081" 64 64
+canvastexture "EIS/Wall0082" 64 64
+canvastexture "EIS/Wall0083" 64 64
+canvastexture "EIS/Wall0084" 64 64
+canvastexture "EIS/Wall0085" 64 64
+canvastexture "EIS/Wall0086" 64 64
+canvastexture "EIS/Wall0087" 64 64
+canvastexture "EIS/Wall0088" 64 64
+canvastexture "EIS/Wall0089" 64 64
+canvastexture "EIS/Wall0090" 64 64
+canvastexture "EIS/Wall0091" 64 64
+canvastexture "EIS/Wall0092" 64 64
+canvastexture "EIS/Wall0093" 64 64
+canvastexture "EIS/Wall0094" 64 64
+canvastexture "EIS/Wall0095" 64 64
+canvastexture "EIS/Wall0096" 64 64
+canvastexture "EIS/Wall0097" 64 64
+canvastexture "EIS/Wall0098" 64 64
+canvastexture "EIS/Wall0099" 64 64
+canvastexture "EIS/Wall0100" 64 64
+canvastexture "EIS/Wall0101" 64 64
+canvastexture "EIS/Wall0102" 64 64
+canvastexture "EIS/Wall0103" 64 64
+canvastexture "EIS/Wall0104" 64 64
+canvastexture "EIS/Wall0105" 64 64
+canvastexture "EIS/Wall0106" 64 64
+canvastexture "EIS/Wall0107" 64 64
+canvastexture "EIS/Wall0108" 64 64
+canvastexture "EIS/Wall0109" 64 64
+canvastexture "EIS/Wall0110" 64 64
+canvastexture "EIS/Wall0111" 64 64
+canvastexture "EIS/Wall0112" 64 64
+canvastexture "EIS/Wall0113" 64 64
+canvastexture "EIS/Wall0114" 64 64
+canvastexture "EIS/Wall0115" 64 64
+canvastexture "EIS/Wall0116" 64 64
+canvastexture "EIS/Wall0117" 64 64
+canvastexture "EIS/Wall0118" 64 64
+canvastexture "EIS/Wall0119" 64 64
+canvastexture "EIS/Wall0120" 64 64
+canvastexture "EIS/Wall0121" 64 64
+canvastexture "EIS/Wall0122" 64 64
+canvastexture "EIS/Wall0123" 64 64
+canvastexture "EIS/Wall0124" 64 64
+canvastexture "EIS/Wall0125" 64 64
+canvastexture "EIS/Wall0126" 64 64
+canvastexture "EIS/Wall0127" 64 64
+canvastexture "EIS/Wall0128" 64 64
+canvastexture "EIS/Wall0129" 64 64
+canvastexture "EIS/Wall0130" 64 64
+canvastexture "EIS/Wall0131" 64 64
+canvastexture "EIS/Wall0132" 64 64
+canvastexture "EIS/Wall0133" 64 64
+canvastexture "EIS/Wall0134" 64 64
+canvastexture "EIS/Wall0135" 64 64
+canvastexture "EIS/Wall0136" 64 64
+canvastexture "EIS/Wall0137" 64 64
+canvastexture "E011C0" 64 64 translucent offset 32 64
+canvastexture "E011D0" 64 64 translucent offset 32 64
+canvastexture "E011E0" 64 64 translucent offset 32 64
+canvastexture "E011F0" 64 64 translucent offset 32 64
+canvastexture "E011G0" 64 64 translucent offset 32 64
+canvastexture "E011H0" 64 64 translucent offset 32 64
+canvastexture "E011I0" 64 64 translucent offset 32 64
+canvastexture "E011J0" 64 64 translucent offset 32 64
+canvastexture "E016U0" 64 64 translucent offset -128 -97
+canvastexture "E016V0" 64 64 translucent offset -128 -97
+canvastexture "E016W0" 64 64 translucent offset -128 -97
+canvastexture "E016X0" 64 64 translucent offset -128 -97
+canvastexture "E016Y0" 64 64 translucent offset -128 -97
+canvastexture "E016Z0" 64 64 translucent offset -128 -97
+canvastexture "E017A0" 64 64 translucent offset -128 -97
+canvastexture "E017B0" 64 64 translucent offset -128 -97
+canvastexture "E017C0" 64 64 translucent offset -128 -97
+canvastexture "E017D0" 64 64 translucent offset -128 -97
+canvastexture "E017E0" 64 64 translucent offset -128 -97
+canvastexture "E017F0" 64 64 translucent offset -128 -97
+canvastexture "E017G0" 64 64 translucent offset -128 -97
+canvastexture "E017H0" 64 64 translucent offset -128 -97
+canvastexture "E017I0" 64 64 translucent offset -128 -97
+canvastexture "EBLTA0" 64 64 translucent offset 32 64
+canvastexture "EBLTB0" 64 64 translucent offset 32 64
+canvastexture "EST1A0" 64 64 translucent offset 32 64
+canvastexture "EST1B0" 64 64 translucent offset 32 64
+canvastexture "EST1C0" 64 64 translucent offset 32 64
+canvastexture "EST1D0" 64 64 translucent offset 32 64
+canvastexture "EST1E0" 64 64 translucent offset 32 64
+canvastexture "EST1F0" 64 64 translucent offset 32 64
+canvastexture "EST1G0" 64 64 translucent offset 32 64
+canvastexture "EST1H0" 64 64 translucent offset 32 64
+canvastexture "EST1I0" 64 64 translucent offset 32 64
+canvastexture "EST1J0" 64 64 translucent offset 32 64
+canvastexture "EST1K0" 64 64 translucent offset 32 64
+canvastexture "EST1L0" 64 64 translucent offset 32 64
+canvastexture "EST1M0" 64 64 translucent offset 32 64
+canvastexture "EST1N0" 64 64 translucent offset 32 64
+canvastexture "EST1O0" 64 64 translucent offset 32 64
+canvastexture "ESNWE1" 64 64 translucent offset 32 64
+canvastexture "ESNWE2" 64 64 translucent offset 32 64
+canvastexture "ESNWE3" 64 64 translucent offset 32 64
+canvastexture "ESNWE4" 64 64 translucent offset 32 64
+canvastexture "ESNWE5" 64 64 translucent offset 32 64
+canvastexture "ESNWE6" 64 64 translucent offset 32 64
+canvastexture "ESNWE7" 64 64 translucent offset 32 64
+canvastexture "ESNWE8" 64 64 translucent offset 32 64
+canvastexture "ESNWA1" 64 64 translucent offset 32 64
+canvastexture "ESNWA2" 64 64 translucent offset 32 64
+canvastexture "ESNWA3" 64 64 translucent offset 32 64
+canvastexture "ESNWA4" 64 64 translucent offset 32 64
+canvastexture "ESNWA5" 64 64 translucent offset 32 64
+canvastexture "ESNWA6" 64 64 translucent offset 32 64
+canvastexture "ESNWA7" 64 64 translucent offset 32 64
+canvastexture "ESNWA8" 64 64 translucent offset 32 64
+canvastexture "ESNWB1" 64 64 translucent offset 32 64
+canvastexture "ESNWB2" 64 64 translucent offset 32 64
+canvastexture "ESNWB3" 64 64 translucent offset 32 64
+canvastexture "ESNWB4" 64 64 translucent offset 32 64
+canvastexture "ESNWB5" 64 64 translucent offset 32 64
+canvastexture "ESNWB6" 64 64 translucent offset 32 64
+canvastexture "ESNWB7" 64 64 translucent offset 32 64
+canvastexture "ESNWB8" 64 64 translucent offset 32 64
+canvastexture "ESNWC1" 64 64 translucent offset 32 64
+canvastexture "ESNWC2" 64 64 translucent offset 32 64
+canvastexture "ESNWC3" 64 64 translucent offset 32 64
+canvastexture "ESNWC4" 64 64 translucent offset 32 64
+canvastexture "ESNWC5" 64 64 translucent offset 32 64
+canvastexture "ESNWC6" 64 64 translucent offset 32 64
+canvastexture "ESNWC7" 64 64 translucent offset 32 64
+canvastexture "ESNWC8" 64 64 translucent offset 32 64
+canvastexture "ESNWD1" 64 64 translucent offset 32 64
+canvastexture "ESNWD2" 64 64 translucent offset 32 64
+canvastexture "ESNWD3" 64 64 translucent offset 32 64
+canvastexture "ESNWD4" 64 64 translucent offset 32 64
+canvastexture "ESNWD5" 64 64 translucent offset 32 64
+canvastexture "ESNWD6" 64 64 translucent offset 32 64
+canvastexture "ESNWD7" 64 64 translucent offset 32 64
+canvastexture "ESNWD8" 64 64 translucent offset 32 64
+canvastexture "ESNWJ0" 64 64 translucent offset 32 64
+canvastexture "ESNWK0" 64 64 translucent offset 32 64
+canvastexture "ESNWL0" 64 64 translucent offset 32 64
+canvastexture "ESNWM0" 64 64 translucent offset 32 64
+canvastexture "ESNWF0" 64 64 translucent offset 32 64
+canvastexture "ESNWN0" 64 64 translucent offset 32 64
+canvastexture "ESNWG0" 64 64 translucent offset 32 64
+canvastexture "ESNWH0" 64 64 translucent offset 32 64
+canvastexture "ESNWI0" 64 64 translucent offset 32 64
+canvastexture "ECYBA1" 64 64 translucent offset 32 64
+canvastexture "ECYBA2" 64 64 translucent offset 32 64
+canvastexture "ECYBA3" 64 64 translucent offset 32 64
+canvastexture "ECYBA4" 64 64 translucent offset 32 64
+canvastexture "ECYBA5" 64 64 translucent offset 32 64
+canvastexture "ECYBA6" 64 64 translucent offset 32 64
+canvastexture "ECYBA7" 64 64 translucent offset 32 64
+canvastexture "ECYBA8" 64 64 translucent offset 32 64
+canvastexture "ECYBB1" 64 64 translucent offset 32 64
+canvastexture "ECYBB2" 64 64 translucent offset 32 64
+canvastexture "ECYBB3" 64 64 translucent offset 32 64
+canvastexture "ECYBB4" 64 64 translucent offset 32 64
+canvastexture "ECYBB5" 64 64 translucent offset 32 64
+canvastexture "ECYBB6" 64 64 translucent offset 32 64
+canvastexture "ECYBB7" 64 64 translucent offset 32 64
+canvastexture "ECYBB8" 64 64 translucent offset 32 64
+canvastexture "ECYBC1" 64 64 translucent offset 32 64
+canvastexture "ECYBC2" 64 64 translucent offset 32 64
+canvastexture "ECYBC3" 64 64 translucent offset 32 64
+canvastexture "ECYBC4" 64 64 translucent offset 32 64
+canvastexture "ECYBC5" 64 64 translucent offset 32 64
+canvastexture "ECYBC6" 64 64 translucent offset 32 64
+canvastexture "ECYBC7" 64 64 translucent offset 32 64
+canvastexture "ECYBC8" 64 64 translucent offset 32 64
+canvastexture "ECYBD1" 64 64 translucent offset 32 64
+canvastexture "ECYBD2" 64 64 translucent offset 32 64
+canvastexture "ECYBD3" 64 64 translucent offset 32 64
+canvastexture "ECYBD4" 64 64 translucent offset 32 64
+canvastexture "ECYBD5" 64 64 translucent offset 32 64
+canvastexture "ECYBD6" 64 64 translucent offset 32 64
+canvastexture "ECYBD7" 64 64 translucent offset 32 64
+canvastexture "ECYBD8" 64 64 translucent offset 32 64
+canvastexture "ECYBK0" 64 64 translucent offset 32 64
+canvastexture "ECYBL0" 64 64 translucent offset 32 64
+canvastexture "ECYBM0" 64 64 translucent offset 32 64
+canvastexture "ECYBN0" 64 64 translucent offset 32 64
+canvastexture "ECYBG0" 64 64 translucent offset 32 64
+canvastexture "ECYBH0" 64 64 translucent offset 32 64
+canvastexture "ECYBI0" 64 64 translucent offset 32 64
+canvastexture "ESCIE1" 64 64 translucent offset 32 64
+canvastexture "ESCIE2" 64 64 translucent offset 32 64
+canvastexture "ESCIE3" 64 64 translucent offset 32 64
+canvastexture "ESCIE4" 64 64 translucent offset 32 64
+canvastexture "ESCIE5" 64 64 translucent offset 32 64
+canvastexture "ESCIE6" 64 64 translucent offset 32 64
+canvastexture "ESCIE7" 64 64 translucent offset 32 64
+canvastexture "ESCIE8" 64 64 translucent offset 32 64
+canvastexture "ESCIA1" 64 64 translucent offset 32 64
+canvastexture "ESCIA2" 64 64 translucent offset 32 64
+canvastexture "ESCIA3" 64 64 translucent offset 32 64
+canvastexture "ESCIA4" 64 64 translucent offset 32 64
+canvastexture "ESCIA5" 64 64 translucent offset 32 64
+canvastexture "ESCIA6" 64 64 translucent offset 32 64
+canvastexture "ESCIA7" 64 64 translucent offset 32 64
+canvastexture "ESCIA8" 64 64 translucent offset 32 64
+canvastexture "ESCIB1" 64 64 translucent offset 32 64
+canvastexture "ESCIB2" 64 64 translucent offset 32 64
+canvastexture "ESCIB3" 64 64 translucent offset 32 64
+canvastexture "ESCIB4" 64 64 translucent offset 32 64
+canvastexture "ESCIB5" 64 64 translucent offset 32 64
+canvastexture "ESCIB6" 64 64 translucent offset 32 64
+canvastexture "ESCIB7" 64 64 translucent offset 32 64
+canvastexture "ESCIB8" 64 64 translucent offset 32 64
+canvastexture "ESCIC1" 64 64 translucent offset 32 64
+canvastexture "ESCIC2" 64 64 translucent offset 32 64
+canvastexture "ESCIC3" 64 64 translucent offset 32 64
+canvastexture "ESCIC4" 64 64 translucent offset 32 64
+canvastexture "ESCIC5" 64 64 translucent offset 32 64
+canvastexture "ESCIC6" 64 64 translucent offset 32 64
+canvastexture "ESCIC7" 64 64 translucent offset 32 64
+canvastexture "ESCIC8" 64 64 translucent offset 32 64
+canvastexture "ESCID1" 64 64 translucent offset 32 64
+canvastexture "ESCID2" 64 64 translucent offset 32 64
+canvastexture "ESCID3" 64 64 translucent offset 32 64
+canvastexture "ESCID4" 64 64 translucent offset 32 64
+canvastexture "ESCID5" 64 64 translucent offset 32 64
+canvastexture "ESCID6" 64 64 translucent offset 32 64
+canvastexture "ESCID7" 64 64 translucent offset 32 64
+canvastexture "ESCID8" 64 64 translucent offset 32 64
+canvastexture "ESCIJ0" 64 64 translucent offset 32 64
+canvastexture "ESCIK0" 64 64 translucent offset 32 64
+canvastexture "ESCIL0" 64 64 translucent offset 32 64
+canvastexture "ESCIM0" 64 64 translucent offset 32 64
+canvastexture "ESCIF0" 64 64 translucent offset 32 64
+canvastexture "ESCIN0" 64 64 translucent offset 32 64
+canvastexture "ESCIG0" 64 64 translucent offset 32 64
+canvastexture "ESCIH0" 64 64 translucent offset 32 64
+canvastexture "EUBRA0" 64 64 translucent offset 32 64
+canvastexture "EUBRB0" 64 64 translucent offset 32 64
+canvastexture "EUBRC0" 64 64 translucent offset 32 64
+canvastexture "EUBRD0" 64 64 translucent offset 32 64
+canvastexture "EUBRE0" 64 64 translucent offset 32 64
+canvastexture "EUBRF0" 64 64 translucent offset 32 64
+canvastexture "EUBRG0" 64 64 translucent offset 32 64
+canvastexture "EUBRH0" 64 64 translucent offset 32 64
+canvastexture "EUBRI0" 64 64 translucent offset 32 64
+canvastexture "EUBRJ0" 64 64 translucent offset 32 64
+canvastexture "EUBRK0" 64 64 translucent offset 32 64
+canvastexture "EUBRL0" 64 64 translucent offset 32 64
+canvastexture "EUBRM0" 64 64 translucent offset 32 64
+canvastexture "EIRNA0" 64 64 translucent offset 32 64
+canvastexture "EIRNB0" 64 64 translucent offset 32 64
+canvastexture "EIRNC0" 64 64 translucent offset 32 64
+canvastexture "EIRND0" 64 64 translucent offset 32 64
+canvastexture "ETURA0" 64 64 translucent offset 32 64
+canvastexture "ETURB0" 64 64 translucent offset 32 64
+canvastexture "ETURC0" 64 64 translucent offset 32 64
+canvastexture "E024A0" 64 64 translucent offset 32 64
+canvastexture "E024B0" 64 64 translucent offset 32 64
+canvastexture "E024C0" 64 64 translucent offset 32 64
+canvastexture "E024D0" 64 64 translucent offset 32 64

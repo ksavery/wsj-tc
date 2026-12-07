@@ -1,0 +1,126 @@
+// Per-game door and pushwall sound sequences (selected via WsjTcExtension.DoorSound).
+
+:CTODOOROPEN
+	Volume 127
+	PlayUntilDone cto/opendoor
+	NoStopCutoff
+end
+
+:CTODOORCLOSE
+	Volume 127
+	PlayUntilDone cto/closedoor
+	NoStopCutoff
+end
+
+[CTODOOR
+	Door 11
+	0 CTODOOROPEN
+	1 CTODOORCLOSE
+]
+
+:CTOPUSHWALL
+	Door 12
+	Volume 127
+	PlayUntilDone cto/pushwall
+	NoStopCutoff
+end
+
+:HZLDOOROPEN
+	Volume 127
+	PlayUntilDone hzl/opendoor
+	NoStopCutoff
+end
+
+:HZLDOORCLOSE
+	Volume 127
+	PlayUntilDone hzl/closedoor
+	NoStopCutoff
+end
+
+[HZLDOOR
+	Door 13
+	0 HZLDOOROPEN
+	1 HZLDOORCLOSE
+]
+
+:HZLPUSHWALL
+	Door 14
+	Volume 127
+	PlayUntilDone hzl/pushwall
+	NoStopCutoff
+end
+
+:COTDOOROPEN
+	Volume 127
+	PlayUntilDone cot/opendoor
+	NoStopCutoff
+end
+
+:COTDOORCLOSE
+	Volume 127
+	PlayUntilDone cot/closedoor
+	NoStopCutoff
+end
+
+[COTDOOR
+	Door 15
+	0 COTDOOROPEN
+	1 COTDOORCLOSE
+]
+
+:COTPUSHWALL
+	Door 16
+	Volume 127
+	PlayUntilDone cot/pushwall
+	NoStopCutoff
+end
+
+:CTKDOOROPEN
+	Volume 127
+	PlayUntilDone ctk/opendoor
+	NoStopCutoff
+end
+
+:CTKDOORCLOSE
+	Volume 127
+	PlayUntilDone ctk/closedoor
+	NoStopCutoff
+end
+
+[CTKDOOR
+	Door 17
+	0 CTKDOOROPEN
+	1 CTKDOORCLOSE
+]
+
+:CTKPUSHWALL
+	Door 18
+	Volume 127
+	PlayUntilDone ctk/pushwall
+	NoStopCutoff
+end
+
+:EISDOOROPEN
+	Volume 127
+	PlayUntilDone eis/opendoor
+	NoStopCutoff
+end
+
+:EISDOORCLOSE
+	Volume 127
+	PlayUntilDone eis/closedoor
+	NoStopCutoff
+end
+
+[EISDOOR
+	Door 19
+	0 EISDOOROPEN
+	1 EISDOORCLOSE
+]
+
+:EISPUSHWALL
+	Door 20
+	Volume 127
+	PlayUntilDone eis/pushwall
+	NoStopCutoff
+end

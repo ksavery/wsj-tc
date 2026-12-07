@@ -1,0 +1,379 @@
+// Operation: Heimzahlung (HZL) canvas textures (136 walls, 677 sprites).
+canvastexture "HZL/Wall0000" 64 64
+canvastexture "HZL/Wall0001" 64 64
+canvastexture "HZL/Wall0002" 64 64
+canvastexture "HZL/Wall0003" 64 64
+canvastexture "HZL/Wall0004" 64 64
+canvastexture "HZL/Wall0005" 64 64
+canvastexture "HZL/Wall0006" 64 64
+canvastexture "HZL/Wall0007" 64 64
+canvastexture "HZL/Wall0008" 64 64
+canvastexture "HZL/Wall0009" 64 64
+canvastexture "HZL/Wall0010" 64 64
+canvastexture "HZL/Wall0011" 64 64
+canvastexture "HZL/Wall0012" 64 64
+canvastexture "HZL/Wall0013" 64 64
+canvastexture "HZL/Wall0014" 64 64
+canvastexture "HZL/Wall0015" 64 64
+canvastexture "HZL/Wall0016" 64 64
+canvastexture "HZL/Wall0017" 64 64
+canvastexture "HZL/Wall0018" 64 64
+canvastexture "HZL/Wall0019" 64 64
+canvastexture "HZL/Wall0020" 64 64
+canvastexture "HZL/Wall0021" 64 64
+canvastexture "HZL/Wall0022" 64 64
+canvastexture "HZL/Wall0023" 64 64
+canvastexture "HZL/Wall0024" 64 64
+canvastexture "HZL/Wall0025" 64 64
+canvastexture "HZL/Wall0026" 64 64
+canvastexture "HZL/Wall0027" 64 64
+canvastexture "HZL/Wall0028" 64 64
+canvastexture "HZL/Wall0029" 64 64
+canvastexture "HZL/Wall0030" 64 64
+canvastexture "HZL/Wall0031" 64 64
+canvastexture "HZL/Wall0032" 64 64
+canvastexture "HZL/Wall0033" 64 64
+canvastexture "HZL/Wall0034" 64 64
+canvastexture "HZL/Wall0035" 64 64
+canvastexture "HZL/Wall0036" 64 64
+canvastexture "HZL/Wall0037" 64 64
+canvastexture "HZL/Wall0038" 64 64
+canvastexture "HZL/Wall0039" 64 64
+canvastexture "HZL/Wall0040" 64 64
+canvastexture "HZL/Wall0041" 64 64
+canvastexture "HZL/Wall0042" 64 64
+canvastexture "HZL/Wall0043" 64 64
+canvastexture "HZL/Wall0044" 64 64
+canvastexture "HZL/Wall0045" 64 64
+canvastexture "HZL/Wall0046" 64 64
+canvastexture "HZL/Wall0047" 64 64
+canvastexture "HZL/Wall0048" 64 64
+canvastexture "HZL/Wall0049" 64 64
+canvastexture "HZL/Wall0050" 64 64
+canvastexture "HZL/Wall0051" 64 64
+canvastexture "HZL/Wall0052" 64 64
+canvastexture "HZL/Wall0053" 64 64
+canvastexture "HZL/Wall0054" 64 64
+canvastexture "HZL/Wall0055" 64 64
+canvastexture "HZL/Wall0056" 64 64
+canvastexture "HZL/Wall0057" 64 64
+canvastexture "HZL/Wall0058" 64 64
+canvastexture "HZL/Wall0059" 64 64
+canvastexture "HZL/Wall0060" 64 64
+canvastexture "HZL/Wall0061" 64 64
+canvastexture "HZL/Wall0062" 64 64
+canvastexture "HZL/Wall0063" 64 64
+canvastexture "HZL/Wall0064" 64 64
+canvastexture "HZL/Wall0065" 64 64
+canvastexture "HZL/Wall0066" 64 64
+canvastexture "HZL/Wall0067" 64 64
+canvastexture "HZL/Wall0068" 64 64
+canvastexture "HZL/Wall0069" 64 64
+canvastexture "HZL/Wall0070" 64 64
+canvastexture "HZL/Wall0071" 64 64
+canvastexture "HZL/Wall0072" 64 64
+canvastexture "HZL/Wall0073" 64 64
+canvastexture "HZL/Wall0074" 64 64
+canvastexture "HZL/Wall0075" 64 64
+canvastexture "HZL/Wall0076" 64 64
+canvastexture "HZL/Wall0077" 64 64
+canvastexture "HZL/Wall0078" 64 64
+canvastexture "HZL/Wall0079" 64 64
+canvastexture "HZL/Wall0080" 64 64
+canvastexture "HZL/Wall0081" 64 64
+canvastexture "HZL/Wall0082" 64 64
+canvastexture "HZL/Wall0083" 64 64
+canvastexture "HZL/Wall0084" 64 64
+canvastexture "HZL/Wall0085" 64 64
+canvastexture "HZL/Wall0086" 64 64
+canvastexture "HZL/Wall0087" 64 64
+canvastexture "HZL/Wall0088" 64 64
+canvastexture "HZL/Wall0089" 64 64
+canvastexture "HZL/Wall0090" 64 64
+canvastexture "HZL/Wall0091" 64 64
+canvastexture "HZL/Wall0092" 64 64
+canvastexture "HZL/Wall0093" 64 64
+canvastexture "HZL/Wall0094" 64 64
+canvastexture "HZL/Wall0095" 64 64
+canvastexture "HZL/Wall0096" 64 64
+canvastexture "HZL/Wall0097" 64 64
+canvastexture "HZL/Wall0098" 64 64
+canvastexture "HZL/Wall0099" 64 64
+canvastexture "HZL/Wall0100" 64 64
+canvastexture "HZL/Wall0101" 64 64
+canvastexture "HZL/Wall0102" 64 64
+canvastexture "HZL/Wall0103" 64 64
+canvastexture "HZL/Wall0104" 64 64
+canvastexture "HZL/Wall0105" 64 64
+canvastexture "HZL/Wall0106" 64 64
+canvastexture "HZL/Wall0107" 64 64
+canvastexture "HZL/Wall0108" 64 64
+canvastexture "HZL/Wall0109" 64 64
+canvastexture "HZL/Wall0110" 64 64
+canvastexture "HZL/Wall0111" 64 64
+canvastexture "HZL/Wall0112" 64 64
+canvastexture "HZL/Wall0113" 64 64
+canvastexture "HZL/Wall0114" 64 64
+canvastexture "HZL/Wall0115" 64 64
+canvastexture "HZL/Wall0116" 64 64
+canvastexture "HZL/Wall0117" 64 64
+canvastexture "HZL/Wall0118" 64 64
+canvastexture "HZL/Wall0119" 64 64
+canvastexture "HZL/Wall0120" 64 64
+canvastexture "HZL/Wall0121" 64 64
+canvastexture "HZL/Wall0122" 64 64
+canvastexture "HZL/Wall0123" 64 64
+canvastexture "HZL/Wall0124" 64 64
+canvastexture "HZL/Wall0125" 64 64
+canvastexture "HZL/Wall0126" 64 64
+canvastexture "HZL/Wall0127" 64 64
+canvastexture "HZL/Wall0128" 64 64
+canvastexture "HZL/Wall0129" 64 64
+canvastexture "HZL/Wall0130" 64 64
+canvastexture "HZL/Wall0131" 64 64
+canvastexture "HZL/Wall0132" 64 64
+canvastexture "HZL/Wall0133" 64 64
+canvastexture "HZL/Wall0134" 64 64
+canvastexture "HZL/Wall0135" 64 64
+canvastexture "H000B0" 64 64 translucent offset 32 64
+canvastexture "H016U0" 64 64 translucent offset 32 64
+canvastexture "H016V0" 64 64 translucent offset 32 64
+canvastexture "H016W0" 64 64 translucent offset 32 64
+canvastexture "H016X0" 64 64 translucent offset 32 64
+canvastexture "H016Y0" 64 64 translucent offset 32 64
+canvastexture "H016Z0" 64 64 translucent offset 32 64
+canvastexture "H017A0" 64 64 translucent offset 32 64
+canvastexture "H017B0" 64 64 translucent offset 32 64
+canvastexture "HIN1E1" 64 64 translucent offset 32 64
+canvastexture "HIN1E2" 64 64 translucent offset 32 64
+canvastexture "HIN1E3" 64 64 translucent offset 32 64
+canvastexture "HIN1E4" 64 64 translucent offset 32 64
+canvastexture "HIN1E5" 64 64 translucent offset 32 64
+canvastexture "HIN1E6" 64 64 translucent offset 32 64
+canvastexture "HIN1E7" 64 64 translucent offset 32 64
+canvastexture "HIN1E8" 64 64 translucent offset 32 64
+canvastexture "HIN1A1" 64 64 translucent offset 32 64
+canvastexture "HIN1A2" 64 64 translucent offset 32 64
+canvastexture "HIN1A3" 64 64 translucent offset 32 64
+canvastexture "HIN1A4" 64 64 translucent offset 32 64
+canvastexture "HIN1A5" 64 64 translucent offset 32 64
+canvastexture "HIN1A6" 64 64 translucent offset 32 64
+canvastexture "HIN1A7" 64 64 translucent offset 32 64
+canvastexture "HIN1A8" 64 64 translucent offset 32 64
+canvastexture "HIN1B1" 64 64 translucent offset 32 64
+canvastexture "HIN1B2" 64 64 translucent offset 32 64
+canvastexture "HIN1B3" 64 64 translucent offset 32 64
+canvastexture "HIN1B4" 64 64 translucent offset 32 64
+canvastexture "HIN1B5" 64 64 translucent offset 32 64
+canvastexture "HIN1B6" 64 64 translucent offset 32 64
+canvastexture "HIN1B7" 64 64 translucent offset 32 64
+canvastexture "HIN1B8" 64 64 translucent offset 32 64
+canvastexture "HIN1C1" 64 64 translucent offset 32 64
+canvastexture "HIN1C2" 64 64 translucent offset 32 64
+canvastexture "HIN1C3" 64 64 translucent offset 32 64
+canvastexture "HIN1C4" 64 64 translucent offset 32 64
+canvastexture "HIN1C5" 64 64 translucent offset 32 64
+canvastexture "HIN1C6" 64 64 translucent offset 32 64
+canvastexture "HIN1C7" 64 64 translucent offset 32 64
+canvastexture "HIN1C8" 64 64 translucent offset 32 64
+canvastexture "HIN1D1" 64 64 translucent offset 32 64
+canvastexture "HIN1D2" 64 64 translucent offset 32 64
+canvastexture "HIN1D3" 64 64 translucent offset 32 64
+canvastexture "HIN1D4" 64 64 translucent offset 32 64
+canvastexture "HIN1D5" 64 64 translucent offset 32 64
+canvastexture "HIN1D6" 64 64 translucent offset 32 64
+canvastexture "HIN1D7" 64 64 translucent offset 32 64
+canvastexture "HIN1D8" 64 64 translucent offset 32 64
+canvastexture "HIN1G0" 64 64 translucent offset 32 64
+canvastexture "HIN1H0" 64 64 translucent offset 32 64
+canvastexture "HIN1I0" 64 64 translucent offset 32 64
+canvastexture "HIN1F0" 64 64 translucent offset 32 64
+canvastexture "HIN2E1" 64 64 translucent offset 32 64
+canvastexture "HIN2E2" 64 64 translucent offset 32 64
+canvastexture "HIN2E3" 64 64 translucent offset 32 64
+canvastexture "HIN2E4" 64 64 translucent offset 32 64
+canvastexture "HIN2E5" 64 64 translucent offset 32 64
+canvastexture "HIN2E6" 64 64 translucent offset 32 64
+canvastexture "HIN2E7" 64 64 translucent offset 32 64
+canvastexture "HIN2E8" 64 64 translucent offset 32 64
+canvastexture "HIN2A1" 64 64 translucent offset 32 64
+canvastexture "HIN2A2" 64 64 translucent offset 32 64
+canvastexture "HIN2A3" 64 64 translucent offset 32 64
+canvastexture "HIN2A4" 64 64 translucent offset 32 64
+canvastexture "HIN2A5" 64 64 translucent offset 32 64
+canvastexture "HIN2A6" 64 64 translucent offset 32 64
+canvastexture "HIN2A7" 64 64 translucent offset 32 64
+canvastexture "HIN2A8" 64 64 translucent offset 32 64
+canvastexture "HIN2B1" 64 64 translucent offset 32 64
+canvastexture "HIN2B2" 64 64 translucent offset 32 64
+canvastexture "HIN2B3" 64 64 translucent offset 32 64
+canvastexture "HIN2B4" 64 64 translucent offset 32 64
+canvastexture "HIN2B5" 64 64 translucent offset 32 64
+canvastexture "HIN2B6" 64 64 translucent offset 32 64
+canvastexture "HIN2B7" 64 64 translucent offset 32 64
+canvastexture "HIN2B8" 64 64 translucent offset 32 64
+canvastexture "HIN2C1" 64 64 translucent offset 32 64
+canvastexture "HIN2C2" 64 64 translucent offset 32 64
+canvastexture "HIN2C3" 64 64 translucent offset 32 64
+canvastexture "HIN2C4" 64 64 translucent offset 32 64
+canvastexture "HIN2C5" 64 64 translucent offset 32 64
+canvastexture "HIN2C6" 64 64 translucent offset 32 64
+canvastexture "HIN2C7" 64 64 translucent offset 32 64
+canvastexture "HIN2C8" 64 64 translucent offset 32 64
+canvastexture "HIN2D1" 64 64 translucent offset 32 64
+canvastexture "HIN2D2" 64 64 translucent offset 32 64
+canvastexture "HIN2D3" 64 64 translucent offset 32 64
+canvastexture "HIN2D4" 64 64 translucent offset 32 64
+canvastexture "HIN2D5" 64 64 translucent offset 32 64
+canvastexture "HIN2D6" 64 64 translucent offset 32 64
+canvastexture "HIN2D7" 64 64 translucent offset 32 64
+canvastexture "HIN2D8" 64 64 translucent offset 32 64
+canvastexture "HIN2G0" 64 64 translucent offset 32 64
+canvastexture "HIN2H0" 64 64 translucent offset 32 64
+canvastexture "HIN2I0" 64 64 translucent offset 32 64
+canvastexture "HIN2F0" 64 64 translucent offset 32 64
+canvastexture "HOF2E1" 64 64 translucent offset 32 64
+canvastexture "HOF2E2" 64 64 translucent offset 32 64
+canvastexture "HOF2E3" 64 64 translucent offset 32 64
+canvastexture "HOF2E4" 64 64 translucent offset 32 64
+canvastexture "HOF2E5" 64 64 translucent offset 32 64
+canvastexture "HOF2E6" 64 64 translucent offset 32 64
+canvastexture "HOF2E7" 64 64 translucent offset 32 64
+canvastexture "HOF2E8" 64 64 translucent offset 32 64
+canvastexture "HOF2A1" 64 64 translucent offset 32 64
+canvastexture "HOF2A2" 64 64 translucent offset 32 64
+canvastexture "HOF2A3" 64 64 translucent offset 32 64
+canvastexture "HOF2A4" 64 64 translucent offset 32 64
+canvastexture "HOF2A5" 64 64 translucent offset 32 64
+canvastexture "HOF2A6" 64 64 translucent offset 32 64
+canvastexture "HOF2A7" 64 64 translucent offset 32 64
+canvastexture "HOF2A8" 64 64 translucent offset 32 64
+canvastexture "HOF2B1" 64 64 translucent offset 32 64
+canvastexture "HOF2B2" 64 64 translucent offset 32 64
+canvastexture "HOF2B3" 64 64 translucent offset 32 64
+canvastexture "HOF2B4" 64 64 translucent offset 32 64
+canvastexture "HOF2B5" 64 64 translucent offset 32 64
+canvastexture "HOF2B6" 64 64 translucent offset 32 64
+canvastexture "HOF2B7" 64 64 translucent offset 32 64
+canvastexture "HOF2B8" 64 64 translucent offset 32 64
+canvastexture "HOF2C1" 64 64 translucent offset 32 64
+canvastexture "HOF2C2" 64 64 translucent offset 32 64
+canvastexture "HOF2C3" 64 64 translucent offset 32 64
+canvastexture "HOF2C4" 64 64 translucent offset 32 64
+canvastexture "HOF2C5" 64 64 translucent offset 32 64
+canvastexture "HOF2C6" 64 64 translucent offset 32 64
+canvastexture "HOF2C7" 64 64 translucent offset 32 64
+canvastexture "HOF2C8" 64 64 translucent offset 32 64
+canvastexture "HOF2D1" 64 64 translucent offset 32 64
+canvastexture "HOF2D2" 64 64 translucent offset 32 64
+canvastexture "HOF2D3" 64 64 translucent offset 32 64
+canvastexture "HOF2D4" 64 64 translucent offset 32 64
+canvastexture "HOF2D5" 64 64 translucent offset 32 64
+canvastexture "HOF2D6" 64 64 translucent offset 32 64
+canvastexture "HOF2D7" 64 64 translucent offset 32 64
+canvastexture "HOF2D8" 64 64 translucent offset 32 64
+canvastexture "HOF2F0" 64 64 translucent offset 32 64
+canvastexture "HOF2K0" 64 64 translucent offset 32 64
+canvastexture "HOF2L0" 64 64 translucent offset 32 64
+canvastexture "HOF2M0" 64 64 translucent offset 32 64
+canvastexture "HOF2J0" 64 64 translucent offset 32 64
+canvastexture "HOF2N0" 64 64 translucent offset 32 64
+canvastexture "HOF2G0" 64 64 translucent offset 32 64
+canvastexture "HOF2H0" 64 64 translucent offset 32 64
+canvastexture "HOF2I0" 64 64 translucent offset 32 64
+canvastexture "HOF3A0" 64 64 translucent offset 32 64
+canvastexture "HOF3B0" 64 64 translucent offset 32 64
+canvastexture "HOF3C0" 64 64 translucent offset 32 64
+canvastexture "HOF3D0" 64 64 translucent offset 32 64
+canvastexture "HOF3E0" 64 64 translucent offset 32 64
+canvastexture "HOF3F0" 64 64 translucent offset 32 64
+canvastexture "HOF3G0" 64 64 translucent offset 32 64
+canvastexture "HOF3H0" 64 64 translucent offset 32 64
+canvastexture "HOF4A0" 64 64 translucent offset 32 64
+canvastexture "HOF4B0" 64 64 translucent offset 32 64
+canvastexture "HOF4C0" 64 64 translucent offset 32 64
+canvastexture "HOF4D0" 64 64 translucent offset 32 64
+canvastexture "HOF4E0" 64 64 translucent offset 32 64
+canvastexture "HOF4F0" 64 64 translucent offset 32 64
+canvastexture "HOF4G0" 64 64 translucent offset 32 64
+canvastexture "HOF4H0" 64 64 translucent offset 32 64
+canvastexture "HMG2A0" 64 64 translucent offset 32 64
+canvastexture "HMG2B0" 64 64 translucent offset 32 64
+canvastexture "HMG2C0" 64 64 translucent offset 32 64
+canvastexture "H023C0" 64 64 translucent offset 32 64
+canvastexture "H023D0" 64 64 translucent offset 32 64
+canvastexture "H023E0" 64 64 translucent offset 32 64
+canvastexture "H023F0" 64 64 translucent offset 32 64
+canvastexture "H023G0" 64 64 translucent offset 32 64
+canvastexture "H023H0" 64 64 translucent offset 32 64
+canvastexture "H023I0" 64 64 translucent offset 32 64
+canvastexture "H023J0" 64 64 translucent offset 32 64
+canvastexture "H023K0" 64 64 translucent offset 32 64
+canvastexture "H023L0" 64 64 translucent offset 32 64
+canvastexture "HSS2E1" 64 64 translucent offset 32 64
+canvastexture "HSS2E2" 64 64 translucent offset 32 64
+canvastexture "HSS2E3" 64 64 translucent offset 32 64
+canvastexture "HSS2E4" 64 64 translucent offset 32 64
+canvastexture "HSS2E5" 64 64 translucent offset 32 64
+canvastexture "HSS2E6" 64 64 translucent offset 32 64
+canvastexture "HSS2E7" 64 64 translucent offset 32 64
+canvastexture "HSS2E8" 64 64 translucent offset 32 64
+canvastexture "HSS2A1" 64 64 translucent offset 32 64
+canvastexture "HSS2A2" 64 64 translucent offset 32 64
+canvastexture "HSS2A3" 64 64 translucent offset 32 64
+canvastexture "HSS2A4" 64 64 translucent offset 32 64
+canvastexture "HSS2A5" 64 64 translucent offset 32 64
+canvastexture "HSS2A6" 64 64 translucent offset 32 64
+canvastexture "HSS2A7" 64 64 translucent offset 32 64
+canvastexture "HSS2A8" 64 64 translucent offset 32 64
+canvastexture "HSS2B1" 64 64 translucent offset 32 64
+canvastexture "HSS2B2" 64 64 translucent offset 32 64
+canvastexture "HSS2B3" 64 64 translucent offset 32 64
+canvastexture "HSS2B4" 64 64 translucent offset 32 64
+canvastexture "HSS2B5" 64 64 translucent offset 32 64
+canvastexture "HSS2B6" 64 64 translucent offset 32 64
+canvastexture "HSS2B7" 64 64 translucent offset 32 64
+canvastexture "HSS2B8" 64 64 translucent offset 32 64
+canvastexture "HSS2C1" 64 64 translucent offset 32 64
+canvastexture "HSS2C2" 64 64 translucent offset 32 64
+canvastexture "HSS2C3" 64 64 translucent offset 32 64
+canvastexture "HSS2C4" 64 64 translucent offset 32 64
+canvastexture "HSS2C5" 64 64 translucent offset 32 64
+canvastexture "HSS2C6" 64 64 translucent offset 32 64
+canvastexture "HSS2C7" 64 64 translucent offset 32 64
+canvastexture "HSS2C8" 64 64 translucent offset 32 64
+canvastexture "HSS2D1" 64 64 translucent offset 32 64
+canvastexture "HSS2D2" 64 64 translucent offset 32 64
+canvastexture "HSS2D3" 64 64 translucent offset 32 64
+canvastexture "HSS2D4" 64 64 translucent offset 32 64
+canvastexture "HSS2D5" 64 64 translucent offset 32 64
+canvastexture "HSS2D6" 64 64 translucent offset 32 64
+canvastexture "HSS2D7" 64 64 translucent offset 32 64
+canvastexture "HSS2D8" 64 64 translucent offset 32 64
+canvastexture "HSS2F0" 64 64 translucent offset 32 64
+canvastexture "HSS2K0" 64 64 translucent offset 32 64
+canvastexture "HSS2L0" 64 64 translucent offset 32 64
+canvastexture "HSS2M0" 64 64 translucent offset 32 64
+canvastexture "HSS2J0" 64 64 translucent offset 32 64
+canvastexture "HSS2N0" 64 64 translucent offset 32 64
+canvastexture "HSS2G0" 64 64 translucent offset 32 64
+canvastexture "HSS2H0" 64 64 translucent offset 32 64
+canvastexture "HSS2I0" 64 64 translucent offset 32 64
+canvastexture "H025J0" 64 64 translucent offset 32 64
+canvastexture "H025K0" 64 64 translucent offset 32 64
+canvastexture "H025L0" 64 64 translucent offset 32 64
+canvastexture "H025M0" 64 64 translucent offset 32 64
+canvastexture "H025N0" 64 64 translucent offset 32 64
+canvastexture "H025O0" 64 64 translucent offset 32 64
+canvastexture "H025P0" 64 64 translucent offset 32 64
+canvastexture "H025Q0" 64 64 translucent offset 32 64
+canvastexture "HSTNA0" 64 64 translucent offset -128 -97
+canvastexture "HSTNB0" 64 64 translucent offset -128 -97
+canvastexture "HSTNC0" 64 64 translucent offset -128 -97
+canvastexture "HSTND0" 64 64 translucent offset -128 -97
+canvastexture "HSTNE0" 64 64 translucent offset -128 -97
+canvastexture "H025W0" 64 64 translucent offset 32 64
+canvastexture "H025X0" 64 64 translucent offset 32 64
+canvastexture "H025Y0" 64 64 translucent offset 32 64
+canvastexture "H025Z0" 64 64 translucent offset 32 64
+canvastexture "H026A0" 64 64 translucent offset 32 64

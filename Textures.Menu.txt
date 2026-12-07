@@ -1,0 +1,7 @@
+// The game picker's icons (MenuDef GameMenu: GameSelection's icon, 48x24 like the TC's own):
+// the top of each game's title screen (WsjTcExtension.IntroGraphic 'title')
+Texture GAME_COT, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic COTV0087, 0, 0 }
+Texture GAME_EIS, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic EISV0087, 0, 0 }
+Texture GAME_CTK, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic CTKV0068, 0, 0 }
+Texture GAME_CTO, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic CTOV0087, 0, 0 }
+Texture GAME_HZL, 320, 160 { XScale 6.6667  YScale 6.6667  Graphic HZLV0087, 0, 0 }

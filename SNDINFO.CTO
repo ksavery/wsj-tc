@@ -1,0 +1,223 @@
+// Castle Totenkopf v1.2 (CTO) digitized sounds extracted from VSWAP.CTO.
+// Mapping verified from totenkopfv12.zip WOLF3D.EXE DigiMap @ 0x3ad94.
+
+cto/digi00  "Sounds/CTO/digi00.wav"
+cto/digi01  "Sounds/CTO/digi01.wav"
+cto/digi02  "Sounds/CTO/digi02.wav"
+cto/digi03  "Sounds/CTO/digi03.wav"
+cto/digi04  "Sounds/CTO/digi04.wav"
+cto/digi05  "Sounds/CTO/digi05.wav"
+cto/digi06  "Sounds/CTO/digi06.wav"
+cto/digi07  "Sounds/CTO/digi07.wav"
+cto/digi08  "Sounds/CTO/digi08.wav"
+cto/digi09  "Sounds/CTO/digi09.wav"
+cto/digi10  "Sounds/CTO/digi10.wav"
+cto/digi11  "Sounds/CTO/digi11.wav"
+cto/digi12  "Sounds/CTO/digi12.wav"
+cto/digi13  "Sounds/CTO/digi13.wav"
+cto/digi14  "Sounds/CTO/digi14.wav"
+cto/digi15  "Sounds/CTO/digi15.wav"
+cto/digi16  "Sounds/CTO/digi16.wav"
+cto/digi17  "Sounds/CTO/digi17.wav"
+cto/digi18  "Sounds/CTO/digi18.wav"
+cto/digi19  "Sounds/CTO/digi19.wav"
+cto/digi20  "Sounds/CTO/digi20.wav"
+cto/digi21  "Sounds/CTO/digi21.wav"
+cto/digi22  "Sounds/CTO/digi22.wav"
+cto/digi23  "Sounds/CTO/digi23.wav"
+cto/digi24  "Sounds/CTO/digi24.wav"
+cto/digi25  "Sounds/CTO/digi25.wav"
+cto/digi26  "Sounds/CTO/digi26.wav"
+cto/digi27  "Sounds/CTO/digi27.wav"
+cto/digi28  "Sounds/CTO/digi28.wav"
+cto/digi29  "Sounds/CTO/digi29.wav"
+cto/digi30  "Sounds/CTO/digi30.wav"
+cto/digi31  "Sounds/CTO/digi31.wav"
+cto/digi32  "Sounds/CTO/digi32.wav"
+cto/digi33  "Sounds/CTO/digi33.wav"
+cto/digi34  "Sounds/CTO/digi34.wav"
+cto/digi35  "Sounds/CTO/digi35.wav"
+cto/digi36  "Sounds/CTO/digi36.wav"
+cto/digi37  "Sounds/CTO/digi37.wav"
+cto/digi38  "Sounds/CTO/digi38.wav"
+cto/digi39  "Sounds/CTO/digi39.wav"
+cto/digi40  "Sounds/CTO/digi40.wav"
+cto/digi41  "Sounds/CTO/digi41.wav"
+cto/digi42  "Sounds/CTO/digi42.wav"
+cto/digi43  "Sounds/CTO/digi43.wav"
+cto/digi44  "Sounds/CTO/digi44.wav"
+cto/digi45  "Sounds/CTO/digi45.wav"
+cto/digi46  "Sounds/CTO/digi46.wav"
+cto/digi47  "Sounds/CTO/digi47.wav"
+cto/digi48  "Sounds/CTO/digi48.wav"
+cto/digi49  "Sounds/CTO/digi49.wav"
+cto/digi50  "Sounds/CTO/digi50.wav"
+cto/digi51  "Sounds/CTO/digi51.wav"
+cto/digi52  "Sounds/CTO/digi52.wav"
+cto/digi53  "Sounds/CTO/digi53.wav"
+cto/digi54  "Sounds/CTO/digi54.wav"
+cto/digi55  "Sounds/CTO/digi55.wav"
+cto/digi56  "Sounds/CTO/digi56.wav"
+cto/digi57  "Sounds/CTO/digi57.wav"
+cto/digi58  "Sounds/CTO/digi58.wav"
+cto/digi59  "Sounds/CTO/digi59.wav"
+cto/digi60  "Sounds/CTO/digi60.wav"
+cto/digi61  "Sounds/CTO/digi61.wav"
+cto/digi62  "Sounds/CTO/digi62.wav"
+cto/digi63  "Sounds/CTO/digi63.wav"
+
+// Semantic aliases from CTO DigiMap
+$alias cto/halt         cto/digi00
+$alias cto/dogbark      cto/digi01
+$alias cto/closedoor    cto/digi02
+$alias cto/opendoor     cto/digi03
+$alias cto/machinegun   cto/digi04
+$alias cto/pistol       cto/digi05
+$alias cto/gatling      cto/digi06
+$alias cto/schutzad     cto/digi07
+$alias cto/gutentag     cto/digi08
+$alias cto/mutti        cto/digi09
+$alias cto/bossfire     cto/digi10
+$alias cto/ssfire       cto/digi11
+$alias cto/death1       cto/digi12
+$alias cto/death2       cto/digi13
+$alias cto/takedamage   cto/digi14
+$alias cto/pushwall     cto/digi15
+$alias cto/dogdeath     cto/digi16
+$alias cto/leben        cto/digi20
+$alias cto/nazifire     cto/digi21
+$alias cto/spion        cto/digi27
+$alias cto/rifle        cto/digi46
+$alias cto/assault      cto/digi47
+$alias cto/waffenfire   cto/digi48
+$alias cto/ssosight     cto/digi49
+$alias cto/heil         cto/digi50
+$alias cto/stehbleib    cto/digi51
+$alias cto/wssdeath     cto/digi52
+$alias cto/wssosight    cto/digi53
+$alias cto/wssodeath    cto/digi54
+$alias cto/alarm        cto/digi55
+$alias cto/scideath     cto/digi56
+$alias cto/torture1     cto/digi57
+$alias cto/torture2     cto/digi58
+$alias cto/torture3     cto/digi59
+$alias cto/torture4     cto/digi60
+$alias cto/torture5     cto/digi61
+$alias cto/torture6     cto/digi62
+$alias cto/torture7     cto/digi63
+
+// Rendered OPL2 AdLib sound effects from AUDIOT.CTO (bank 1, 87 chunks)
+cto/adlib000  "Sounds/CTO/adlib000.wav"
+cto/adlib001  "Sounds/CTO/adlib001.wav"
+cto/adlib002  "Sounds/CTO/adlib002.wav"
+cto/adlib003  "Sounds/CTO/adlib003.wav"
+cto/adlib004  "Sounds/CTO/adlib004.wav"
+cto/adlib005  "Sounds/CTO/adlib005.wav"
+cto/adlib006  "Sounds/CTO/adlib006.wav"
+cto/adlib007  "Sounds/CTO/adlib007.wav"
+cto/adlib008  "Sounds/CTO/adlib008.wav"
+cto/adlib009  "Sounds/CTO/adlib009.wav"
+cto/adlib010  "Sounds/CTO/adlib010.wav"
+cto/adlib011  "Sounds/CTO/adlib011.wav"
+cto/adlib012  "Sounds/CTO/adlib012.wav"
+cto/adlib013  "Sounds/CTO/adlib013.wav"
+cto/adlib014  "Sounds/CTO/adlib014.wav"
+cto/adlib015  "Sounds/CTO/adlib015.wav"
+cto/adlib016  "Sounds/CTO/adlib016.wav"
+cto/adlib017  "Sounds/CTO/adlib017.wav"
+cto/adlib018  "Sounds/CTO/adlib018.wav"
+cto/adlib019  "Sounds/CTO/adlib019.wav"
+cto/adlib020  "Sounds/CTO/adlib020.wav"
+cto/adlib021  "Sounds/CTO/adlib021.wav"
+cto/adlib022  "Sounds/CTO/adlib022.wav"
+cto/adlib023  "Sounds/CTO/adlib023.wav"
+cto/adlib024  "Sounds/CTO/adlib024.wav"
+cto/adlib025  "Sounds/CTO/adlib025.wav"
+cto/adlib026  "Sounds/CTO/adlib026.wav"
+cto/adlib027  "Sounds/CTO/adlib027.wav"
+cto/adlib028  "Sounds/CTO/adlib028.wav"
+cto/adlib029  "Sounds/CTO/adlib029.wav"
+cto/adlib030  "Sounds/CTO/adlib030.wav"
+cto/adlib031  "Sounds/CTO/adlib031.wav"
+cto/adlib032  "Sounds/CTO/adlib032.wav"
+cto/adlib033  "Sounds/CTO/adlib033.wav"
+cto/adlib034  "Sounds/CTO/adlib034.wav"
+cto/adlib035  "Sounds/CTO/adlib035.wav"
+cto/adlib036  "Sounds/CTO/adlib036.wav"
+cto/adlib037  "Sounds/CTO/adlib037.wav"
+cto/adlib038  "Sounds/CTO/adlib038.wav"
+cto/adlib039  "Sounds/CTO/adlib039.wav"
+cto/adlib040  "Sounds/CTO/adlib040.wav"
+cto/adlib041  "Sounds/CTO/adlib041.wav"
+cto/adlib042  "Sounds/CTO/adlib042.wav"
+cto/adlib043  "Sounds/CTO/adlib043.wav"
+cto/adlib044  "Sounds/CTO/adlib044.wav"
+cto/adlib045  "Sounds/CTO/adlib045.wav"
+cto/adlib046  "Sounds/CTO/adlib046.wav"
+cto/adlib047  "Sounds/CTO/adlib047.wav"
+cto/adlib048  "Sounds/CTO/adlib048.wav"
+cto/adlib049  "Sounds/CTO/adlib049.wav"
+cto/adlib050  "Sounds/CTO/adlib050.wav"
+cto/adlib051  "Sounds/CTO/adlib051.wav"
+cto/adlib052  "Sounds/CTO/adlib052.wav"
+cto/adlib053  "Sounds/CTO/adlib053.wav"
+cto/adlib054  "Sounds/CTO/adlib054.wav"
+cto/adlib055  "Sounds/CTO/adlib055.wav"
+cto/adlib056  "Sounds/CTO/adlib056.wav"
+cto/adlib057  "Sounds/CTO/adlib057.wav"
+cto/adlib058  "Sounds/CTO/adlib058.wav"
+cto/adlib059  "Sounds/CTO/adlib059.wav"
+cto/adlib060  "Sounds/CTO/adlib060.wav"
+cto/adlib061  "Sounds/CTO/adlib061.wav"
+cto/adlib062  "Sounds/CTO/adlib062.wav"
+cto/adlib063  "Sounds/CTO/adlib063.wav"
+cto/adlib064  "Sounds/CTO/adlib064.wav"
+cto/adlib065  "Sounds/CTO/adlib065.wav"
+cto/adlib066  "Sounds/CTO/adlib066.wav"
+cto/adlib067  "Sounds/CTO/adlib067.wav"
+cto/adlib068  "Sounds/CTO/adlib068.wav"
+cto/adlib069  "Sounds/CTO/adlib069.wav"
+cto/adlib070  "Sounds/CTO/adlib070.wav"
+cto/adlib071  "Sounds/CTO/adlib071.wav"
+cto/adlib072  "Sounds/CTO/adlib072.wav"
+cto/adlib073  "Sounds/CTO/adlib073.wav"
+cto/adlib074  "Sounds/CTO/adlib074.wav"
+cto/adlib075  "Sounds/CTO/adlib075.wav"
+cto/adlib076  "Sounds/CTO/adlib076.wav"
+cto/adlib077  "Sounds/CTO/adlib077.wav"
+cto/adlib078  "Sounds/CTO/adlib078.wav"
+cto/adlib079  "Sounds/CTO/adlib079.wav"
+cto/adlib080  "Sounds/CTO/adlib080.wav"
+cto/adlib081  "Sounds/CTO/adlib081.wav"
+cto/adlib082  "Sounds/CTO/adlib082.wav"
+cto/adlib083  "Sounds/CTO/adlib083.wav"
+cto/adlib084  "Sounds/CTO/adlib084.wav"
+cto/adlib085  "Sounds/CTO/adlib085.wav"
+cto/adlib086  "Sounds/CTO/adlib086.wav"
+
+// Semantic aliases for AdLib SFX & boss sight sounds
+$alias cto/hitwall          cto/adlib000
+$alias cto/schabbsthrow     cto/adlib008
+$alias cto/getkey           cto/adlib012
+$alias cto/knife            cto/adlib023
+$alias cto/getmachine       cto/adlib030
+$alias cto/getammo          cto/adlib031
+$alias cto/shoot            cto/adlib032
+$alias cto/health1          cto/adlib033
+$alias cto/health2          cto/adlib034
+$alias cto/bonus1           cto/adlib035
+$alias cto/bonus2           cto/adlib036
+$alias cto/bonus3           cto/adlib037
+$alias cto/getgatling       cto/adlib038
+$alias cto/bonus1up         cto/adlib044
+$alias cto/bonus4           cto/adlib045
+$alias cto/bossactive       cto/adlib049
+$alias cto/flamethrower     cto/adlib069
+$alias cto/missilefire      cto/adlib085
+$alias cto/missilehit       cto/adlib086
+$alias cto/gretelsight      cto/digi09
+$alias cto/giftsight        cto/digi19
+$alias cto/fatsight         cto/digi17
+$alias cto/schabbssight     cto/digi25
+$alias cto/hitlersight      cto/digi26
+$alias cto/fakesight        cto/digi24

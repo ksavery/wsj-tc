@@ -1,0 +1,692 @@
+// CTK: map tile and object codes -> walls, doors and actors
+
+CTK
+{
+	0
+	{
+		Walls
+		// TotenkopfSDL wl_draw.cpp: wall pages start after the 36 floor/ceiling and 16 sky
+		// pages (WALLTEXOFFSET 52): wall n is pages (n-1)*2+52 and +53
+		{
+			Default
+			{
+				Tiles = 0x01-0x59;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "CTK/Wall0052", "CTK/Wall0053";
+			}
+			0x02
+			{
+				Pattern = "CTK/Wall0054", "CTK/Wall0055";
+			}
+			0x03
+			{
+				Pattern = "CTK/Wall0056", "CTK/Wall0057";
+			}
+			0x04
+			{
+				Pattern = "CTK/Wall0058", "CTK/Wall0059";
+			}
+			0x05
+			{
+				Pattern = "CTK/Wall0060", "CTK/Wall0061";
+			}
+			0x06
+			{
+				Pattern = "CTK/Wall0062", "CTK/Wall0063";
+			}
+			0x07
+			{
+				Pattern = "CTK/Wall0064", "CTK/Wall0065";
+			}
+			0x08
+			{
+				Pattern = "CTK/Wall0066", "CTK/Wall0067";
+			}
+			0x09
+			{
+				Pattern = "CTK/Wall0068", "CTK/Wall0069";
+			}
+			0x0A
+			{
+				Pattern = "CTK/Wall0070", "CTK/Wall0071";
+			}
+			0x0B
+			{
+				Pattern = "CTK/Wall0072", "CTK/Wall0073";
+			}
+			0x0C
+			{
+				Pattern = "CTK/Wall0074", "CTK/Wall0075";
+			}
+			0x0D
+			{
+				Pattern = "CTK/Wall0076", "CTK/Wall0077";
+			}
+			0x0E
+			{
+				Pattern = "CTK/Wall0078", "CTK/Wall0079";
+			}
+			0x0F
+			{
+				Pattern = "CTK/Wall0080", "CTK/Wall0081";
+			}
+			0x10
+			{
+				Pattern = "CTK/Wall0082", "CTK/Wall0083";
+			}
+			0x11
+			{
+				Pattern = "CTK/Wall0084", "CTK/Wall0085";
+			}
+			0x12
+			{
+				Pattern = "CTK/Wall0086", "CTK/Wall0087";
+			}
+			0x13
+			{
+				Pattern = "CTK/Wall0088", "CTK/Wall0089";
+			}
+			0x14
+			{
+				Pattern = "CTK/Wall0090", "CTK/Wall0091";
+			}
+			0x15
+			{
+				Pattern = "CTK/Wall0092", "CTK/Wall0093";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "CTK/Wall0094", "CTK/Wall0095";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "CTK/Wall0096", "CTK/Wall0097";
+			}
+			0x18
+			{
+				Pattern = "CTK/Wall0098", "CTK/Wall0099";
+			}
+			0x19
+			{
+				Pattern = "CTK/Wall0100", "CTK/Wall0101";
+			}
+			0x1A
+			{
+				Pattern = "CTK/Wall0102", "CTK/Wall0103";
+			}
+			0x1B
+			{
+				Pattern = "CTK/Wall0104", "CTK/Wall0105";
+			}
+			0x1C
+			{
+				Pattern = "CTK/Wall0106", "CTK/Wall0107";
+			}
+			0x1D
+			{
+				Pattern = "CTK/Wall0108", "CTK/Wall0109";
+			}
+			0x1E
+			{
+				Pattern = "CTK/Wall0110", "CTK/Wall0111";
+			}
+			0x1F
+			{
+				Pattern = "CTK/Wall0112", "CTK/Wall0113";
+			}
+			0x20
+			{
+				Pattern = "CTK/Wall0114", "CTK/Wall0115";
+			}
+			0x21
+			{
+				Pattern = "CTK/Wall0116", "CTK/Wall0117";
+			}
+			0x22
+			{
+				Pattern = "CTK/Wall0118", "CTK/Wall0119";
+			}
+			0x23
+			{
+				Pattern = "CTK/Wall0120", "CTK/Wall0121";
+			}
+			0x24
+			{
+				Pattern = "CTK/Wall0122", "CTK/Wall0123";
+			}
+			0x25
+			{
+				Pattern = "CTK/Wall0124", "CTK/Wall0125";
+			}
+			0x26
+			{
+				Pattern = "CTK/Wall0126", "CTK/Wall0127";
+			}
+			0x27
+			{
+				Pattern = "CTK/Wall0128", "CTK/Wall0129";
+			}
+			0x28
+			{
+				Pattern = "CTK/Wall0130", "CTK/Wall0131";
+			}
+			0x29
+			{
+				Pattern = "CTK/Wall0132", "CTK/Wall0133";
+			}
+			0x2A
+			{
+				Pattern = "CTK/Wall0134", "CTK/Wall0135";
+			}
+			0x2B
+			{
+				Pattern = "CTK/Wall0136", "CTK/Wall0137";
+			}
+			0x2C
+			{
+				Pattern = "CTK/Wall0138", "CTK/Wall0139";
+			}
+			0x2D
+			{
+				Pattern = "CTK/Wall0140", "CTK/Wall0141";
+			}
+			0x2E
+			{
+				Pattern = "CTK/Wall0142", "CTK/Wall0143";
+			}
+			0x2F
+			{
+				Pattern = "CTK/Wall0144", "CTK/Wall0145";
+			}
+			0x30
+			{
+				Pattern = "CTK/Wall0146", "CTK/Wall0147";
+			}
+			0x31
+			{
+				Pattern = "CTK/Wall0148", "CTK/Wall0149";
+			}
+			0x32
+			{
+				Pattern = "CTK/Wall0150", "CTK/Wall0151";
+			}
+			0x33
+			{
+				Pattern = "CTK/Wall0152", "CTK/Wall0153";
+			}
+			0x34
+			{
+				Pattern = "CTK/Wall0154", "CTK/Wall0155";
+			}
+			0x35
+			{
+				Pattern = "CTK/Wall0156", "CTK/Wall0157";
+			}
+			0x36
+			{
+				Pattern = "CTK/Wall0158", "CTK/Wall0159";
+			}
+			0x37
+			{
+				Pattern = "CTK/Wall0160", "CTK/Wall0161";
+			}
+			0x38
+			{
+				Pattern = "CTK/Wall0162", "CTK/Wall0163";
+			}
+			0x39
+			{
+				Pattern = "CTK/Wall0164", "CTK/Wall0165";
+			}
+			0x3A
+			{
+				Pattern = "CTK/Wall0166", "CTK/Wall0167";
+			}
+			0x3B
+			{
+				Pattern = "CTK/Wall0168", "CTK/Wall0169";
+			}
+			0x3C
+			{
+				Pattern = "CTK/Wall0170", "CTK/Wall0171";
+			}
+			0x3D
+			{
+				Pattern = "CTK/Wall0172", "CTK/Wall0173";
+			}
+			0x3E
+			{
+				Pattern = "CTK/Wall0174", "CTK/Wall0175";
+			}
+			0x3F
+			{
+				Pattern = "CTK/Wall0176", "CTK/Wall0177";
+			}
+			0x40
+			{
+				Pattern = "CTK/Wall0178", "CTK/Wall0179";
+			}
+			0x41
+			{
+				Pattern = "CTK/Wall0180", "CTK/Wall0181";
+			}
+			0x42
+			{
+				Pattern = "CTK/Wall0182", "CTK/Wall0183";
+			}
+			0x43
+			{
+				Pattern = "CTK/Wall0184", "CTK/Wall0185";
+			}
+			0x44
+			{
+				Pattern = "CTK/Wall0186", "CTK/Wall0187";
+			}
+			0x45
+			{
+				Pattern = "CTK/Wall0188", "CTK/Wall0189";
+			}
+			0x46
+			{
+				Pattern = "CTK/Wall0190", "CTK/Wall0191";
+			}
+			0x47
+			{
+				Pattern = "CTK/Wall0192", "CTK/Wall0193";
+			}
+			0x48
+			{
+				Pattern = "CTK/Wall0194", "CTK/Wall0195";
+			}
+			0x49
+			{
+				Pattern = "CTK/Wall0196", "CTK/Wall0197";
+			}
+			0x4A
+			{
+				Pattern = "CTK/Wall0198", "CTK/Wall0199";
+			}
+			0x4B
+			{
+				Pattern = "CTK/Wall0200", "CTK/Wall0201";
+			}
+			0x4C
+			{
+				Pattern = "CTK/Wall0202", "CTK/Wall0203";
+			}
+			0x4D
+			{
+				Pattern = "CTK/Wall0204", "CTK/Wall0205";
+			}
+			0x4E
+			{
+				Pattern = "CTK/Wall0206", "CTK/Wall0207";
+			}
+			0x4F
+			{
+				Pattern = "CTK/Wall0208", "CTK/Wall0209";
+			}
+			0x50
+			{
+				Pattern = "CTK/Wall0210", "CTK/Wall0211";
+			}
+			0x51
+			{
+				Pattern = "CTK/Wall0212", "CTK/Wall0213";
+			}
+			0x52
+			{
+				Pattern = "CTK/Wall0214", "CTK/Wall0215";
+			}
+			0x53
+			{
+				Pattern = "CTK/Wall0216", "CTK/Wall0217";
+			}
+			0x54
+			{
+				Pattern = "CTK/Wall0218", "CTK/Wall0219";
+			}
+			0x55
+			{
+				Pattern = "CTK/Wall0220", "CTK/Wall0221";
+			}
+			0x56
+			{
+				Pattern = "CTK/Wall0222", "CTK/Wall0223";
+			}
+			0x57
+			{
+				Pattern = "CTK/Wall0224", "CTK/Wall0225";
+			}
+			0x58
+			{
+				Pattern = "CTK/Wall0226", "CTK/Wall0227";
+			}
+			0x59
+			{
+				Pattern = "CTK/Wall0228", "CTK/Wall0229";
+			}
+		}
+
+		Doors
+		{
+			// TotenkopfSDL wl_draw.cpp: DOORWALL = PMSpriteStart-28 (198); door type (tile-90)/2,
+			// (tile-240)/2 for 256-265: normal +0, elevator +4, locks 1-4 +6/+8/+10/+12, lab +16,
+			// cell +18, health +20, ammo +22, one-way +24, Totenkopf +26; frames +2 (+14 beside
+			// elevator and lock-4 doors). One-way doors open from both sides here.
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "CTK/Wall0198", "CTK/Wall0199";
+				Frame = "CTK/Wall0200", "CTK/Wall0201";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+			{
+				Tiles = 0x5C-0x63, 0x108, 0x109;
+				Pattern = "CTK/Wall0204", "CTK/Wall0205";
+				Frame = "CTK/Wall0200", "CTK/Wall0201";
+				Flags = Door;
+			}
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; Pattern = "CTK/Wall0206", "CTK/Wall0207"; }
+				0x5F { Key = 2; Pattern = "CTK/Wall0206", "CTK/Wall0207"; }
+				0x60 { Key = 3; Pattern = "CTK/Wall0208", "CTK/Wall0209"; }
+				0x61 { Key = 3; Pattern = "CTK/Wall0208", "CTK/Wall0209"; }
+				0x62 { Key = 4; Pattern = "CTK/Wall0210", "CTK/Wall0211"; Frame = "CTK/Wall0212", "CTK/Wall0213"; }
+				0x63 { Key = 4; Pattern = "CTK/Wall0210", "CTK/Wall0211"; Frame = "CTK/Wall0212", "CTK/Wall0213"; }
+				0x108 { Key = 5; Pattern = "CTK/Wall0224", "CTK/Wall0225"; }
+				0x109 { Key = 5; Pattern = "CTK/Wall0224", "CTK/Wall0225"; }
+			}
+
+			Elevator
+			{
+				Default
+			{
+				Tiles = 0x64, 0x65;
+				Pattern = "CTK/Wall0202", "CTK/Wall0203";
+				Frame = "CTK/Wall0212", "CTK/Wall0213";
+				Flags = Door;
+			}
+			}
+
+			Extra
+			{
+				Default
+			{
+				Tiles = 0x66-0x69, 0x100-0x107;
+				Pattern = "CTK/Wall0214", "CTK/Wall0215";
+				Frame = "CTK/Wall0200", "CTK/Wall0201";
+				Flags = Door;
+			}
+				0x68 { Pattern = "CTK/Wall0216", "CTK/Wall0217"; }
+				0x69 { Pattern = "CTK/Wall0216", "CTK/Wall0217"; }
+				0x100 { Pattern = "CTK/Wall0218", "CTK/Wall0219"; }
+				0x101 { Pattern = "CTK/Wall0218", "CTK/Wall0219"; }
+				0x102 { Pattern = "CTK/Wall0220", "CTK/Wall0221"; }
+				0x103 { Pattern = "CTK/Wall0220", "CTK/Wall0221"; }
+				0x104 { Pattern = "CTK/Wall0222", "CTK/Wall0223"; }
+				0x105 { Pattern = "CTK/Wall0222", "CTK/Wall0223"; }
+				0x106 { Pattern = "CTK/Wall0222", "CTK/Wall0223"; }
+				0x107 { Pattern = "CTK/Wall0222", "CTK/Wall0223"; }
+			}
+		}
+	}
+
+	1
+	{
+		0x1000 = "CtkFlamethrower";
+		0x1001 = "CtkFlameAmmo";
+		0x1002 = "CtkChaingun";
+		0x1003 = "CtkChaingunAmmo";
+		0x1004 = "CtkPanzerschreck";
+		0x1005 = "CtkRocketAmmo";
+		0x1006 = "CtkHelmet";
+		0x1007 = "CtkFlakJacket";
+		9 = "CtkUberArmor";
+		10 = "CtkKar98k";
+		11 = "CtkMountedMG42Pickup";
+		12 = "CtkSandbags1V";
+		13 = "CtkSandbags1H";
+		14 = "CtkSandbags2V";
+		15 = "CtkSandbags2H";
+		16 = "CtkConcreteWinV";
+		17 = "CtkConcreteWinH";
+		18 = "CtkCharredSkel";
+		50 = "CtkMP40";
+		51 = "CtkMauser";
+		71 = "CtkStove";
+		72 = "CtkSniperRifle";
+		73 = "CtkSTG44";
+		74 = "CtkRifleAmmo";
+		75 = "CtkRifleRoundsBox";
+		76 = "CtkClipBox";
+		77 = "CtkOpTable1";
+		78 = "CtkOpTable2";
+		79 = "CtkOpTable3";
+		80 = "CtkBronzeKey";
+		81 = "CtkElevatorKey";
+		82 = "CtkToxicBarrel";
+		83 = "CtkDeadPrisoner";
+		84 = "CtkBrains";
+		85 = "CtkSeveredArm";
+		86 = "CtkGibs2";
+		87 = "CtkGibs3";
+		88 = "CtkPistol";
+		89 = "CtkLabTable2";
+		108 = "CtkGuardRandom", 1, 0, 0;
+		109 = "CtkGuardRandom", 1, 90, 0;
+		110 = "CtkGuardRandom", 1, 180, 0;
+		111 = "CtkGuardRandom", 1, 270, 0;
+		112 = "CtkGuardRandom", 1, 0, 1;
+		113 = "CtkGuardRandom", 1, 90, 1;
+		114 = "CtkGuardRandom", 1, 180, 1;
+		115 = "CtkGuardRandom", 1, 270, 1;
+		116 = "CtkOfficerRandom", 1, 0, 0;
+		117 = "CtkOfficerRandom", 1, 90, 0;
+		118 = "CtkOfficerRandom", 1, 180, 0;
+		119 = "CtkOfficerRandom", 1, 270, 0;
+		120 = "CtkOfficerRandom", 1, 0, 1;
+		121 = "CtkOfficerRandom", 1, 90, 1;
+		122 = "CtkOfficerRandom", 1, 180, 1;
+		123 = "CtkOfficerRandom", 1, 270, 1;
+		125 = "CtkDeadSniper";
+		126 = "CtkSSRandom", 1, 0, 0;
+		127 = "CtkSSRandom", 1, 90, 0;
+		128 = "CtkSSRandom", 1, 180, 0;
+		129 = "CtkSSRandom", 1, 270, 0;
+		130 = "CtkSSRandom", 1, 0, 1;
+		131 = "CtkSSRandom", 1, 90, 1;
+		132 = "CtkSSRandom", 1, 180, 1;
+		133 = "CtkSSRandom", 1, 270, 1;
+		134 = "CtkDog", 1, 0, 0;
+		135 = "CtkDog", 1, 90, 0;
+		136 = "CtkDog", 1, 180, 0;
+		137 = "CtkDog", 1, 270, 0;
+		138 = "CtkDog", 1, 0, 1;
+		139 = "CtkDog", 1, 90, 1;
+		140 = "CtkDog", 1, 180, 1;
+		141 = "CtkDog", 1, 270, 1;
+		144 = "CtkGuardRandom", 3, 0, 0;
+		145 = "CtkGuardRandom", 3, 90, 0;
+		146 = "CtkGuardRandom", 3, 180, 0;
+		147 = "CtkGuardRandom", 3, 270, 0;
+		148 = "CtkGuardRandom", 3, 0, 1;
+		149 = "CtkGuardRandom", 3, 90, 1;
+		150 = "CtkGuardRandom", 3, 180, 1;
+		151 = "CtkGuardRandom", 3, 270, 1;
+		152 = "CtkOfficerRandom", 3, 0, 0;
+		153 = "CtkOfficerRandom", 3, 90, 0;
+		154 = "CtkOfficerRandom", 3, 180, 0;
+		155 = "CtkOfficerRandom", 3, 270, 0;
+		156 = "CtkOfficerRandom", 3, 0, 1;
+		157 = "CtkOfficerRandom", 3, 90, 1;
+		158 = "CtkOfficerRandom", 3, 180, 1;
+		159 = "CtkOfficerRandom", 3, 270, 1;
+		160 = "CtkFake", 1, 0, 0;
+		162 = "CtkSSRandom", 3, 0, 0;
+		163 = "CtkSSRandom", 3, 90, 0;
+		164 = "CtkSSRandom", 3, 180, 0;
+		165 = "CtkSSRandom", 3, 270, 0;
+		166 = "CtkSSRandom", 3, 0, 1;
+		167 = "CtkSSRandom", 3, 90, 1;
+		168 = "CtkSSRandom", 3, 180, 1;
+		169 = "CtkSSRandom", 3, 270, 1;
+		170 = "CtkDog", 3, 0, 0;
+		171 = "CtkDog", 3, 90, 0;
+		172 = "CtkDog", 3, 180, 0;
+		173 = "CtkDog", 3, 270, 0;
+		174 = "CtkDog", 3, 0, 1;
+		175 = "CtkDog", 3, 90, 1;
+		176 = "CtkDog", 3, 180, 1;
+		177 = "CtkDog", 3, 270, 1;
+		178 = "CtkHitlerMech", 1, 0, 0;
+		179 = "CtkFat", 1, 0, 0;
+		180 = "CtkGuardRandom", 4, 0, 0;
+		181 = "CtkGuardRandom", 4, 90, 0;
+		182 = "CtkGuardRandom", 4, 180, 0;
+		183 = "CtkGuardRandom", 4, 270, 0;
+		184 = "CtkGuardRandom", 4, 0, 1;
+		185 = "CtkGuardRandom", 4, 90, 1;
+		186 = "CtkGuardRandom", 4, 180, 1;
+		187 = "CtkGuardRandom", 4, 270, 1;
+		188 = "CtkOfficerRandom", 4, 0, 0;
+		189 = "CtkOfficerRandom", 4, 90, 0;
+		190 = "CtkOfficerRandom", 4, 180, 0;
+		191 = "CtkOfficerRandom", 4, 270, 0;
+		192 = "CtkOfficerRandom", 4, 0, 1;
+		193 = "CtkOfficerRandom", 4, 90, 1;
+		194 = "CtkOfficerRandom", 4, 180, 1;
+		195 = "CtkOfficerRandom", 4, 270, 1;
+		196 = "CtkSchabbs", 1, 0, 0;
+		197 = "CtkGretel", 1, 0, 0;
+		198 = "CtkSSRandom", 4, 0, 0;
+		199 = "CtkSSRandom", 4, 90, 0;
+		200 = "CtkSSRandom", 4, 180, 0;
+		201 = "CtkSSRandom", 4, 270, 0;
+		202 = "CtkSSRandom", 4, 0, 1;
+		203 = "CtkSSRandom", 4, 90, 1;
+		204 = "CtkSSRandom", 4, 180, 1;
+		205 = "CtkSSRandom", 4, 270, 1;
+		206 = "CtkDog", 4, 0, 0;
+		207 = "CtkDog", 4, 90, 0;
+		208 = "CtkDog", 4, 180, 0;
+		209 = "CtkDog", 4, 270, 0;
+		210 = "CtkDog", 4, 0, 1;
+		211 = "CtkDog", 4, 90, 1;
+		212 = "CtkDog", 4, 180, 1;
+		213 = "CtkDog", 4, 270, 1;
+		214 = "CtkHans", 1, 0, 0;
+		215 = "CtkGift", 1, 0, 0;
+		216 = "CtkMutant", 1, 0, 0;
+		217 = "CtkMutant", 1, 90, 0;
+		218 = "CtkMutant", 1, 180, 0;
+		219 = "CtkMutant", 1, 270, 0;
+		220 = "CtkMutant", 1, 0, 1;
+		221 = "CtkMutant", 1, 90, 1;
+		222 = "CtkMutant", 1, 180, 1;
+		223 = "CtkMutant", 1, 270, 1;
+		224 = "CtkSniper", 1, 0, 0;
+		46 = "CtkWindow"; // CTK statinfo: window, solid
+		57 = "CtkBloodyBones"; // none (stock: bo_gibs)
+		61 = "CtkBloodPool";
+		99 = "CtkExitTile";
+		100 = "CtkEndLevelTile";
+		101 = "CtkEnemyBlock";
+		102 = "CtkAlertTile";
+		103 = "CtkKey1EnemyBlock";
+		104 = "CtkKey2EnemyBlock";
+		105 = "CtkKey3EnemyBlock";
+		106 = "CtkKey4EnemyBlock"; // the TC has WolfSpectre here
+		225 = "CtkAcidPool";
+		226 = "CtkLabMachine";
+		227 = "CtkElectrode";
+		228 = "CtkMG42Guard", 1, 0, 0;
+		229 = "CtkMG42SS", 1, 0, 0;
+		230 = "CtkMG42Waffen", 1, 0, 0;
+		234 = "CtkMutant", 3, 0, 0;
+		235 = "CtkMutant", 3, 90, 0;
+		236 = "CtkMutant", 3, 180, 0;
+		237 = "CtkMutant", 3, 270, 0;
+		238 = "CtkMutant", 3, 0, 1;
+		239 = "CtkMutant", 3, 90, 1;
+		240 = "CtkMutant", 3, 180, 1;
+		241 = "CtkMutant", 3, 270, 1;
+		250 = "CtkPanzer", 1, 0, 0;
+		252 = "CtkMutant", 4, 0, 0;
+		253 = "CtkMutant", 4, 90, 0;
+		254 = "CtkMutant", 4, 180, 0;
+		255 = "CtkMutant", 4, 270, 0;
+		256 = "CtkMutant", 4, 0, 1;
+		257 = "CtkMutant", 4, 90, 1;
+		258 = "CtkMutant", 4, 180, 1;
+		259 = "CtkMutant", 4, 270, 1;
+		324 = "CtkSSOfficerRandom", 1, 90, 0;
+		325 = "CtkSSOfficerRandom", 1, 0, 0;
+		326 = "CtkSSOfficerRandom", 1, 270, 0;
+		327 = "CtkSSOfficerRandom", 1, 180, 0;
+		328 = "CtkSSOfficerRandom", 1, 0, 1;
+		329 = "CtkWaffenSSRandom", 1, 90, 0;
+		330 = "CtkWaffenSSRandom", 1, 0, 0;
+		331 = "CtkWaffenSSRandom", 1, 270, 0;
+		332 = "CtkWaffenSSRandom", 1, 180, 0;
+		333 = "CtkWaffenSSRandom", 1, 0, 1;
+		334 = "CtkWaffenOfficer", 1, 90, 0;
+		335 = "CtkWaffenOfficer", 1, 0, 0;
+		336 = "CtkWaffenOfficer", 1, 270, 0;
+		337 = "CtkWaffenOfficer", 1, 180, 0;
+		338 = "CtkWaffenOfficer", 1, 0, 1;
+		339 = "CtkScientistRandom", 1, 90, 0;
+		340 = "CtkScientistRandom", 1, 0, 0;
+		341 = "CtkScientistRandom", 1, 270, 0;
+		342 = "CtkScientistRandom", 1, 180, 0;
+		343 = "CtkScientistRandom", 1, 0, 1;
+		344 = "CtkDeadDog";
+		345 = "CtkDeadSS";
+		346 = "CtkDeadOfficer";
+		347 = "CtkDeadMutant";
+		348 = "CtkDeadScientist";
+		349 = "CtkDeadSSOfficer";
+		350 = "CtkDeadWaffenSS";
+		351 = "CtkDeadWaffenOfc";
+		352 = "CtkSpecial352V";
+		353 = "CtkSpecial353H";
+		354 = "CtkWaffenGas", 1, 90, 0;
+		355 = "CtkWaffenGas", 1, 0, 0;
+		356 = "CtkWaffenGas", 1, 270, 0;
+		357 = "CtkWaffenGas", 1, 180, 0;
+		358 = "CtkWaffenGas", 1, 0, 1;
+		359 = "CtkMechTrooper", 1, 0, 0;
+		360 = "CtkFlakPart1";
+		361 = "CtkFlakPart2";
+		362 = "CtkFlakPart2";
+		363 = "CtkFlakAmmo";
+		364 = "CtkPowerArmor";
+		365 = "CtkHealingOrb";
+		366 = "CtkSpecial366H";
+		367 = "CtkSpecial367H";
+		368 = "CtkSpecial368H";
+		600 = "CtkAmbNone";
+		601 = "CtkAmbHall";
+		602 = "CtkAmbPrison1";
+		603 = "CtkAmbPrison2";
+		604 = "CtkAmbMachine1";
+		605 = "CtkAmbMachine2";
+		606 = "CtkAmbRestroom";
+		607 = "CtkAmbDripping";
+		608 = "CtkAmbScreams";
+		609 = "CtkAmbBattle";
+		610 = "CtkAmbExec1";
+		611 = "CtkAmbExec2";
+	}
+}

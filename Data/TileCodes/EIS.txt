@@ -1,0 +1,549 @@
+// EIS: map tile and object codes -> walls, doors and actors
+
+EIS
+{
+	0
+	{
+		Walls
+		{
+			Default
+			{
+				Tiles = 0x01-0x3F;
+				Flags = Wall;
+			}
+			0x01
+			{
+				Pattern = "EIS/Wall0000", "EIS/Wall0001";
+			}
+			0x02
+			{
+				Pattern = "EIS/Wall0002", "EIS/Wall0003";
+			}
+			0x03
+			{
+				Pattern = "EIS/Wall0004", "EIS/Wall0005";
+			}
+			0x04
+			{
+				Pattern = "EIS/Wall0006", "EIS/Wall0007";
+			}
+			0x05
+			{
+				Pattern = "EIS/Wall0008", "EIS/Wall0009";
+			}
+			0x06
+			{
+				Pattern = "EIS/Wall0010", "EIS/Wall0011";
+			}
+			0x07
+			{
+				Pattern = "EIS/Wall0012", "EIS/Wall0013";
+			}
+			0x08
+			{
+				Pattern = "EIS/Wall0014", "EIS/Wall0015";
+			}
+			0x09
+			{
+				Pattern = "EIS/Wall0016", "EIS/Wall0017";
+			}
+			0x0A
+			{
+				Pattern = "EIS/Wall0018", "EIS/Wall0019";
+			}
+			0x0B
+			{
+				Pattern = "EIS/Wall0020", "EIS/Wall0021";
+			}
+			0x0C
+			{
+				Pattern = "EIS/Wall0022", "EIS/Wall0023";
+			}
+			0x0D
+			{
+				Pattern = "EIS/Wall0024", "EIS/Wall0025";
+			}
+			0x0E
+			{
+				Pattern = "EIS/Wall0026", "EIS/Wall0027";
+			}
+			0x0F
+			{
+				Pattern = "EIS/Wall0028", "EIS/Wall0029";
+			}
+			0x10
+			{
+				Pattern = "EIS/Wall0030", "EIS/Wall0031";
+			}
+			0x11
+			{
+				Pattern = "EIS/Wall0032", "EIS/Wall0033";
+			}
+			0x12
+			{
+				Pattern = "EIS/Wall0034", "EIS/Wall0035";
+			}
+			0x13
+			{
+				Pattern = "EIS/Wall0036", "EIS/Wall0037";
+			}
+			0x14
+			{
+				Pattern = "EIS/Wall0038", "EIS/Wall0039";
+			}
+			0x15
+			{
+				Pattern = "EIS/Wall0040", "EIS/Wall0041";
+				Special = 80, 10; // the elevator switch ends the level (the TC's default, lost when a game redefines 0x15)
+				Flags = Directional;
+			}
+			0x16
+			{
+				Pattern = "EIS/Wall0042", "EIS/Wall0043";
+				Flags = Directional;
+			}
+			0x17
+			{
+				Pattern = "EIS/Wall0044", "EIS/Wall0045";
+			}
+			0x18
+			{
+				Pattern = "EIS/Wall0046", "EIS/Wall0047";
+			}
+			0x19
+			{
+				Pattern = "EIS/Wall0048", "EIS/Wall0049";
+			}
+			0x1A
+			{
+				Pattern = "EIS/Wall0050", "EIS/Wall0051";
+			}
+			0x1B
+			{
+				Pattern = "EIS/Wall0052", "EIS/Wall0053";
+			}
+			0x1C
+			{
+				Pattern = "EIS/Wall0054", "EIS/Wall0055";
+			}
+			0x1D
+			{
+				Pattern = "EIS/Wall0056", "EIS/Wall0057";
+			}
+			0x1E
+			{
+				Pattern = "EIS/Wall0058", "EIS/Wall0059";
+			}
+			0x1F
+			{
+				Pattern = "EIS/Wall0060", "EIS/Wall0061";
+			}
+			0x20
+			{
+				Pattern = "EIS/Wall0062", "EIS/Wall0063";
+			}
+			0x21
+			{
+				Pattern = "EIS/Wall0064", "EIS/Wall0065";
+			}
+			0x22
+			{
+				Pattern = "EIS/Wall0066", "EIS/Wall0067";
+			}
+			0x23
+			{
+				Pattern = "EIS/Wall0068", "EIS/Wall0069";
+			}
+			0x24
+			{
+				Pattern = "EIS/Wall0070", "EIS/Wall0071";
+			}
+			0x25
+			{
+				Pattern = "EIS/Wall0072", "EIS/Wall0073";
+			}
+			0x26
+			{
+				Pattern = "EIS/Wall0074", "EIS/Wall0075";
+			}
+			0x27
+			{
+				Pattern = "EIS/Wall0076", "EIS/Wall0077";
+			}
+			0x28
+			{
+				Pattern = "EIS/Wall0078", "EIS/Wall0079";
+			}
+			0x29
+			{
+				Pattern = "EIS/Wall0080", "EIS/Wall0081";
+			}
+			0x2A
+			{
+				Pattern = "EIS/Wall0082", "EIS/Wall0083";
+			}
+			0x2B
+			{
+				Pattern = "EIS/Wall0084", "EIS/Wall0085";
+			}
+			0x2C
+			{
+				Pattern = "EIS/Wall0086", "EIS/Wall0087";
+			}
+			0x2D
+			{
+				Pattern = "EIS/Wall0088", "EIS/Wall0089";
+			}
+			0x2E
+			{
+				Pattern = "EIS/Wall0090", "EIS/Wall0091";
+			}
+			0x2F
+			{
+				Pattern = "EIS/Wall0092", "EIS/Wall0093";
+			}
+			0x30
+			{
+				Pattern = "EIS/Wall0094", "EIS/Wall0095";
+			}
+			0x31
+			{
+				Pattern = "EIS/Wall0096", "EIS/Wall0097";
+			}
+			0x32
+			{
+				Pattern = "EIS/Wall0098", "EIS/Wall0099";
+			}
+			0x33
+			{
+				Pattern = "EIS/Wall0100", "EIS/Wall0101";
+			}
+			0x34
+			{
+				Pattern = "EIS/Wall0102", "EIS/Wall0103";
+			}
+			0x35
+			{
+				Pattern = "EIS/Wall0104", "EIS/Wall0105";
+			}
+			0x36
+			{
+				Pattern = "EIS/Wall0106", "EIS/Wall0107";
+			}
+			0x37
+			{
+				Pattern = "EIS/Wall0108", "EIS/Wall0109";
+			}
+			0x38
+			{
+				Pattern = "EIS/Wall0110", "EIS/Wall0111";
+			}
+			0x39
+			{
+				Pattern = "EIS/Wall0112", "EIS/Wall0113";
+			}
+			0x3A
+			{
+				Pattern = "EIS/Wall0114", "EIS/Wall0115";
+			}
+			0x3B
+			{
+				Pattern = "EIS/Wall0116", "EIS/Wall0117";
+			}
+			0x3C
+			{
+				Pattern = "EIS/Wall0118", "EIS/Wall0119";
+			}
+			0x3D
+			{
+				Pattern = "EIS/Wall0120", "EIS/Wall0121";
+			}
+			0x3E
+			{
+				Pattern = "EIS/Wall0122", "EIS/Wall0123";
+			}
+			0x3F
+			{
+				Pattern = "EIS/Wall0124", "EIS/Wall0125";
+			}
+		}
+
+		Doors
+		{
+			// WOLF3D.EXE _HitHorizDoor (Borland TD symbols): DOORWALL = PMSpriteStart-14 (124); jump
+			// table by door type: normal +0, locks 1-3 +6, lock 4 (iron key) +12, elevator +4,
+			// type 6 (tiles 102/103) +8, type 7 (104/105) +10; frame +2.
+			Default
+			{
+				Tiles = 0x5A, 0x5B;
+				Pattern = "EIS/Wall0124", "EIS/Wall0125";
+				Frame = "EIS/Wall0126", "EIS/Wall0127";
+				Flags = Door;
+			}
+
+			Locked
+			{
+				Default
+				{
+					Tiles = 0x5C-0x63;
+					Pattern = "EIS/Wall0130", "EIS/Wall0131";
+					Frame = "EIS/Wall0126", "EIS/Wall0127";
+					Flags = Door;
+				}
+
+				0x5C { Key = 1; }
+				0x5D { Key = 1; }
+				0x5E { Key = 2; }
+				0x5F { Key = 2; }
+				0x60 { Key = 3; }
+				0x61 { Key = 3; }
+				0x62 { Key = 4; Pattern = "EIS/Wall0136", "EIS/Wall0137"; }
+				0x63 { Key = 4; Pattern = "EIS/Wall0136", "EIS/Wall0137"; }
+			}
+
+			Elevator
+			{
+				Default
+				{
+					Tiles = 0x64, 0x65;
+					Pattern = "EIS/Wall0128", "EIS/Wall0129";
+					Frame = "EIS/Wall0126", "EIS/Wall0127";
+					Flags = Door;
+				}
+			}
+
+			Extra
+			{
+				Default
+				{
+					Tiles = 0x66-0x69;
+					Pattern = "EIS/Wall0132", "EIS/Wall0133";
+					Frame = "EIS/Wall0126", "EIS/Wall0127";
+					Flags = Door;
+				}
+				0x68 { Pattern = "EIS/Wall0134", "EIS/Wall0135"; }
+				0x69 { Pattern = "EIS/Wall0134", "EIS/Wall0135"; }
+			}
+		}
+	}
+
+	1
+	{
+		99 = "CtkExitTile"; // EXITTILE: Thrust calls VictoryTile (the last level's way out)
+		72 = "EisClipBox"; // WOLF3D.EXE statinfo/_GetBonus (decoded by agy)
+		23 = "EisPuddle"; // GetBonus type 23: +2 health at 20 or less
+		224 = "EisForceField";
+		225 = "EisAcidStream";
+		226 = "EisLaserEmitter";
+		227 = "EisElectricArc";
+		73 = "EisFlamethrowerPickup";
+		74 = "EisFuelPickup";
+		75 = "EisRocketLauncherPickup";
+		76 = "EisRocketPickup";
+		77 = "EisBlitzPickup";
+		78 = "EisBatteryPickup";
+		79 = "EisBronzeKey";
+		80 = "EisIronKey";
+		81 = "EisStat81";
+		82 = "EisStat82";
+		83 = "EisStat83";
+		84 = "EisStat84";
+		85 = "EisStat85";
+		86 = "EisStat86";
+		// Stock enemy and boss codes: EIS's own sounds, hit points and drops (WOLF3D.EXE)
+		108 = "EisGuard", 1, 0, 0;
+		109 = "EisGuard", 1, 90, 0;
+		110 = "EisGuard", 1, 180, 0;
+		111 = "EisGuard", 1, 270, 0;
+		112 = "EisGuard", 1, 0, 1;
+		113 = "EisGuard", 1, 90, 1;
+		114 = "EisGuard", 1, 180, 1;
+		115 = "EisGuard", 1, 270, 1;
+		116 = "EisOfficer", 1, 0, 0;
+		117 = "EisOfficer", 1, 90, 0;
+		118 = "EisOfficer", 1, 180, 0;
+		119 = "EisOfficer", 1, 270, 0;
+		120 = "EisOfficer", 1, 0, 1;
+		121 = "EisOfficer", 1, 90, 1;
+		122 = "EisOfficer", 1, 180, 1;
+		123 = "EisOfficer", 1, 270, 1;
+		126 = "EisSS", 1, 0, 0;
+		127 = "EisSS", 1, 90, 0;
+		128 = "EisSS", 1, 180, 0;
+		129 = "EisSS", 1, 270, 0;
+		130 = "EisSS", 1, 0, 1;
+		131 = "EisSS", 1, 90, 1;
+		132 = "EisSS", 1, 180, 1;
+		133 = "EisSS", 1, 270, 1;
+		138 = "EisDog", 1, 0, 1;
+		139 = "EisDog", 1, 90, 1;
+		140 = "EisDog", 1, 180, 1;
+		141 = "EisDog", 1, 270, 1;
+		144 = "EisGuard", 3, 0, 0;
+		145 = "EisGuard", 3, 90, 0;
+		146 = "EisGuard", 3, 180, 0;
+		147 = "EisGuard", 3, 270, 0;
+		148 = "EisGuard", 3, 0, 1;
+		149 = "EisGuard", 3, 90, 1;
+		150 = "EisGuard", 3, 180, 1;
+		151 = "EisGuard", 3, 270, 1;
+		152 = "EisOfficer", 3, 0, 0;
+		153 = "EisOfficer", 3, 90, 0;
+		154 = "EisOfficer", 3, 180, 0;
+		155 = "EisOfficer", 3, 270, 0;
+		156 = "EisOfficer", 3, 0, 1;
+		157 = "EisOfficer", 3, 90, 1;
+		158 = "EisOfficer", 3, 180, 1;
+		159 = "EisOfficer", 3, 270, 1;
+		160 = "EisFakeHitler";
+		162 = "EisSS", 3, 0, 0;
+		163 = "EisSS", 3, 90, 0;
+		164 = "EisSS", 3, 180, 0;
+		165 = "EisSS", 3, 270, 0;
+		166 = "EisSS", 3, 0, 1;
+		167 = "EisSS", 3, 90, 1;
+		168 = "EisSS", 3, 180, 1;
+		169 = "EisSS", 3, 270, 1;
+		174 = "EisDog", 3, 0, 1;
+		175 = "EisDog", 3, 90, 1;
+		176 = "EisDog", 3, 180, 1;
+		177 = "EisDog", 3, 270, 1;
+		178 = "EisMechaHitler";
+		179 = "EisFatFace";
+		180 = "EisGuard", 4, 0, 0;
+		181 = "EisGuard", 4, 90, 0;
+		182 = "EisGuard", 4, 180, 0;
+		183 = "EisGuard", 4, 270, 0;
+		184 = "EisGuard", 4, 0, 1;
+		185 = "EisGuard", 4, 90, 1;
+		186 = "EisGuard", 4, 180, 1;
+		187 = "EisGuard", 4, 270, 1;
+		188 = "EisOfficer", 4, 0, 0;
+		189 = "EisOfficer", 4, 90, 0;
+		190 = "EisOfficer", 4, 180, 0;
+		191 = "EisOfficer", 4, 270, 0;
+		192 = "EisOfficer", 4, 0, 1;
+		193 = "EisOfficer", 4, 90, 1;
+		194 = "EisOfficer", 4, 180, 1;
+		195 = "EisOfficer", 4, 270, 1;
+		196 = "EisSchabbs";
+		197 = "EisGretel";
+		198 = "EisSS", 4, 0, 0;
+		199 = "EisSS", 4, 90, 0;
+		200 = "EisSS", 4, 180, 0;
+		201 = "EisSS", 4, 270, 0;
+		202 = "EisSS", 4, 0, 1;
+		203 = "EisSS", 4, 90, 1;
+		204 = "EisSS", 4, 180, 1;
+		205 = "EisSS", 4, 270, 1;
+		210 = "EisDog", 4, 0, 1;
+		211 = "EisDog", 4, 90, 1;
+		212 = "EisDog", 4, 180, 1;
+		213 = "EisDog", 4, 270, 1;
+		214 = "EisHans";
+		216 = "EisMutant", 1, 0, 0;
+		217 = "EisMutant", 1, 90, 0;
+		218 = "EisMutant", 1, 180, 0;
+		219 = "EisMutant", 1, 270, 0;
+		220 = "EisMutant", 1, 0, 1;
+		221 = "EisMutant", 1, 90, 1;
+		222 = "EisMutant", 1, 180, 1;
+		223 = "EisMutant", 1, 270, 1;
+		234 = "EisMutant", 3, 0, 0;
+		235 = "EisMutant", 3, 90, 0;
+		236 = "EisMutant", 3, 180, 0;
+		237 = "EisMutant", 3, 270, 0;
+		238 = "EisMutant", 3, 0, 1;
+		239 = "EisMutant", 3, 90, 1;
+		240 = "EisMutant", 3, 180, 1;
+		241 = "EisMutant", 3, 270, 1;
+		252 = "EisMutant", 4, 0, 0;
+		253 = "EisMutant", 4, 90, 0;
+		254 = "EisMutant", 4, 180, 0;
+		255 = "EisMutant", 4, 270, 0;
+		256 = "EisMutant", 4, 0, 1;
+		257 = "EisMutant", 4, 90, 1;
+		258 = "EisMutant", 4, 180, 1;
+		259 = "EisMutant", 4, 270, 1;
+		260 = "EisSnowSS", 1, 0, 0;
+		261 = "EisSnowSS", 1, 90, 0;
+		262 = "EisSnowSS", 1, 180, 0;
+		263 = "EisSnowSS", 1, 270, 0;
+		264 = "EisSnowSS", 1, 0, 1;
+		265 = "EisSnowSS", 1, 90, 1;
+		266 = "EisSnowSS", 1, 180, 1;
+		267 = "EisSnowSS", 1, 270, 1;
+		268 = "EisSnowSS", 3, 0, 0;
+		269 = "EisSnowSS", 3, 90, 0;
+		270 = "EisSnowSS", 3, 180, 0;
+		271 = "EisSnowSS", 3, 270, 0;
+		272 = "EisSnowSS", 3, 0, 1;
+		273 = "EisSnowSS", 3, 90, 1;
+		274 = "EisSnowSS", 3, 180, 1;
+		275 = "EisSnowSS", 3, 270, 1;
+		276 = "EisSnowSS", 4, 0, 0;
+		277 = "EisSnowSS", 4, 90, 0;
+		278 = "EisSnowSS", 4, 180, 0;
+		279 = "EisSnowSS", 4, 270, 0;
+		280 = "EisSnowSS", 4, 0, 1;
+		281 = "EisSnowSS", 4, 90, 1;
+		282 = "EisSnowSS", 4, 180, 1;
+		283 = "EisSnowSS", 4, 270, 1;
+		284 = "EisCyborg", 1, 0, 0;
+		285 = "EisCyborg", 1, 90, 0;
+		286 = "EisCyborg", 1, 180, 0;
+		287 = "EisCyborg", 1, 270, 0;
+		288 = "EisCyborg", 1, 0, 1;
+		289 = "EisCyborg", 1, 90, 1;
+		290 = "EisCyborg", 1, 180, 1;
+		291 = "EisCyborg", 1, 270, 1;
+		292 = "EisCyborg", 3, 0, 0;
+		293 = "EisCyborg", 3, 90, 0;
+		294 = "EisCyborg", 3, 180, 0;
+		295 = "EisCyborg", 3, 270, 0;
+		296 = "EisCyborg", 3, 0, 1;
+		297 = "EisCyborg", 3, 90, 1;
+		298 = "EisCyborg", 3, 180, 1;
+		299 = "EisCyborg", 3, 270, 1;
+		300 = "EisCyborg", 4, 0, 0;
+		301 = "EisCyborg", 4, 90, 0;
+		302 = "EisCyborg", 4, 180, 0;
+		303 = "EisCyborg", 4, 270, 0;
+		304 = "EisCyborg", 4, 0, 1;
+		305 = "EisCyborg", 4, 90, 1;
+		306 = "EisCyborg", 4, 180, 1;
+		307 = "EisCyborg", 4, 270, 1;
+		308 = "EisScientist", 1, 0, 0;
+		309 = "EisScientist", 1, 90, 0;
+		310 = "EisScientist", 1, 180, 0;
+		311 = "EisScientist", 1, 270, 0;
+		312 = "EisScientist", 1, 0, 1;
+		313 = "EisScientist", 1, 90, 1;
+		314 = "EisScientist", 1, 180, 1;
+		315 = "EisScientist", 1, 270, 1;
+		316 = "EisScientist", 3, 0, 0;
+		317 = "EisScientist", 3, 90, 0;
+		318 = "EisScientist", 3, 180, 0;
+		319 = "EisScientist", 3, 270, 0;
+		320 = "EisScientist", 3, 0, 1;
+		321 = "EisScientist", 3, 90, 1;
+		322 = "EisScientist", 3, 180, 1;
+		323 = "EisScientist", 3, 270, 1;
+		324 = "EisScientist", 4, 0, 0;
+		325 = "EisScientist", 4, 90, 0;
+		326 = "EisScientist", 4, 180, 0;
+		327 = "EisScientist", 4, 270, 0;
+		328 = "EisScientist", 4, 0, 1;
+		329 = "EisScientist", 4, 90, 1;
+		330 = "EisScientist", 4, 180, 1;
+		331 = "EisScientist", 4, 270, 1;
+		215 = "EisIronKnight"; // _SpawnIron (WOLF3D.EXE ScanInfoPlane)
+		332 = "EisUber";
+		333 = "EisTurret";
+		334 = "EisDeadDog";
+		335 = "EisDeadSS";
+		336 = "EisDeadOfficer";
+		337 = "EisDeadMutant";
+		338 = "EisDeadRobot";
+	}
+}

@@ -1,0 +1,6 @@
+// Greyed-out menu entries: each game's DEACTIVE (Scripts/WsjTc/Extension.zs WindowColors)
+WsjCotDisable { #000071 #000071 }
+WsjEisDisable { #717171 #717171 }
+WsjHzlDisable { #2D412D #2D412D }
+WsjCtkDisable { #545454 #545454 }
+WsjCtoDisable { #710000 #710000 }

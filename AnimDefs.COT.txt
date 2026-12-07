@@ -1,0 +1,668 @@
+// Coming of the Storm (COT) canvas textures (142 walls, 956 sprites).
+canvastexture "COT/Wall0000" 64 64
+canvastexture "COT/Wall0001" 64 64
+canvastexture "COT/Wall0002" 64 64
+canvastexture "COT/Wall0003" 64 64
+canvastexture "COT/Wall0004" 64 64
+canvastexture "COT/Wall0005" 64 64
+canvastexture "COT/Wall0006" 64 64
+canvastexture "COT/Wall0007" 64 64
+canvastexture "COT/Wall0008" 64 64
+canvastexture "COT/Wall0009" 64 64
+canvastexture "COT/Wall0010" 64 64
+canvastexture "COT/Wall0011" 64 64
+canvastexture "COT/Wall0012" 64 64
+canvastexture "COT/Wall0013" 64 64
+canvastexture "COT/Wall0014" 64 64
+canvastexture "COT/Wall0015" 64 64
+canvastexture "COT/Wall0016" 64 64
+canvastexture "COT/Wall0017" 64 64
+canvastexture "COT/Wall0018" 64 64
+canvastexture "COT/Wall0019" 64 64
+canvastexture "COT/Wall0020" 64 64
+canvastexture "COT/Wall0021" 64 64
+canvastexture "COT/Wall0022" 64 64
+canvastexture "COT/Wall0023" 64 64
+canvastexture "COT/Wall0024" 64 64
+canvastexture "COT/Wall0025" 64 64
+canvastexture "COT/Wall0026" 64 64
+canvastexture "COT/Wall0027" 64 64
+canvastexture "COT/Wall0028" 64 64
+canvastexture "COT/Wall0029" 64 64
+canvastexture "COT/Wall0030" 64 64
+canvastexture "COT/Wall0031" 64 64
+canvastexture "COT/Wall0032" 64 64
+canvastexture "COT/Wall0033" 64 64
+canvastexture "COT/Wall0034" 64 64
+canvastexture "COT/Wall0035" 64 64
+canvastexture "COT/Wall0036" 64 64
+canvastexture "COT/Wall0037" 64 64
+canvastexture "COT/Wall0038" 64 64
+canvastexture "COT/Wall0039" 64 64
+canvastexture "COT/Wall0040" 64 64
+canvastexture "COT/Wall0041" 64 64
+canvastexture "COT/Wall0042" 64 64
+canvastexture "COT/Wall0043" 64 64
+canvastexture "COT/Wall0044" 64 64
+canvastexture "COT/Wall0045" 64 64
+canvastexture "COT/Wall0046" 64 64
+canvastexture "COT/Wall0047" 64 64
+canvastexture "COT/Wall0048" 64 64
+canvastexture "COT/Wall0049" 64 64
+canvastexture "COT/Wall0050" 64 64
+canvastexture "COT/Wall0051" 64 64
+canvastexture "COT/Wall0052" 64 64
+canvastexture "COT/Wall0053" 64 64
+canvastexture "COT/Wall0054" 64 64
+canvastexture "COT/Wall0055" 64 64
+canvastexture "COT/Wall0056" 64 64
+canvastexture "COT/Wall0057" 64 64
+canvastexture "COT/Wall0058" 64 64
+canvastexture "COT/Wall0059" 64 64
+canvastexture "COT/Wall0060" 64 64
+canvastexture "COT/Wall0061" 64 64
+canvastexture "COT/Wall0062" 64 64
+canvastexture "COT/Wall0063" 64 64
+canvastexture "COT/Wall0064" 64 64
+canvastexture "COT/Wall0065" 64 64
+canvastexture "COT/Wall0066" 64 64
+canvastexture "COT/Wall0067" 64 64
+canvastexture "COT/Wall0068" 64 64
+canvastexture "COT/Wall0069" 64 64
+canvastexture "COT/Wall0070" 64 64
+canvastexture "COT/Wall0071" 64 64
+canvastexture "COT/Wall0072" 64 64
+canvastexture "COT/Wall0073" 64 64
+canvastexture "COT/Wall0074" 64 64
+canvastexture "COT/Wall0075" 64 64
+canvastexture "COT/Wall0076" 64 64
+canvastexture "COT/Wall0077" 64 64
+canvastexture "COT/Wall0078" 64 64
+canvastexture "COT/Wall0079" 64 64
+canvastexture "COT/Wall0080" 64 64
+canvastexture "COT/Wall0081" 64 64
+canvastexture "COT/Wall0082" 64 64
+canvastexture "COT/Wall0083" 64 64
+canvastexture "COT/Wall0084" 64 64
+canvastexture "COT/Wall0085" 64 64
+canvastexture "COT/Wall0086" 64 64
+canvastexture "COT/Wall0087" 64 64
+canvastexture "COT/Wall0088" 64 64
+canvastexture "COT/Wall0089" 64 64
+canvastexture "COT/Wall0090" 64 64
+canvastexture "COT/Wall0091" 64 64
+canvastexture "COT/Wall0092" 64 64
+canvastexture "COT/Wall0093" 64 64
+canvastexture "COT/Wall0094" 64 64
+canvastexture "COT/Wall0095" 64 64
+canvastexture "COT/Wall0096" 64 64
+canvastexture "COT/Wall0097" 64 64
+canvastexture "COT/Wall0098" 64 64
+canvastexture "COT/Wall0099" 64 64
+canvastexture "COT/Wall0100" 64 64
+canvastexture "COT/Wall0101" 64 64
+canvastexture "COT/Wall0102" 64 64
+canvastexture "COT/Wall0103" 64 64
+canvastexture "COT/Wall0104" 64 64
+canvastexture "COT/Wall0105" 64 64
+canvastexture "COT/Wall0106" 64 64
+canvastexture "COT/Wall0107" 64 64
+canvastexture "COT/Wall0108" 64 64
+canvastexture "COT/Wall0109" 64 64
+canvastexture "COT/Wall0110" 64 64
+canvastexture "COT/Wall0111" 64 64
+canvastexture "COT/Wall0112" 64 64
+canvastexture "COT/Wall0113" 64 64
+canvastexture "COT/Wall0114" 64 64
+canvastexture "COT/Wall0115" 64 64
+canvastexture "COT/Wall0116" 64 64
+canvastexture "COT/Wall0117" 64 64
+canvastexture "COT/Wall0118" 64 64
+canvastexture "COT/Wall0119" 64 64
+canvastexture "COT/Wall0120" 64 64
+canvastexture "COT/Wall0121" 64 64
+canvastexture "COT/Wall0122" 64 64
+canvastexture "COT/Wall0123" 64 64
+canvastexture "COT/Wall0124" 64 64
+canvastexture "COT/Wall0125" 64 64
+canvastexture "COT/Wall0126" 64 64
+canvastexture "COT/Wall0127" 64 64
+canvastexture "COT/Wall0128" 64 64
+canvastexture "COT/Wall0129" 64 64
+canvastexture "COT/Wall0130" 64 64
+canvastexture "COT/Wall0131" 64 64
+canvastexture "COT/Wall0132" 64 64
+canvastexture "COT/Wall0133" 64 64
+canvastexture "COT/Wall0134" 64 64
+canvastexture "COT/Wall0135" 64 64
+canvastexture "COT/Wall0136" 64 64
+canvastexture "COT/Wall0137" 64 64
+canvastexture "COT/Wall0138" 64 64
+canvastexture "COT/Wall0139" 64 64
+canvastexture "COT/Wall0140" 64 64
+canvastexture "COT/Wall0141" 64 64
+canvastexture "CRIFA0" 64 64 translucent offset -128 -97
+canvastexture "CRIFB0" 64 64 translucent offset -128 -97
+canvastexture "CRIFC0" 64 64 translucent offset -128 -97
+canvastexture "CRIFD0" 64 64 translucent offset -128 -97
+canvastexture "CRIFE0" 64 64 translucent offset -128 -97
+canvastexture "CSTGA0" 64 64 translucent offset -128 -97
+canvastexture "CSTGB0" 64 64 translucent offset -128 -97
+canvastexture "CSTGC0" 64 64 translucent offset -128 -97
+canvastexture "CSTGD0" 64 64 translucent offset -128 -97
+canvastexture "CSTGE0" 64 64 translucent offset -128 -97
+canvastexture "CRLNA0" 64 64 translucent offset -128 -97
+canvastexture "CRLNB0" 64 64 translucent offset -128 -97
+canvastexture "CRLNC0" 64 64 translucent offset -128 -97
+canvastexture "CRLND0" 64 64 translucent offset -128 -97
+canvastexture "CRLNE0" 64 64 translucent offset -128 -97
+canvastexture "CFLMA0" 64 64 translucent offset -128 -97
+canvastexture "CFLMB0" 64 64 translucent offset -128 -97
+canvastexture "CFLMC0" 64 64 translucent offset -128 -97
+canvastexture "CFLMD0" 64 64 translucent offset -128 -97
+canvastexture "CFLME0" 64 64 translucent offset -128 -97
+canvastexture "C017O0" 64 64 translucent offset 32 64
+canvastexture "C017P0" 64 64 translucent offset 32 64
+canvastexture "C017Q0" 64 64 translucent offset 32 64
+canvastexture "C017R0" 64 64 translucent offset 32 64
+canvastexture "C017S0" 64 64 translucent offset 32 64
+canvastexture "C017T0" 64 64 translucent offset 32 64
+canvastexture "C017U0" 64 64 translucent offset 32 64
+canvastexture "C017V0" 64 64 translucent offset 32 64
+canvastexture "C017W0" 64 64 translucent offset 32 64
+canvastexture "C017X0" 64 64 translucent offset 32 64
+canvastexture "C017Y0" 64 64 translucent offset 32 64
+canvastexture "C017Z0" 64 64 translucent offset 32 64
+canvastexture "C018A0" 64 64 translucent offset 32 64
+canvastexture "C018B0" 64 64 translucent offset 32 64
+canvastexture "C018C0" 64 64 translucent offset 32 64
+canvastexture "C018D0" 64 64 translucent offset 32 64
+canvastexture "C018E0" 64 64 translucent offset 32 64
+canvastexture "C031K0" 64 64 translucent offset 32 64
+canvastexture "C031L0" 64 64 translucent offset 32 64
+canvastexture "C031M0" 64 64 translucent offset 32 64
+canvastexture "CSMNA1" 64 64 translucent offset 32 64
+canvastexture "CSMNA2" 64 64 translucent offset 32 64
+canvastexture "CSMNA3" 64 64 translucent offset 32 64
+canvastexture "CSMNA4" 64 64 translucent offset 32 64
+canvastexture "CSMNA5" 64 64 translucent offset 32 64
+canvastexture "CSMNA6" 64 64 translucent offset 32 64
+canvastexture "CSMNA7" 64 64 translucent offset 32 64
+canvastexture "CSMNA8" 64 64 translucent offset 32 64
+canvastexture "CSMNB1" 64 64 translucent offset 32 64
+canvastexture "CSMNB2" 64 64 translucent offset 32 64
+canvastexture "CSMNB3" 64 64 translucent offset 32 64
+canvastexture "CSMNB4" 64 64 translucent offset 32 64
+canvastexture "CSMNB5" 64 64 translucent offset 32 64
+canvastexture "CSMNB6" 64 64 translucent offset 32 64
+canvastexture "CSMNB7" 64 64 translucent offset 32 64
+canvastexture "CSMNB8" 64 64 translucent offset 32 64
+canvastexture "CSMNC1" 64 64 translucent offset 32 64
+canvastexture "CSMNC2" 64 64 translucent offset 32 64
+canvastexture "CSMNC3" 64 64 translucent offset 32 64
+canvastexture "CSMNC4" 64 64 translucent offset 32 64
+canvastexture "CSMNC5" 64 64 translucent offset 32 64
+canvastexture "CSMNC6" 64 64 translucent offset 32 64
+canvastexture "CSMNC7" 64 64 translucent offset 32 64
+canvastexture "CSMNC8" 64 64 translucent offset 32 64
+canvastexture "CSMND1" 64 64 translucent offset 32 64
+canvastexture "CSMND2" 64 64 translucent offset 32 64
+canvastexture "CSMND3" 64 64 translucent offset 32 64
+canvastexture "CSMND4" 64 64 translucent offset 32 64
+canvastexture "CSMND5" 64 64 translucent offset 32 64
+canvastexture "CSMND6" 64 64 translucent offset 32 64
+canvastexture "CSMND7" 64 64 translucent offset 32 64
+canvastexture "CSMND8" 64 64 translucent offset 32 64
+canvastexture "CSMNE0" 64 64 translucent offset 32 64
+canvastexture "CSMNF0" 64 64 translucent offset 32 64
+canvastexture "CSMNG0" 64 64 translucent offset 32 64
+canvastexture "CSMNH0" 64 64 translucent offset 32 64
+canvastexture "CSMNI0" 64 64 translucent offset 32 64
+canvastexture "CSMNJ0" 64 64 translucent offset 32 64
+canvastexture "CSMNK0" 64 64 translucent offset 32 64
+canvastexture "CSNPA0" 64 64 translucent offset 32 64
+canvastexture "CSNPB0" 64 64 translucent offset 32 64
+canvastexture "CSNPC0" 64 64 translucent offset 32 64
+canvastexture "CSNPD0" 64 64 translucent offset 32 64
+canvastexture "CSNPE0" 64 64 translucent offset 32 64
+canvastexture "CSNPF0" 64 64 translucent offset 32 64
+canvastexture "CSNPG0" 64 64 translucent offset 32 64
+canvastexture "CSPTA0" 64 64 translucent offset 32 64
+canvastexture "CSPTB0" 64 64 translucent offset 32 64
+canvastexture "CSPTC0" 64 64 translucent offset 32 64
+canvastexture "CSPTD0" 64 64 translucent offset 32 64
+canvastexture "CSPTE0" 64 64 translucent offset 32 64
+canvastexture "CSPTF0" 64 64 translucent offset 32 64
+canvastexture "CSPTG0" 64 64 translucent offset 32 64
+canvastexture "CSPTH0" 64 64 translucent offset 32 64
+canvastexture "CMK2A0" 64 64 translucent offset 32 64
+canvastexture "CMK2B0" 64 64 translucent offset 32 64
+canvastexture "CMK2C0" 64 64 translucent offset 32 64
+canvastexture "CMK2D0" 64 64 translucent offset 32 64
+canvastexture "CMK2E0" 64 64 translucent offset 32 64
+canvastexture "CMK2F0" 64 64 translucent offset 32 64
+canvastexture "CMK2G0" 64 64 translucent offset 32 64
+canvastexture "CMK2H0" 64 64 translucent offset 32 64
+canvastexture "CMK2I0" 64 64 translucent offset 32 64
+canvastexture "CMK2J0" 64 64 translucent offset 32 64
+canvastexture "CMK2K0" 64 64 translucent offset 32 64
+canvastexture "C034A0" 64 64 translucent offset 32 64
+canvastexture "C034B0" 64 64 translucent offset 32 64
+canvastexture "C034C0" 64 64 translucent offset 32 64
+canvastexture "C034D0" 64 64 translucent offset 32 64
+canvastexture "C034E0" 64 64 translucent offset 32 64
+canvastexture "C034F0" 64 64 translucent offset 32 64
+canvastexture "C034G0" 64 64 translucent offset 32 64
+canvastexture "C034H0" 64 64 translucent offset 32 64
+canvastexture "C034I0" 64 64 translucent offset 32 64
+canvastexture "C034J0" 64 64 translucent offset 32 64
+canvastexture "C034K0" 64 64 translucent offset 32 64
+canvastexture "C034L0" 64 64 translucent offset 32 64
+canvastexture "C034M0" 64 64 translucent offset 32 64
+canvastexture "C034N0" 64 64 translucent offset 32 64
+canvastexture "C034O0" 64 64 translucent offset 32 64
+canvastexture "C034P0" 64 64 translucent offset 32 64
+canvastexture "C034Q0" 64 64 translucent offset 32 64
+canvastexture "C034R0" 64 64 translucent offset 32 64
+canvastexture "C034S0" 64 64 translucent offset 32 64
+canvastexture "C034T0" 64 64 translucent offset 32 64
+canvastexture "C034U0" 64 64 translucent offset 32 64
+canvastexture "C034V0" 64 64 translucent offset 32 64
+canvastexture "C034W0" 64 64 translucent offset 32 64
+canvastexture "C034X0" 64 64 translucent offset 32 64
+canvastexture "C034Y0" 64 64 translucent offset 32 64
+canvastexture "C034Z0" 64 64 translucent offset 32 64
+canvastexture "C035A0" 64 64 translucent offset 32 64
+canvastexture "C035B0" 64 64 translucent offset 32 64
+canvastexture "C035C0" 64 64 translucent offset 32 64
+canvastexture "C035D0" 64 64 translucent offset 32 64
+canvastexture "C035E0" 64 64 translucent offset 32 64
+canvastexture "C035F0" 64 64 translucent offset 32 64
+canvastexture "C035G0" 64 64 translucent offset 32 64
+canvastexture "C035H0" 64 64 translucent offset 32 64
+canvastexture "C035I0" 64 64 translucent offset 32 64
+canvastexture "C035J0" 64 64 translucent offset 32 64
+canvastexture "C035K0" 64 64 translucent offset 32 64
+canvastexture "C035L0" 64 64 translucent offset 32 64
+canvastexture "C035M0" 64 64 translucent offset 32 64
+canvastexture "C035N0" 64 64 translucent offset 32 64
+canvastexture "C035O0" 64 64 translucent offset 32 64
+canvastexture "C035P0" 64 64 translucent offset 32 64
+canvastexture "C035Q0" 64 64 translucent offset 32 64
+canvastexture "C035R0" 64 64 translucent offset 32 64
+canvastexture "C035S0" 64 64 translucent offset 32 64
+canvastexture "C035T0" 64 64 translucent offset 32 64
+canvastexture "C035U0" 64 64 translucent offset 32 64
+canvastexture "C035V0" 64 64 translucent offset 32 64
+canvastexture "C035W0" 64 64 translucent offset 32 64
+canvastexture "C035X0" 64 64 translucent offset 32 64
+canvastexture "C035Y0" 64 64 translucent offset 32 64
+canvastexture "C035Z0" 64 64 translucent offset 32 64
+canvastexture "C036A0" 64 64 translucent offset 32 64
+canvastexture "C036B0" 64 64 translucent offset 32 64
+canvastexture "C036C0" 64 64 translucent offset 32 64
+canvastexture "C036D0" 64 64 translucent offset 32 64
+canvastexture "C036E0" 64 64 translucent offset 32 64
+canvastexture "C036F0" 64 64 translucent offset 32 64
+canvastexture "C036G0" 64 64 translucent offset 32 64
+canvastexture "C036H0" 64 64 translucent offset 32 64
+canvastexture "C036I0" 64 64 translucent offset 32 64
+canvastexture "C036J0" 64 64 translucent offset 32 64
+canvastexture "C036K0" 64 64 translucent offset 32 64
+canvastexture "C036L0" 64 64 translucent offset 32 64
+canvastexture "C036M0" 64 64 translucent offset 32 64
+canvastexture "C036N0" 64 64 translucent offset 32 64
+canvastexture "C036O0" 64 64 translucent offset 32 64
+canvastexture "C036P0" 64 64 translucent offset 32 64
+canvastexture "C036Q0" 64 64 translucent offset 32 64
+canvastexture "C036R0" 64 64 translucent offset 32 64
+canvastexture "C036S0" 64 64 translucent offset 32 64
+canvastexture "C036T0" 64 64 translucent offset 32 64
+// CSTORM.EXE enemy types 9-15 (stock layouts at the spriteadd offsets)
+canvastexture "CDCTA1" 64 64 translucent offset 32 64
+canvastexture "CDCTA2" 64 64 translucent offset 32 64
+canvastexture "CDCTA3" 64 64 translucent offset 32 64
+canvastexture "CDCTA4" 64 64 translucent offset 32 64
+canvastexture "CDCTA5" 64 64 translucent offset 32 64
+canvastexture "CDCTA6" 64 64 translucent offset 32 64
+canvastexture "CDCTA7" 64 64 translucent offset 32 64
+canvastexture "CDCTA8" 64 64 translucent offset 32 64
+canvastexture "CDCTB1" 64 64 translucent offset 32 64
+canvastexture "CDCTB2" 64 64 translucent offset 32 64
+canvastexture "CDCTB3" 64 64 translucent offset 32 64
+canvastexture "CDCTB4" 64 64 translucent offset 32 64
+canvastexture "CDCTB5" 64 64 translucent offset 32 64
+canvastexture "CDCTB6" 64 64 translucent offset 32 64
+canvastexture "CDCTB7" 64 64 translucent offset 32 64
+canvastexture "CDCTB8" 64 64 translucent offset 32 64
+canvastexture "CDCTC1" 64 64 translucent offset 32 64
+canvastexture "CDCTC2" 64 64 translucent offset 32 64
+canvastexture "CDCTC3" 64 64 translucent offset 32 64
+canvastexture "CDCTC4" 64 64 translucent offset 32 64
+canvastexture "CDCTC5" 64 64 translucent offset 32 64
+canvastexture "CDCTC6" 64 64 translucent offset 32 64
+canvastexture "CDCTC7" 64 64 translucent offset 32 64
+canvastexture "CDCTC8" 64 64 translucent offset 32 64
+canvastexture "CDCTD1" 64 64 translucent offset 32 64
+canvastexture "CDCTD2" 64 64 translucent offset 32 64
+canvastexture "CDCTD3" 64 64 translucent offset 32 64
+canvastexture "CDCTD4" 64 64 translucent offset 32 64
+canvastexture "CDCTD5" 64 64 translucent offset 32 64
+canvastexture "CDCTD6" 64 64 translucent offset 32 64
+canvastexture "CDCTD7" 64 64 translucent offset 32 64
+canvastexture "CDCTD8" 64 64 translucent offset 32 64
+canvastexture "CDCTE1" 64 64 translucent offset 32 64
+canvastexture "CDCTE2" 64 64 translucent offset 32 64
+canvastexture "CDCTE3" 64 64 translucent offset 32 64
+canvastexture "CDCTE4" 64 64 translucent offset 32 64
+canvastexture "CDCTE5" 64 64 translucent offset 32 64
+canvastexture "CDCTE6" 64 64 translucent offset 32 64
+canvastexture "CDCTE7" 64 64 translucent offset 32 64
+canvastexture "CDCTE8" 64 64 translucent offset 32 64
+canvastexture "CDCTF0" 64 64 translucent offset 32 64
+canvastexture "CDCTG0" 64 64 translucent offset 32 64
+canvastexture "CDCTH0" 64 64 translucent offset 32 64
+canvastexture "CDCTI0" 64 64 translucent offset 32 64
+canvastexture "CDCTJ0" 64 64 translucent offset 32 64
+canvastexture "CDCTK0" 64 64 translucent offset 32 64
+canvastexture "CDCTL0" 64 64 translucent offset 32 64
+canvastexture "CDCTM0" 64 64 translucent offset 32 64
+canvastexture "CDCTN0" 64 64 translucent offset 32 64
+canvastexture "CELSA1" 64 64 translucent offset 32 64
+canvastexture "CELSA2" 64 64 translucent offset 32 64
+canvastexture "CELSA3" 64 64 translucent offset 32 64
+canvastexture "CELSA4" 64 64 translucent offset 32 64
+canvastexture "CELSA5" 64 64 translucent offset 32 64
+canvastexture "CELSA6" 64 64 translucent offset 32 64
+canvastexture "CELSA7" 64 64 translucent offset 32 64
+canvastexture "CELSA8" 64 64 translucent offset 32 64
+canvastexture "CELSB1" 64 64 translucent offset 32 64
+canvastexture "CELSB2" 64 64 translucent offset 32 64
+canvastexture "CELSB3" 64 64 translucent offset 32 64
+canvastexture "CELSB4" 64 64 translucent offset 32 64
+canvastexture "CELSB5" 64 64 translucent offset 32 64
+canvastexture "CELSB6" 64 64 translucent offset 32 64
+canvastexture "CELSB7" 64 64 translucent offset 32 64
+canvastexture "CELSB8" 64 64 translucent offset 32 64
+canvastexture "CELSC1" 64 64 translucent offset 32 64
+canvastexture "CELSC2" 64 64 translucent offset 32 64
+canvastexture "CELSC3" 64 64 translucent offset 32 64
+canvastexture "CELSC4" 64 64 translucent offset 32 64
+canvastexture "CELSC5" 64 64 translucent offset 32 64
+canvastexture "CELSC6" 64 64 translucent offset 32 64
+canvastexture "CELSC7" 64 64 translucent offset 32 64
+canvastexture "CELSC8" 64 64 translucent offset 32 64
+canvastexture "CELSD1" 64 64 translucent offset 32 64
+canvastexture "CELSD2" 64 64 translucent offset 32 64
+canvastexture "CELSD3" 64 64 translucent offset 32 64
+canvastexture "CELSD4" 64 64 translucent offset 32 64
+canvastexture "CELSD5" 64 64 translucent offset 32 64
+canvastexture "CELSD6" 64 64 translucent offset 32 64
+canvastexture "CELSD7" 64 64 translucent offset 32 64
+canvastexture "CELSD8" 64 64 translucent offset 32 64
+canvastexture "CELSE1" 64 64 translucent offset 32 64
+canvastexture "CELSE2" 64 64 translucent offset 32 64
+canvastexture "CELSE3" 64 64 translucent offset 32 64
+canvastexture "CELSE4" 64 64 translucent offset 32 64
+canvastexture "CELSE5" 64 64 translucent offset 32 64
+canvastexture "CELSE6" 64 64 translucent offset 32 64
+canvastexture "CELSE7" 64 64 translucent offset 32 64
+canvastexture "CELSE8" 64 64 translucent offset 32 64
+canvastexture "CELSF0" 64 64 translucent offset 32 64
+canvastexture "CELSG0" 64 64 translucent offset 32 64
+canvastexture "CELSH0" 64 64 translucent offset 32 64
+canvastexture "CELSI0" 64 64 translucent offset 32 64
+canvastexture "CELSJ0" 64 64 translucent offset 32 64
+canvastexture "CELSK0" 64 64 translucent offset 32 64
+canvastexture "CELSL0" 64 64 translucent offset 32 64
+canvastexture "CELSM0" 64 64 translucent offset 32 64
+canvastexture "CELSN0" 64 64 translucent offset 32 64
+canvastexture "CELWA1" 64 64 translucent offset 32 64
+canvastexture "CELWA2" 64 64 translucent offset 32 64
+canvastexture "CELWA3" 64 64 translucent offset 32 64
+canvastexture "CELWA4" 64 64 translucent offset 32 64
+canvastexture "CELWA5" 64 64 translucent offset 32 64
+canvastexture "CELWA6" 64 64 translucent offset 32 64
+canvastexture "CELWA7" 64 64 translucent offset 32 64
+canvastexture "CELWA8" 64 64 translucent offset 32 64
+canvastexture "CELWB1" 64 64 translucent offset 32 64
+canvastexture "CELWB2" 64 64 translucent offset 32 64
+canvastexture "CELWB3" 64 64 translucent offset 32 64
+canvastexture "CELWB4" 64 64 translucent offset 32 64
+canvastexture "CELWB5" 64 64 translucent offset 32 64
+canvastexture "CELWB6" 64 64 translucent offset 32 64
+canvastexture "CELWB7" 64 64 translucent offset 32 64
+canvastexture "CELWB8" 64 64 translucent offset 32 64
+canvastexture "CELWC1" 64 64 translucent offset 32 64
+canvastexture "CELWC2" 64 64 translucent offset 32 64
+canvastexture "CELWC3" 64 64 translucent offset 32 64
+canvastexture "CELWC4" 64 64 translucent offset 32 64
+canvastexture "CELWC5" 64 64 translucent offset 32 64
+canvastexture "CELWC6" 64 64 translucent offset 32 64
+canvastexture "CELWC7" 64 64 translucent offset 32 64
+canvastexture "CELWC8" 64 64 translucent offset 32 64
+canvastexture "CELWD1" 64 64 translucent offset 32 64
+canvastexture "CELWD2" 64 64 translucent offset 32 64
+canvastexture "CELWD3" 64 64 translucent offset 32 64
+canvastexture "CELWD4" 64 64 translucent offset 32 64
+canvastexture "CELWD5" 64 64 translucent offset 32 64
+canvastexture "CELWD6" 64 64 translucent offset 32 64
+canvastexture "CELWD7" 64 64 translucent offset 32 64
+canvastexture "CELWD8" 64 64 translucent offset 32 64
+canvastexture "CELWE1" 64 64 translucent offset 32 64
+canvastexture "CELWE2" 64 64 translucent offset 32 64
+canvastexture "CELWE3" 64 64 translucent offset 32 64
+canvastexture "CELWE4" 64 64 translucent offset 32 64
+canvastexture "CELWE5" 64 64 translucent offset 32 64
+canvastexture "CELWE6" 64 64 translucent offset 32 64
+canvastexture "CELWE7" 64 64 translucent offset 32 64
+canvastexture "CELWE8" 64 64 translucent offset 32 64
+canvastexture "CELWF0" 64 64 translucent offset 32 64
+canvastexture "CELWG0" 64 64 translucent offset 32 64
+canvastexture "CELWH0" 64 64 translucent offset 32 64
+canvastexture "CELWI0" 64 64 translucent offset 32 64
+canvastexture "CELWJ0" 64 64 translucent offset 32 64
+canvastexture "CELWK0" 64 64 translucent offset 32 64
+canvastexture "CELWL0" 64 64 translucent offset 32 64
+canvastexture "CELWM0" 64 64 translucent offset 32 64
+canvastexture "CELWN0" 64 64 translucent offset 32 64
+canvastexture "CMLMA1" 64 64 translucent offset 32 64
+canvastexture "CMLMA2" 64 64 translucent offset 32 64
+canvastexture "CMLMA3" 64 64 translucent offset 32 64
+canvastexture "CMLMA4" 64 64 translucent offset 32 64
+canvastexture "CMLMA5" 64 64 translucent offset 32 64
+canvastexture "CMLMA6" 64 64 translucent offset 32 64
+canvastexture "CMLMA7" 64 64 translucent offset 32 64
+canvastexture "CMLMA8" 64 64 translucent offset 32 64
+canvastexture "CMLMB1" 64 64 translucent offset 32 64
+canvastexture "CMLMB2" 64 64 translucent offset 32 64
+canvastexture "CMLMB3" 64 64 translucent offset 32 64
+canvastexture "CMLMB4" 64 64 translucent offset 32 64
+canvastexture "CMLMB5" 64 64 translucent offset 32 64
+canvastexture "CMLMB6" 64 64 translucent offset 32 64
+canvastexture "CMLMB7" 64 64 translucent offset 32 64
+canvastexture "CMLMB8" 64 64 translucent offset 32 64
+canvastexture "CMLMC1" 64 64 translucent offset 32 64
+canvastexture "CMLMC2" 64 64 translucent offset 32 64
+canvastexture "CMLMC3" 64 64 translucent offset 32 64
+canvastexture "CMLMC4" 64 64 translucent offset 32 64
+canvastexture "CMLMC5" 64 64 translucent offset 32 64
+canvastexture "CMLMC6" 64 64 translucent offset 32 64
+canvastexture "CMLMC7" 64 64 translucent offset 32 64
+canvastexture "CMLMC8" 64 64 translucent offset 32 64
+canvastexture "CMLMD1" 64 64 translucent offset 32 64
+canvastexture "CMLMD2" 64 64 translucent offset 32 64
+canvastexture "CMLMD3" 64 64 translucent offset 32 64
+canvastexture "CMLMD4" 64 64 translucent offset 32 64
+canvastexture "CMLMD5" 64 64 translucent offset 32 64
+canvastexture "CMLMD6" 64 64 translucent offset 32 64
+canvastexture "CMLMD7" 64 64 translucent offset 32 64
+canvastexture "CMLMD8" 64 64 translucent offset 32 64
+canvastexture "CMLME1" 64 64 translucent offset 32 64
+canvastexture "CMLME2" 64 64 translucent offset 32 64
+canvastexture "CMLME3" 64 64 translucent offset 32 64
+canvastexture "CMLME4" 64 64 translucent offset 32 64
+canvastexture "CMLME5" 64 64 translucent offset 32 64
+canvastexture "CMLME6" 64 64 translucent offset 32 64
+canvastexture "CMLME7" 64 64 translucent offset 32 64
+canvastexture "CMLME8" 64 64 translucent offset 32 64
+canvastexture "CMLMF0" 64 64 translucent offset 32 64
+canvastexture "CMLMG0" 64 64 translucent offset 32 64
+canvastexture "CMLMH0" 64 64 translucent offset 32 64
+canvastexture "CMLMI0" 64 64 translucent offset 32 64
+canvastexture "CMLMJ0" 64 64 translucent offset 32 64
+canvastexture "CMLMK0" 64 64 translucent offset 32 64
+canvastexture "CMLML0" 64 64 translucent offset 32 64
+canvastexture "CMLMM0" 64 64 translucent offset 32 64
+canvastexture "CMLMN0" 64 64 translucent offset 32 64
+canvastexture "CMLMO0" 64 64 translucent offset 32 64
+canvastexture "CMLMP0" 64 64 translucent offset 32 64
+canvastexture "CSCIA1" 64 64 translucent offset 32 64
+canvastexture "CSCIA2" 64 64 translucent offset 32 64
+canvastexture "CSCIA3" 64 64 translucent offset 32 64
+canvastexture "CSCIA4" 64 64 translucent offset 32 64
+canvastexture "CSCIA5" 64 64 translucent offset 32 64
+canvastexture "CSCIA6" 64 64 translucent offset 32 64
+canvastexture "CSCIA7" 64 64 translucent offset 32 64
+canvastexture "CSCIA8" 64 64 translucent offset 32 64
+canvastexture "CSCIB1" 64 64 translucent offset 32 64
+canvastexture "CSCIB2" 64 64 translucent offset 32 64
+canvastexture "CSCIB3" 64 64 translucent offset 32 64
+canvastexture "CSCIB4" 64 64 translucent offset 32 64
+canvastexture "CSCIB5" 64 64 translucent offset 32 64
+canvastexture "CSCIB6" 64 64 translucent offset 32 64
+canvastexture "CSCIB7" 64 64 translucent offset 32 64
+canvastexture "CSCIB8" 64 64 translucent offset 32 64
+canvastexture "CSCIC1" 64 64 translucent offset 32 64
+canvastexture "CSCIC2" 64 64 translucent offset 32 64
+canvastexture "CSCIC3" 64 64 translucent offset 32 64
+canvastexture "CSCIC4" 64 64 translucent offset 32 64
+canvastexture "CSCIC5" 64 64 translucent offset 32 64
+canvastexture "CSCIC6" 64 64 translucent offset 32 64
+canvastexture "CSCIC7" 64 64 translucent offset 32 64
+canvastexture "CSCIC8" 64 64 translucent offset 32 64
+canvastexture "CSCID1" 64 64 translucent offset 32 64
+canvastexture "CSCID2" 64 64 translucent offset 32 64
+canvastexture "CSCID3" 64 64 translucent offset 32 64
+canvastexture "CSCID4" 64 64 translucent offset 32 64
+canvastexture "CSCID5" 64 64 translucent offset 32 64
+canvastexture "CSCID6" 64 64 translucent offset 32 64
+canvastexture "CSCID7" 64 64 translucent offset 32 64
+canvastexture "CSCID8" 64 64 translucent offset 32 64
+canvastexture "CSCIE1" 64 64 translucent offset 32 64
+canvastexture "CSCIE2" 64 64 translucent offset 32 64
+canvastexture "CSCIE3" 64 64 translucent offset 32 64
+canvastexture "CSCIE4" 64 64 translucent offset 32 64
+canvastexture "CSCIE5" 64 64 translucent offset 32 64
+canvastexture "CSCIE6" 64 64 translucent offset 32 64
+canvastexture "CSCIE7" 64 64 translucent offset 32 64
+canvastexture "CSCIE8" 64 64 translucent offset 32 64
+canvastexture "CSCIF0" 64 64 translucent offset 32 64
+canvastexture "CSCIG0" 64 64 translucent offset 32 64
+canvastexture "CSCIH0" 64 64 translucent offset 32 64
+canvastexture "CSCII0" 64 64 translucent offset 32 64
+canvastexture "CSCIJ0" 64 64 translucent offset 32 64
+canvastexture "CSCIK0" 64 64 translucent offset 32 64
+canvastexture "CSCIL0" 64 64 translucent offset 32 64
+canvastexture "CSCIM0" 64 64 translucent offset 32 64
+canvastexture "CSCIN0" 64 64 translucent offset 32 64
+canvastexture "CSCIO0" 64 64 translucent offset 32 64
+canvastexture "CSSOA1" 64 64 translucent offset 32 64
+canvastexture "CSSOA2" 64 64 translucent offset 32 64
+canvastexture "CSSOA3" 64 64 translucent offset 32 64
+canvastexture "CSSOA4" 64 64 translucent offset 32 64
+canvastexture "CSSOA5" 64 64 translucent offset 32 64
+canvastexture "CSSOA6" 64 64 translucent offset 32 64
+canvastexture "CSSOA7" 64 64 translucent offset 32 64
+canvastexture "CSSOA8" 64 64 translucent offset 32 64
+canvastexture "CSSOB1" 64 64 translucent offset 32 64
+canvastexture "CSSOB2" 64 64 translucent offset 32 64
+canvastexture "CSSOB3" 64 64 translucent offset 32 64
+canvastexture "CSSOB4" 64 64 translucent offset 32 64
+canvastexture "CSSOB5" 64 64 translucent offset 32 64
+canvastexture "CSSOB6" 64 64 translucent offset 32 64
+canvastexture "CSSOB7" 64 64 translucent offset 32 64
+canvastexture "CSSOB8" 64 64 translucent offset 32 64
+canvastexture "CSSOC1" 64 64 translucent offset 32 64
+canvastexture "CSSOC2" 64 64 translucent offset 32 64
+canvastexture "CSSOC3" 64 64 translucent offset 32 64
+canvastexture "CSSOC4" 64 64 translucent offset 32 64
+canvastexture "CSSOC5" 64 64 translucent offset 32 64
+canvastexture "CSSOC6" 64 64 translucent offset 32 64
+canvastexture "CSSOC7" 64 64 translucent offset 32 64
+canvastexture "CSSOC8" 64 64 translucent offset 32 64
+canvastexture "CSSOD1" 64 64 translucent offset 32 64
+canvastexture "CSSOD2" 64 64 translucent offset 32 64
+canvastexture "CSSOD3" 64 64 translucent offset 32 64
+canvastexture "CSSOD4" 64 64 translucent offset 32 64
+canvastexture "CSSOD5" 64 64 translucent offset 32 64
+canvastexture "CSSOD6" 64 64 translucent offset 32 64
+canvastexture "CSSOD7" 64 64 translucent offset 32 64
+canvastexture "CSSOD8" 64 64 translucent offset 32 64
+canvastexture "CSSOE1" 64 64 translucent offset 32 64
+canvastexture "CSSOE2" 64 64 translucent offset 32 64
+canvastexture "CSSOE3" 64 64 translucent offset 32 64
+canvastexture "CSSOE4" 64 64 translucent offset 32 64
+canvastexture "CSSOE5" 64 64 translucent offset 32 64
+canvastexture "CSSOE6" 64 64 translucent offset 32 64
+canvastexture "CSSOE7" 64 64 translucent offset 32 64
+canvastexture "CSSOE8" 64 64 translucent offset 32 64
+canvastexture "CSSOF0" 64 64 translucent offset 32 64
+canvastexture "CSSOG0" 64 64 translucent offset 32 64
+canvastexture "CSSOH0" 64 64 translucent offset 32 64
+canvastexture "CSSOI0" 64 64 translucent offset 32 64
+canvastexture "CSSOJ0" 64 64 translucent offset 32 64
+canvastexture "CSSOK0" 64 64 translucent offset 32 64
+canvastexture "CSSOL0" 64 64 translucent offset 32 64
+canvastexture "CSSOM0" 64 64 translucent offset 32 64
+canvastexture "CSSON0" 64 64 translucent offset 32 64
+canvastexture "CSSOO0" 64 64 translucent offset 32 64
+canvastexture "CWRMA1" 64 64 translucent offset 32 64
+canvastexture "CWRMA2" 64 64 translucent offset 32 64
+canvastexture "CWRMA3" 64 64 translucent offset 32 64
+canvastexture "CWRMA4" 64 64 translucent offset 32 64
+canvastexture "CWRMA5" 64 64 translucent offset 32 64
+canvastexture "CWRMA6" 64 64 translucent offset 32 64
+canvastexture "CWRMA7" 64 64 translucent offset 32 64
+canvastexture "CWRMA8" 64 64 translucent offset 32 64
+canvastexture "CWRMB1" 64 64 translucent offset 32 64
+canvastexture "CWRMB2" 64 64 translucent offset 32 64
+canvastexture "CWRMB3" 64 64 translucent offset 32 64
+canvastexture "CWRMB4" 64 64 translucent offset 32 64
+canvastexture "CWRMB5" 64 64 translucent offset 32 64
+canvastexture "CWRMB6" 64 64 translucent offset 32 64
+canvastexture "CWRMB7" 64 64 translucent offset 32 64
+canvastexture "CWRMB8" 64 64 translucent offset 32 64
+canvastexture "CWRMC1" 64 64 translucent offset 32 64
+canvastexture "CWRMC2" 64 64 translucent offset 32 64
+canvastexture "CWRMC3" 64 64 translucent offset 32 64
+canvastexture "CWRMC4" 64 64 translucent offset 32 64
+canvastexture "CWRMC5" 64 64 translucent offset 32 64
+canvastexture "CWRMC6" 64 64 translucent offset 32 64
+canvastexture "CWRMC7" 64 64 translucent offset 32 64
+canvastexture "CWRMC8" 64 64 translucent offset 32 64
+canvastexture "CWRMD1" 64 64 translucent offset 32 64
+canvastexture "CWRMD2" 64 64 translucent offset 32 64
+canvastexture "CWRMD3" 64 64 translucent offset 32 64
+canvastexture "CWRMD4" 64 64 translucent offset 32 64
+canvastexture "CWRMD5" 64 64 translucent offset 32 64
+canvastexture "CWRMD6" 64 64 translucent offset 32 64
+canvastexture "CWRMD7" 64 64 translucent offset 32 64
+canvastexture "CWRMD8" 64 64 translucent offset 32 64
+canvastexture "CWRME1" 64 64 translucent offset 32 64
+canvastexture "CWRME2" 64 64 translucent offset 32 64
+canvastexture "CWRME3" 64 64 translucent offset 32 64
+canvastexture "CWRME4" 64 64 translucent offset 32 64
+canvastexture "CWRME5" 64 64 translucent offset 32 64
+canvastexture "CWRME6" 64 64 translucent offset 32 64
+canvastexture "CWRME7" 64 64 translucent offset 32 64
+canvastexture "CWRME8" 64 64 translucent offset 32 64
+canvastexture "CWRMF0" 64 64 translucent offset 32 64
+canvastexture "CWRMG0" 64 64 translucent offset 32 64
+canvastexture "CWRMH0" 64 64 translucent offset 32 64
+canvastexture "CWRMI0" 64 64 translucent offset 32 64
+canvastexture "CWRMJ0" 64 64 translucent offset 32 64
+canvastexture "CWRMK0" 64 64 translucent offset 32 64
+canvastexture "CWRML0" 64 64 translucent offset 32 64
+canvastexture "CWRMM0" 64 64 translucent offset 32 64
+canvastexture "CWRMN0" 64 64 translucent offset 32 64

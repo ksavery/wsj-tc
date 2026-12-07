@@ -1,0 +1,10 @@
+// CTK's Totenkopf door (tiles 264/265, TotenkopfSDL dr_toten): "This door cannot be opened
+// by normal means" - a lock whose key is never placed (scripts open it, if anything)
+Lock 64
+{
+	//$Title "Totenkopf Door"
+	CtkTotenkopfSeal
+	Message "This door cannot be opened by normal means"
+	RemoteMessage "This door cannot be opened by normal means"
+	Mapcolor 128 0 0
+}
