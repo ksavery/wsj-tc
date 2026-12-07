@@ -73,6 +73,10 @@ class CtkAcidPool : Actor
 }
 
 // --- statinfo entries where CTK differs from stock (TotenkopfSDL wl_act1.cpp) ----------
+// 67: light bulb (none, FL_FULLBRIGHT), not stock's hanging pots; 68: stove (block,
+// FL_FULLBRIGHT, animframes 2: picnum +TimeCount/6 % 2, so 47/48 swap every 6/70 s)
+class CtkLightBulb : CtkDecorStatic { States { Spawn: POT2 A -1 Bright; Stop; } }
+class CtkGlowStove : CtkSolidStatic { States { Spawn: STOV A 3 Bright; SPEC A 3 Bright; Loop; } }
 class CtkWindow : CtkSolidStatic { States { Spawn: BASK A -1; Stop; } } // 46: block, not none
 class CtkBloodyBones : CtkDecorStatic { States { Spawn: HLTH B -1; Stop; } }   // 57: none, not bo_gibs
 class CtkBloodPool : CtkDecorStatic { States { Spawn: HLTH A -1; Stop; } }  // 61: none, not bo_gibs

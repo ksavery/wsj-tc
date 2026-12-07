@@ -600,6 +600,8 @@ CTK
 		46 = "CtkWindow"; // CTK statinfo: window, solid
 		57 = "CtkBloodyBones"; // none (stock: bo_gibs)
 		61 = "CtkBloodPool";
+		67 = "CtkLightBulb";
+		68 = "CtkGlowStove";
 		99 = "CtkExitTile";
 		100 = "CtkEndLevelTile";
 		101 = "CtkEnemyBlock";
